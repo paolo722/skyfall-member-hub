@@ -449,9 +449,10 @@ function renderCompanyYTDBody() {
   </div>`;
 
   if (ccy === 'both') {
-    html += `<div style="display:flex; gap:24px; margin-bottom:14px;">
+    html += `<div style="display:flex; gap:24px; margin-bottom:14px; flex-wrap:wrap;">
       <div><div class="label">Gross Collected</div><div style="font-size:20px; font-weight:800;">$${y.gross_usd.toLocaleString(undefined,{minimumFractionDigits:2})} USD<br>$${y.gross_cad.toLocaleString(undefined,{minimumFractionDigits:2})} CAD</div></div>
       <div><div class="label">Net (after fees+refunds)</div><div style="font-size:20px; font-weight:800; color:var(--accent2);">$${y.net_usd.toLocaleString(undefined,{minimumFractionDigits:2})} USD<br>$${y.net_cad.toLocaleString(undefined,{minimumFractionDigits:2})} CAD</div></div>
+      ${y.b2b_gross_cad != null ? `<div><div class="label">B2B Revenue (Gianpaolo + Yuchen)</div><div style="font-size:20px; font-weight:800;">$${(y.b2b_gross_usd||0).toLocaleString(undefined,{minimumFractionDigits:2})} USD<br>$${(y.b2b_gross_cad||0).toLocaleString(undefined,{minimumFractionDigits:2})} CAD<br><span style="font-size:12px; font-weight:400; color:var(--muted);">net: $${(y.b2b_net_usd||0).toLocaleString(undefined,{minimumFractionDigits:2})} USD + $${(y.b2b_net_cad||0).toLocaleString(undefined,{minimumFractionDigits:2})} CAD</span></div></div>` : ''}
     </div>`;
     html += '<table style="margin-top:4px;"><tr><th>Rail</th><th>Currency</th><th>Gross</th><th>Fees</th><th>Refunds</th><th>Net</th></tr>';
     y.breakdown.forEach(b => {
