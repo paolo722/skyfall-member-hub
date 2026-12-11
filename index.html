@@ -62,9 +62,22 @@
 <body>
 <div class="wrap">
 
+  <div id="loginScreen" style="display:flex; align-items:center; justify-content:center; min-height:70vh;">
+    <div class="card" style="max-width:360px; width:100%;">
+      <h2 style="font-size:18px; margin-bottom:18px;">Skyfall Member Hub Login</h2>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <input type="email" id="loginEmail" placeholder="Email" style="padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:#1c2130; color:var(--text);" />
+        <input type="password" id="loginPassword" placeholder="Password" style="padding:10px 12px; border-radius:8px; border:1px solid var(--border); background:#1c2130; color:var(--text);" />
+        <button onclick="doLogin()" style="padding:10px; border-radius:8px; background:var(--accent); color:#fff; border:none; font-weight:700; cursor:pointer;">Log In</button>
+        <div id="loginError" style="color:#f87171; font-size:12.5px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="appWrap" style="display:none;">
   <div class="topbar">
     <div class="brand">SKYFALL <span>MEMBER HUB</span></div>
-    <div class="userchip"><div class="avatar" id="avatarInitials">--</div> <span id="userNameChip">Loading...</span></div>
+    <div class="userchip"><div class="avatar" id="avatarInitials">--</div> <span id="userNameChip">Loading...</span> <span style="cursor:pointer; color:var(--muted); margin-left:8px;" onclick="doLogout()">Log out</span></div>
   </div>
 
   <div class="tabs" id="tabBar">
@@ -207,6 +220,17 @@
     </div>
   </div>
 
+  <!-- LEADERBOARD TAB (admin + leader) -->
+  <div class="panel" id="leaderboard">
+    <div class="card">
+      <h2 id="leaderboardTitle">Leaderboard</h2>
+      <p style="font-size:12px;color:var(--muted);margin-bottom:14px;">Ranked by total confirmed sales closed (USD + CAD converted at ~0.73 for ranking only). Reps with no recorded activity rank last.</p>
+      <table id="leaderboardTable">
+        <tr><th>#</th><th>Name</th><th>Role</th><th>Sales Closed</th><th>Commission Paid</th></tr>
+      </table>
+    </div>
+  </div>
+
   <!-- B2C SALES TAB (Diana only) -->
   <div class="panel" id="b2csales">
     <div class="card">
@@ -217,18 +241,65 @@
 
 </div>
 
-<script>
-let MEMBER_NAME = new URLSearchParams(location.search).get('member') || 'Diana Perez'; // default demo view
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.0/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.14.0/firebase-auth.js";
 
-fetch('member_hub_data.json').then(r => r.json()).then(data => {
-  TRACKING_DATA = data;
-  renderProgress(data);
-  renderCommissions(data);
-  renderRoleTabs(data);
-}).catch(e => {
-  document.getElementById('barCaption').textContent = 'Could not load live data (' + e + ') — showing offline demo mode.';
+const firebaseConfig = {
+  apiKey: "AIzaSyBUgCi0Y1tvWhUr9iKu2X2iY-OIdD2uVl8",
+  authDomain: "skyfall-member-hub.firebaseapp.com",
+  projectId: "skyfall-member-hub",
+  storageBucket: "skyfall-member-hub.firebasestorage.app",
+  messagingSenderId: "962218915924",
+  appId: "1:962218915924:web:f9e59a5523c93a882bd5c1"
+};
+const fbApp = initializeApp(firebaseConfig);
+const fbAuth = getAuth(fbApp);
+
+window.doLogin = function() {
+  const email = document.getElementById('loginEmail').value.trim();
+  const pw = document.getElementById('loginPassword').value;
+  document.getElementById('loginError').textContent = '';
+  signInWithEmailAndPassword(fbAuth, email, pw).catch(err => {
+    document.getElementById('loginError').textContent = 'Login failed: check your email and password.';
+  });
+};
+
+window.doLogout = function() {
+  signOut(fbAuth);
+};
+
+onAuthStateChanged(fbAuth, (user) => {
+  if (user) {
+    document.getElementById('loginScreen').style.display = 'none';
+    document.getElementById('appWrap').style.display = 'block';
+    window.LOGGED_IN_EMAIL = user.email;
+    window.bootPortal(user.email);
+  } else {
+    document.getElementById('loginScreen').style.display = 'flex';
+    document.getElementById('appWrap').style.display = 'none';
+  }
 });
+</script>
 
+<script>
+let MEMBER_NAME = null;
+
+window.bootPortal = function(email) {
+  fetch('member_hub_data.json').then(r => r.json()).then(data => {
+    TRACKING_DATA = data;
+    const match = (data.email_to_name || {})[email.toLowerCase()];
+    MEMBER_NAME = match || email;
+    renderProgress(data);
+    renderCommissions(data);
+    renderRoleTabs(data);
+  }).catch(e => {
+    document.getElementById('barCaption').textContent = 'Could not load live data (' + e + ') — showing offline demo mode.';
+  });
+};
+</script>
+
+<script>
 function initials(name) {
   return name.split(' ').filter(Boolean).map(p => p[0]).slice(0,2).join('').toUpperCase();
 }
@@ -238,7 +309,7 @@ function renderProgress(data) {
   document.getElementById('avatarInitials').textContent = initials(MEMBER_NAME);
   const roleInfo = (data.roles && data.roles[MEMBER_NAME]) || null;
   if (!m) {
-    const roleLabel = roleInfo ? ({leader:'Head of SOP', closer:'Closer', b2b_setter:'B2B Setter', setter:'Setter'})[roleInfo.role] || roleInfo.role : null;
+    const roleLabel = roleInfo ? ({leader:'Head of SOP', closer:'Closer', b2b_setter:'B2B Setter', setter:'Setter', admin:'Admin / Owner'})[roleInfo.role] || roleInfo.role : null;
     document.getElementById('userNameChip').textContent = MEMBER_NAME + (roleLabel ? ' · ' + roleLabel : ' (not found)');
     if (roleInfo) { document.getElementById('barCaption').textContent = 'Staff/team account, no 90-day student progress tracked.'; }
     else { document.getElementById('barCaption').textContent = 'No roster record found for this name.'; }
@@ -287,37 +358,77 @@ function renderCommissions(data) {
 }
 
 function renderRoleTabs(data) {
+  // clear any previously-added dynamic tabs and panels state before re-adding (guards against double auth-state fires / user switch)
+  document.querySelectorAll('.tab[data-dynamic="1"]').forEach(t => t.remove());
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+
   const roleInfo = (data.roles && data.roles[MEMBER_NAME]) || null;
   const tabBar = document.getElementById('tabBar');
   const role = roleInfo ? roleInfo.role : 'student';
 
   function addTab(id, label) {
     const t = document.createElement('div');
-    t.className = 'tab'; t.setAttribute('data-tab', id); t.textContent = label;
-    t.onclick = () => showTab(id);
+    t.className = 'tab'; t.setAttribute('data-tab', id); t.setAttribute('data-dynamic', '1'); t.textContent = label;
+    t.onclick = () => showTab(id, t);
     tabBar.appendChild(t);
   }
 
-  if (role === 'leader') {
+  if (role === 'admin') {
+    addTab('leaderboard', 'Leaderboard');
+    addTab('myteam', 'All Reps');
+    document.getElementById('progress').style.display = 'none';
+    document.querySelector('[data-tab="progress"]').style.display = 'none';
+    document.getElementById('leaderboardTitle').textContent = 'Leaderboard — All Reps, Full Overview (Gianpaolo)';
+    showTab('leaderboard');
+    renderTeamTable(data);
+    renderLeaderboard(data);
+  } else if (role === 'leader') {
     addTab('myteam', 'My Team');
+    addTab('leaderboard', 'Leaderboard');
     addTab('b2bsales', 'B2B Sales');
     addTab('b2csales', 'B2C Sales');
     addTab('tracking', 'Tracking Tool');
     document.getElementById('progress').style.display = 'none';
     document.querySelector('[data-tab="progress"]').style.display = 'none';
+    document.getElementById('leaderboardTitle').textContent = 'My Team Leaderboard (SOP)';
     showTab('commissions');
     renderTeamTable(data);
+    renderLeaderboard(data);
   } else if (role === 'closer' || role === 'b2b_setter') {
     addTab('tracking', 'Tracking Tool');
+    showTab('commissions');
   } else if (role === 'setter') {
     addTab('tracking', 'Tracking Tool');
+    showTab('commissions');
+  } else {
+    showTab('progress');
   }
 
   populateProcessorDropdown(data);
 }
 
+function renderLeaderboard(data) {
+  const tbl = document.getElementById('leaderboardTable');
+  tbl.querySelectorAll('tr:not(:first-child)').forEach(tr => tr.remove());
+  (data.leaderboard || []).forEach(r => {
+    const tr = document.createElement('tr');
+    const sales = [
+      r.sales_closed_usd ? '$' + r.sales_closed_usd.toLocaleString() + ' USD' : null,
+      r.sales_closed_cad ? '$' + r.sales_closed_cad.toLocaleString() + ' CAD' : null,
+    ].filter(Boolean).join(' + ') || 'No recorded activity';
+    const paid = [
+      r.commission_paid_usd ? '$' + r.commission_paid_usd.toLocaleString() + ' USD' : null,
+      r.commission_paid_cad ? '$' + r.commission_paid_cad.toLocaleString() + ' CAD' : null,
+    ].filter(Boolean).join(' + ') || '$0';
+    const medal = r.rank === 1 ? '🥇' : r.rank === 2 ? '🥈' : r.rank === 3 ? '🥉' : r.rank;
+    tr.innerHTML = `<td>${medal}</td><td>${r.name}</td><td>${r.role}</td><td>${sales}</td><td>${paid}</td>`;
+    tbl.appendChild(tr);
+  });
+}
+
 function renderTeamTable(data) {
   const tbl = document.getElementById('teamTable');
+  tbl.querySelectorAll('tr:not(:first-child)').forEach(tr => tr.remove());
   (data.team_overview || []).forEach(r => {
     const tr = document.createElement('tr');
     const sales = [
