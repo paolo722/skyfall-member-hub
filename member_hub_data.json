@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:26:39.071030+00:00",
+  "generated_at": "2026-12-11T19:01:33.346776+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -37,16 +37,16 @@
       "name": "Chelsea Stubbs",
       "email": "chelseaa405@gmail.com",
       "joined": "2026-12-05T17:58:00.111Z",
-      "days_in": 5,
-      "days_left_to_90": 85,
+      "days_in": 6,
+      "days_left_to_90": 84,
       "graduated": false
     },
     {
       "name": "Zara Iqra",
       "email": "zaraiskyfallia@gmail.com",
       "joined": "2026-12-03T18:28:28.369Z",
-      "days_in": 7,
-      "days_left_to_90": 83,
+      "days_in": 8,
+      "days_left_to_90": 82,
       "graduated": false
     },
     {
@@ -117,8 +117,8 @@
       "name": "Aryanna Perez",
       "email": "aryannapskyfallia@gmail.com",
       "joined": "2026-11-13T18:59:11.098Z",
-      "days_in": 27,
-      "days_left_to_90": 63,
+      "days_in": 28,
+      "days_left_to_90": 62,
       "graduated": false
     },
     {
@@ -157,8 +157,8 @@
       "name": "Liz Leree",
       "email": "lizethlskyfallia@gmail.com",
       "joined": "2026-11-09T18:42:24.431Z",
-      "days_in": 31,
-      "days_left_to_90": 59,
+      "days_in": 32,
+      "days_left_to_90": 58,
       "graduated": false
     },
     {
@@ -173,8 +173,8 @@
       "name": "Isabella Buitrago",
       "email": "isabskyfallia@gmail.com",
       "joined": "2026-11-06T18:48:18.344Z",
-      "days_in": 34,
-      "days_left_to_90": 56,
+      "days_in": 35,
+      "days_left_to_90": 55,
       "graduated": false
     },
     {
@@ -229,8 +229,8 @@
       "name": "Saryah Pittman",
       "email": "saryahpskyfallia@gmail.com",
       "joined": "2026-10-18T17:32:55.108Z",
-      "days_in": 53,
-      "days_left_to_90": 37,
+      "days_in": 54,
+      "days_left_to_90": 36,
       "graduated": false
     },
     {
@@ -461,7 +461,7 @@
       "name": "Makenzie Thompson",
       "email": "makenzietskyfallia@gmail.com",
       "joined": "2026-08-22T17:31:39.445Z",
-      "days_in": 110,
+      "days_in": 111,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -493,7 +493,7 @@
       "name": "Mariama Jalloh",
       "email": "mari.jalloh237@gmail.com",
       "joined": "2026-08-15T18:18:39.188Z",
-      "days_in": 117,
+      "days_in": 118,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -573,7 +573,7 @@
       "name": "Sophie Couture",
       "email": "couturesophie21@gmail.com",
       "joined": "2026-08-02T17:57:28.972Z",
-      "days_in": 130,
+      "days_in": 131,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -773,7 +773,7 @@
       "name": "Maryem ALEGRE BARRY",
       "email": "maryem.alegre01@gmail.com",
       "joined": "2026-07-02T18:57:37.929Z",
-      "days_in": 161,
+      "days_in": 162,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -845,7 +845,7 @@
       "name": "Ella Smith",
       "email": "ellaanigh@gmail.com",
       "joined": "2026-06-20T17:43:33.386Z",
-      "days_in": 173,
+      "days_in": 174,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,15 +1376,15 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-11T17:26:23.784919+00:00",
+    "generated_at": "2026-12-11T19:00:55.698612+00:00",
     "fx_cad_to_usd": 0.696,
-    "gross_usd": 284182.48,
+    "gross_usd": 284282.48,
     "gross_cad": 244342.09,
-    "fees_usd": 30196.12,
+    "fees_usd": 30200.12,
     "fees_cad": 8925.62,
     "refunds_usd": 13500.74,
     "refunds_cad": 8712.29,
-    "net_usd": 252832.36,
+    "net_usd": 252928.36,
     "net_cad": 228103.18,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 208362.12,
@@ -1396,9 +1396,9 @@
       {
         "rail": "stripe_sop_program",
         "currency": "USD",
-        "gross": 103798.0,
-        "fees": 5339.199999999998,
-        "net": 98103.80000000002,
+        "gross": 103898.0,
+        "fees": 5343.199999999998,
+        "net": 98199.80000000002,
         "refunds": 355.0
       },
       {
