@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:35:54.785429+00:00",
+  "generated_at": "2026-12-11T13:49:25.253988+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -821,7 +821,7 @@
       "name": "Peyton Raper",
       "email": "peytonraper@gmail.com",
       "joined": "2026-06-26T13:41:33.300Z",
-      "days_in": 167,
+      "days_in": 168,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-11T13:35:41.609736+00:00",
+    "generated_at": "2026-12-11T13:49:07.248946+00:00",
     "gross_usd": 282182.48,
     "gross_cad": 244342.09,
     "fees_usd": 30121.82,
