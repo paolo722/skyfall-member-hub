@@ -1,538 +1,370 @@
 {
-  "generated_at": "2026-12-11T04:13:17.219029+00:00",
+  "generated_at": "2026-12-11T04:16:52.253776+00:00",
   "members": [
     {
-      "name": "Amika Judnarain",
-      "email": "amikajudnarain57@gmail.com",
-      "joined": "2026-06-10T12:23:54.048Z",
-      "days_in": 183,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Gordana Davcheva",
+      "email": "gdavcheva5@gmail.com",
+      "joined": "2026-12-10T20:45:10.514Z",
+      "days_in": 0,
+      "days_left_to_90": 90,
+      "graduated": false
     },
     {
-      "name": "Mia Rose",
-      "email": "halo143101@gmail.com",
-      "joined": "2026-06-10T21:52:33.746Z",
-      "days_in": 182,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Malenzie-Carol Spiller",
+      "email": "makenziesskyfallia@gmail.com",
+      "joined": "2026-12-10T09:04:10.588Z",
+      "days_in": 0,
+      "days_left_to_90": 90,
+      "graduated": false
     },
     {
-      "name": "Massimo Alessio Nicolo",
-      "email": "massimo.nicolo88@gmail.com",
-      "joined": "2026-06-14T14:11:29.716Z",
-      "days_in": 179,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Trinitee Roberson",
+      "email": "triniteerskyfallia@gmail.com",
+      "joined": "2026-12-09T20:53:05.139Z",
+      "days_in": 1,
+      "days_left_to_90": 89,
+      "graduated": false
     },
     {
-      "name": "Catalina Villalba-Gallego",
-      "email": "catalinagallego6800@gmail.com",
-      "joined": "2026-06-16T22:24:52.627Z",
-      "days_in": 176,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Naviah Morris",
+      "email": "naviahmskyfallia@gmail.com",
+      "joined": "2026-12-08T07:08:58.888Z",
+      "days_in": 2,
+      "days_left_to_90": 88,
+      "graduated": false
     },
     {
-      "name": "Lindsay To",
-      "email": "lindsaytong4@gmail.com",
-      "joined": "2026-06-17T23:07:17.461Z",
-      "days_in": 175,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Chelsea Stubbs",
+      "email": "chelseaa405@gmail.com",
+      "joined": "2026-12-05T17:58:00.111Z",
+      "days_in": 5,
+      "days_left_to_90": 85,
+      "graduated": false
     },
     {
-      "name": "Katerina Rovo",
-      "email": "sofiarovo2@gmail.com",
-      "joined": "2026-06-18T19:03:39.853Z",
-      "days_in": 175,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Zara Iqra",
+      "email": "zaraiskyfallia@gmail.com",
+      "joined": "2026-12-03T18:28:28.369Z",
+      "days_in": 7,
+      "days_left_to_90": 83,
+      "graduated": false
     },
     {
-      "name": "Alexandra Sherman",
-      "email": "alexandra.sherman20@gmail.com",
-      "joined": "2026-06-20T02:33:48.164Z",
-      "days_in": 173,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Alejandra Alvarez Pagan",
+      "email": "alejandraaskyfallia@gmail.com",
+      "joined": "2026-12-01T07:41:05.675Z",
+      "days_in": 9,
+      "days_left_to_90": 81,
+      "graduated": false
     },
     {
-      "name": "Marwah Ghulam",
-      "email": "marwahghulam77@gmail.com",
-      "joined": "2026-06-20T17:15:10.831Z",
-      "days_in": 173,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Jian Kim",
+      "email": "jiankim779@gmail.com",
+      "joined": "2026-11-25T20:10:33.600Z",
+      "days_in": 15,
+      "days_left_to_90": 75,
+      "graduated": false
     },
     {
-      "name": "Ella Smith",
-      "email": "ellaanigh@gmail.com",
-      "joined": "2026-06-20T17:43:33.386Z",
-      "days_in": 173,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Lauren Watson",
+      "email": "18laurenwatson@gmail.com",
+      "joined": "2026-11-23T21:57:11.900Z",
+      "days_in": 17,
+      "days_left_to_90": 73,
+      "graduated": false
     },
     {
-      "name": "Selena Barajas",
-      "email": "stbarajas19@gmail.com",
-      "joined": "2026-06-22T15:55:39.858Z",
-      "days_in": 171,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Amanda Krug",
+      "email": "amandalynnkrug@icloud.com",
+      "joined": "2026-11-18T21:30:43.544Z",
+      "days_in": 22,
+      "days_left_to_90": 68,
+      "graduated": false
     },
     {
-      "name": "Andrea Handy-Rubio",
-      "email": "andreahandyrubio@gmail.com",
-      "joined": "2026-06-25T00:35:28.055Z",
-      "days_in": 168,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Katherine W.",
+      "email": "katwskyfallia@gmail.com",
+      "joined": "2026-11-18T19:18:32.742Z",
+      "days_in": 22,
+      "days_left_to_90": 68,
+      "graduated": false
     },
     {
-      "name": "Peyton Raper",
-      "email": "peytonraper@gmail.com",
-      "joined": "2026-06-26T13:41:33.300Z",
-      "days_in": 167,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Danielle Stainrod",
+      "email": "danielle.stainrod@gmail.com",
+      "joined": "2026-11-17T17:00:05.056Z",
+      "days_in": 23,
+      "days_left_to_90": 67,
+      "graduated": false
     },
     {
-      "name": "Gabriella Faulds",
-      "email": "g.faulds@outlook.com",
-      "joined": "2026-06-27T03:17:04.020Z",
-      "days_in": 166,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Anna Bevza",
+      "email": "annab070707@gmail.com",
+      "joined": "2026-11-16T22:07:48.625Z",
+      "days_in": 24,
+      "days_left_to_90": 66,
+      "graduated": false
     },
     {
-      "name": "Vanessa Nguyen",
-      "email": "vanessa.nguyyen@gmail.com",
-      "joined": "2026-06-29T21:40:59.514Z",
-      "days_in": 163,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Dayanna Martinez",
+      "email": "dayannamartinez0406@gmail.com",
+      "joined": "2026-11-14T20:41:33.732Z",
+      "days_in": 26,
+      "days_left_to_90": 64,
+      "graduated": false
     },
     {
-      "name": "Laci Dryden",
-      "email": "lmdryden03@gmail.com",
-      "joined": "2026-06-29T23:32:59.310Z",
-      "days_in": 163,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Aryanna Perez",
+      "email": "aryannapskyfallia@gmail.com",
+      "joined": "2026-11-13T18:59:11.098Z",
+      "days_in": 27,
+      "days_left_to_90": 63,
+      "graduated": false
     },
     {
-      "name": "Dena Hindi",
-      "email": "dena.hindi@gmail.com",
-      "joined": "2026-06-30T23:58:55.608Z",
-      "days_in": 162,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Autumn Robles",
+      "email": "peakstride.perf@icloud.com",
+      "joined": "2026-11-13T01:10:51.955Z",
+      "days_in": 28,
+      "days_left_to_90": 62,
+      "graduated": false
     },
     {
-      "name": "Sara Bibaut",
-      "email": "sarabibaut@gmail.com",
-      "joined": "2026-07-02T15:54:58.594Z",
-      "days_in": 161,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Crystal Corkish",
+      "email": "crystalcskyfallia@gmail.com",
+      "joined": "2026-11-11T02:58:21.862Z",
+      "days_in": 30,
+      "days_left_to_90": 60,
+      "graduated": false
     },
     {
-      "name": "Maryem ALEGRE BARRY",
-      "email": "maryem.alegre01@gmail.com",
-      "joined": "2026-07-02T18:57:37.929Z",
-      "days_in": 161,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Angelina Feliz",
+      "email": "angelina.arlette@hotmail.com",
+      "joined": "2026-11-11T02:53:38.290Z",
+      "days_in": 30,
+      "days_left_to_90": 60,
+      "graduated": false
     },
     {
-      "name": "Malayka Rouse",
-      "email": "laykarouse@hotmail.com",
-      "joined": "2026-07-03T21:01:29.485Z",
-      "days_in": 159,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Dela Deba",
+      "email": "deladskyfallia@gmail.com",
+      "joined": "2026-11-10T22:21:58.867Z",
+      "days_in": 30,
+      "days_left_to_90": 60,
+      "graduated": false
     },
     {
-      "name": "Navalth Wollnik",
-      "email": "ngw304@gmail.com",
-      "joined": "2026-07-07T00:00:21.021Z",
-      "days_in": 156,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Liz Leree",
+      "email": "lizethlskyfallia@gmail.com",
+      "joined": "2026-11-09T18:42:24.431Z",
+      "days_in": 31,
+      "days_left_to_90": 59,
+      "graduated": false
     },
     {
-      "name": "Jazmin Sandoval",
-      "email": "jazminsol94@gmail.com",
-      "joined": "2026-07-07T01:58:07.434Z",
-      "days_in": 156,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Eylen Acosta",
+      "email": "eylenaskyfallia@gmail.com",
+      "joined": "2026-11-08T04:30:11.200Z",
+      "days_in": 32,
+      "days_left_to_90": 58,
+      "graduated": false
     },
     {
-      "name": "Kay Thwe",
-      "email": "kaythwe2302@gmail.com",
-      "joined": "2026-07-07T15:30:29.434Z",
-      "days_in": 156,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Isabella Buitrago",
+      "email": "isabskyfallia@gmail.com",
+      "joined": "2026-11-06T18:48:18.344Z",
+      "days_in": 34,
+      "days_left_to_90": 56,
+      "graduated": false
     },
     {
-      "name": "Tereza Hrub\u00e1",
-      "email": "hrubatereza77@gmail.com",
-      "joined": "2026-07-07T17:18:46.945Z",
-      "days_in": 156,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Casandra Taft",
+      "email": "taftcasandra@gmail.com",
+      "joined": "2026-11-06T14:11:29.669Z",
+      "days_in": 34,
+      "days_left_to_90": 56,
+      "graduated": false
     },
     {
-      "name": "Kathryn Brees",
-      "email": "kathryn.c.brees@gmail.com",
-      "joined": "2026-07-10T00:29:31.533Z",
-      "days_in": 153,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Duniya Banda",
+      "email": "duniyabskyfallia@gmail.com",
+      "joined": "2026-11-02T19:19:13.960Z",
+      "days_in": 38,
+      "days_left_to_90": 52,
+      "graduated": false
     },
     {
-      "name": "Arianna Angel Gamboa",
-      "email": "ariannaaaa4444@gmail.com",
-      "joined": "2026-07-10T21:18:47.035Z",
-      "days_in": 152,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "MaKayla McKerchar",
+      "email": "makaylamckerchar@hotmail.com",
+      "joined": "2026-10-29T03:53:54.406Z",
+      "days_in": 43,
+      "days_left_to_90": 47,
+      "graduated": false
     },
     {
-      "name": "Angeline Acevedo",
-      "email": "angelineacevv@gmail.com",
-      "joined": "2026-07-10T22:54:03.110Z",
-      "days_in": 152,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Yasmine Sayenko",
+      "email": "yasminesayenko9@gmail.com",
+      "joined": "2026-10-26T19:19:46.129Z",
+      "days_in": 45,
+      "days_left_to_90": 45,
+      "graduated": false
     },
     {
-      "name": "Yarely Mascareno",
-      "email": "yarelyvegaamascareno@gmail.com",
-      "joined": "2026-07-11T00:42:18.331Z",
-      "days_in": 152,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Katherine Mercedes",
+      "email": "katherinemercedes5@gmail.com",
+      "joined": "2026-10-21T22:29:04.737Z",
+      "days_in": 50,
+      "days_left_to_90": 40,
+      "graduated": false
     },
     {
-      "name": "Vivianna Villegas",
-      "email": "villegasvivianna6@gmail.com",
-      "joined": "2026-07-12T04:24:26.706Z",
-      "days_in": 151,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Hannah Henderson",
+      "email": "hannahhenderson711@gmail.com",
+      "joined": "2026-10-20T16:01:23.299Z",
+      "days_in": 51,
+      "days_left_to_90": 39,
+      "graduated": false
     },
     {
-      "name": "Viktoria Nagy",
-      "email": "n_carola@yahoo.com",
-      "joined": "2026-07-14T16:27:15.225Z",
-      "days_in": 149,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Saryah Pittman",
+      "email": "saryahpskyfallia@gmail.com",
+      "joined": "2026-10-18T17:32:55.108Z",
+      "days_in": 53,
+      "days_left_to_90": 37,
+      "graduated": false
     },
     {
-      "name": "Mersida Vasija",
-      "email": "mersi.vasija@icloud.com",
-      "joined": "2026-07-14T19:07:12.722Z",
-      "days_in": 149,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Kate Bosco",
+      "email": "katebskyfallia@gmail.com",
+      "joined": "2026-10-18T09:59:24.841Z",
+      "days_in": 53,
+      "days_left_to_90": 37,
+      "graduated": false
     },
     {
-      "name": "Neetika Thapa",
-      "email": "neetika.thapa2@gmail.com",
-      "joined": "2026-07-16T02:29:06.728Z",
-      "days_in": 147,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Daniela Torres",
-      "email": "danidesert10@gmail.com",
-      "joined": "2026-07-16T15:12:15.705Z",
-      "days_in": 147,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Jocelyn Bernal",
-      "email": "jbernalll@yahoo.com",
-      "joined": "2026-07-16T20:35:19.989Z",
-      "days_in": 146,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Katy Salgado Ramirez",
-      "email": "kramirezz1216@gmail.com",
-      "joined": "2026-07-16T22:35:38.582Z",
-      "days_in": 146,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Shreya Sharma",
-      "email": "shreyasskyfallia@gmail.com",
-      "joined": "2026-07-19T02:31:59.243Z",
-      "days_in": 144,
-      "days_left_to_90": 0,
-      "graduated": true
+      "name": "Elsie Maina",
+      "email": "elsie.maina19@gmail.com",
+      "joined": "2026-10-16T22:17:04.841Z",
+      "days_in": 55,
+      "days_left_to_90": 35,
+      "graduated": false
     },
     {
       "name": "Larissa Leach",
-      "email": "larissaleach03@gmail.com",
-      "joined": "2026-07-21T14:34:02.238Z",
-      "days_in": 142,
+      "email": "leachlarissa1@gmail.com",
+      "joined": "2026-10-15T16:21:02.157Z",
+      "days_in": 56,
+      "days_left_to_90": 34,
+      "graduated": false
+    },
+    {
+      "name": "Samantha Chan",
+      "email": "samanthacskyfallia@gmail.com",
+      "joined": "2026-10-14T09:06:08.168Z",
+      "days_in": 57,
+      "days_left_to_90": 33,
+      "graduated": false
+    },
+    {
+      "name": "Solana Jaramillo",
+      "email": "solanajskyfallia@gmail.com",
+      "joined": "2026-10-13T15:47:48.594Z",
+      "days_in": 58,
+      "days_left_to_90": 32,
+      "graduated": false
+    },
+    {
+      "name": "Samantha Chan",
+      "email": "sam98kei@gmail.com",
+      "joined": "2026-10-13T01:32:13.477Z",
+      "days_in": 59,
+      "days_left_to_90": 31,
+      "graduated": false
+    },
+    {
+      "name": "Thalia Aguayo",
+      "email": "thaliaaguayo956@gmail.com",
+      "joined": "2026-10-10T21:37:00.430Z",
+      "days_in": 61,
+      "days_left_to_90": 29,
+      "graduated": false
+    },
+    {
+      "name": "Annie Allen",
+      "email": "anniekay911@gmail.com",
+      "joined": "2026-10-08T21:56:25.309Z",
+      "days_in": 63,
+      "days_left_to_90": 27,
+      "graduated": false
+    },
+    {
+      "name": "Lola Patton",
+      "email": "lolapatton007@gmail.com",
+      "joined": "2026-10-07T14:31:34.046Z",
+      "days_in": 64,
+      "days_left_to_90": 26,
+      "graduated": false
+    },
+    {
+      "name": "Alondra Roblero-Hernandez",
+      "email": "alondrarhskyfallia@gmail.com",
+      "joined": "2026-10-03T15:37:19.409Z",
+      "days_in": 68,
+      "days_left_to_90": 22,
+      "graduated": false
+    },
+    {
+      "name": "Camila Rufino",
+      "email": "rufinoscamila562@gmail.com",
+      "joined": "2026-10-03T00:54:36.627Z",
+      "days_in": 69,
+      "days_left_to_90": 21,
+      "graduated": false
+    },
+    {
+      "name": "Juliette Lachance",
+      "email": "juliettelachance24@gmail.com",
+      "joined": "2026-10-02T00:57:35.391Z",
+      "days_in": 70,
+      "days_left_to_90": 20,
+      "graduated": false
+    },
+    {
+      "name": "Marylin Mahecha",
+      "email": "marylinmskyfallia@gmail.com",
+      "joined": "2026-10-01T19:29:38.747Z",
+      "days_in": 70,
+      "days_left_to_90": 20,
+      "graduated": false
+    },
+    {
+      "name": "CHRISTINA SANCHEZ",
+      "email": "christinasellsny@gmail.com",
+      "joined": "2026-09-28T14:04:24.667Z",
+      "days_in": 73,
+      "days_left_to_90": 17,
+      "graduated": false
+    },
+    {
+      "name": "Fabiana Castro",
+      "email": "fabianacskyfallia@gmail.com",
+      "joined": "2026-09-14T20:09:35.840Z",
+      "days_in": 87,
+      "days_left_to_90": 3,
+      "graduated": false
+    },
+    {
+      "name": "Natasha Hopwood",
+      "email": "hopwoodnatasha7@gmail.com",
+      "joined": "2026-09-11T20:02:29.622Z",
+      "days_in": 90,
       "days_left_to_90": 0,
       "graduated": true
     },
     {
-      "name": "Hannah Cancino",
-      "email": "hannahcskyfallia@gmail.com",
-      "joined": "2026-07-22T15:39:05.432Z",
-      "days_in": 141,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Illy-Anna Anderson",
-      "email": "illyanna.anderson@icloud.com",
-      "joined": "2026-07-23T01:06:03.837Z",
-      "days_in": 140,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Rochelle Hart",
-      "email": "hrochelle839@gmail.com",
-      "joined": "2026-07-27T14:37:33.888Z",
-      "days_in": 136,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Janine Ordaz",
-      "email": "jkordazskyfallia@gmail.com",
-      "joined": "2026-07-30T20:44:06.681Z",
-      "days_in": 132,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Jazlynn Bulock",
-      "email": "jazlynn.emani@icloud.com",
-      "joined": "2026-07-30T21:42:20.564Z",
-      "days_in": 132,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Maddie Archbold",
-      "email": "maddiewintersky@gmail.com",
-      "joined": "2026-07-31T17:00:22.786Z",
-      "days_in": 132,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Sophie Couture",
-      "email": "couturesophie21@gmail.com",
-      "joined": "2026-08-02T17:57:28.972Z",
-      "days_in": 130,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Maryam Sajjad",
-      "email": "maryamxwork2@gmail.com",
-      "joined": "2026-08-06T15:30:00.010Z",
-      "days_in": 126,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Mollie Cates",
-      "email": "mollieadalynn.08@gmail.com",
-      "joined": "2026-08-07T15:48:05.412Z",
-      "days_in": 125,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Margot Courtoglous",
-      "email": "margotc26@icloud.com",
-      "joined": "2026-08-08T00:33:37.638Z",
-      "days_in": 124,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Victoria Lapierre",
-      "email": "vlapierre3940@gmail.com",
-      "joined": "2026-08-08T23:12:09.712Z",
-      "days_in": 123,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Betelihem Asres",
-      "email": "betelihemaskyfallai@gmail.com",
-      "joined": "2026-08-11T05:34:49.725Z",
-      "days_in": 121,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Lina Map",
-      "email": "linamap25@gmail.com",
-      "joined": "2026-08-12T02:18:22.486Z",
-      "days_in": 120,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Edwina Giadyu",
-      "email": "edwinabestman1994@gmail.com",
-      "joined": "2026-08-12T12:33:24.157Z",
-      "days_in": 120,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Katie Symonds",
-      "email": "katiesskyfallia@gmail.com",
-      "joined": "2026-08-13T01:13:25.347Z",
-      "days_in": 119,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Nora Leonard",
-      "email": "noralskyfallia@gmail.com",
-      "joined": "2026-08-14T19:51:39.859Z",
-      "days_in": 117,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Mariama Jalloh",
-      "email": "mari.jalloh237@gmail.com",
-      "joined": "2026-08-15T18:18:39.188Z",
-      "days_in": 117,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Nana Ibrahim",
-      "email": "nanaiskyfallia@gmail.com",
-      "joined": "2026-08-16T21:59:56.463Z",
-      "days_in": 115,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Alejandra Villegas-Tshuma",
-      "email": "alejandravtskyfallia@gmail.com",
-      "joined": "2026-08-17T02:51:04.978Z",
-      "days_in": 115,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Kiara Rivera",
-      "email": "kiara.rivera913@yahoo.com",
-      "joined": "2026-08-21T17:08:38.709Z",
-      "days_in": 111,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Makenzie Thompson",
-      "email": "makenzietskyfallia@gmail.com",
-      "joined": "2026-08-22T17:31:39.445Z",
-      "days_in": 110,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Maria Alonso",
-      "email": "malonsotoa17@gmail.com",
-      "joined": "2026-08-23T16:10:33.935Z",
-      "days_in": 109,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Alexa Carreto",
-      "email": "alexacarreto@gmail.com",
-      "joined": "2026-08-23T16:40:40.128Z",
-      "days_in": 109,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Jessica Bienvenue",
-      "email": "jbienvenue@baypath.edu",
-      "joined": "2026-08-24T21:48:50.146Z",
-      "days_in": 107,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Kelsey Ntamark",
-      "email": "kelseyntamark51@gmail.com",
-      "joined": "2026-08-25T15:20:49.383Z",
-      "days_in": 107,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Sandrine Wemeni",
-      "email": "sandrinewskyfallia@gmail.com",
-      "joined": "2026-08-25T17:14:15.259Z",
-      "days_in": 107,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Alexandra Davis",
-      "email": "davisalexandra27@gmail.com",
-      "joined": "2026-08-26T00:26:42.661Z",
-      "days_in": 106,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Vanessa Nguyen",
-      "email": "vanessanskyfallia@gmail.com",
-      "joined": "2026-09-01T13:49:37.493Z",
-      "days_in": 100,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Mackenzie Huebner",
-      "email": "huebnermackenzie84@gmail.com",
-      "joined": "2026-09-01T17:14:37.862Z",
-      "days_in": 100,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Lara Wood",
-      "email": "laraw01@hotmail.com",
-      "joined": "2026-09-03T01:55:14.727Z",
-      "days_in": 98,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Ava Rains",
-      "email": "avarskyfallia@gmail.com",
-      "joined": "2026-09-09T02:29:57.130Z",
+      "name": "Taylor Meredith",
+      "email": "taylormskyfallia@gmail.com",
+      "joined": "2026-09-10T00:57:45.460Z",
       "days_in": 92,
       "days_left_to_90": 0,
       "graduated": true
@@ -546,364 +378,540 @@
       "graduated": true
     },
     {
-      "name": "Taylor Meredith",
-      "email": "taylormskyfallia@gmail.com",
-      "joined": "2026-09-10T00:57:45.460Z",
-      "days_in": 91,
+      "name": "Ava Rains",
+      "email": "avarskyfallia@gmail.com",
+      "joined": "2026-09-09T02:29:57.130Z",
+      "days_in": 93,
       "days_left_to_90": 0,
       "graduated": true
     },
     {
-      "name": "Natasha Hopwood",
-      "email": "hopwoodnatasha7@gmail.com",
-      "joined": "2026-09-11T20:02:29.622Z",
-      "days_in": 89,
-      "days_left_to_90": 1,
-      "graduated": false
+      "name": "Lara Wood",
+      "email": "laraw01@hotmail.com",
+      "joined": "2026-09-03T01:55:14.727Z",
+      "days_in": 99,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Fabiana Castro",
-      "email": "fabianacskyfallia@gmail.com",
-      "joined": "2026-09-14T20:09:35.840Z",
-      "days_in": 86,
-      "days_left_to_90": 4,
-      "graduated": false
+      "name": "Mackenzie Huebner",
+      "email": "huebnermackenzie84@gmail.com",
+      "joined": "2026-09-01T17:14:37.862Z",
+      "days_in": 100,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "CHRISTINA SANCHEZ",
-      "email": "christinasellsny@gmail.com",
-      "joined": "2026-09-28T14:04:24.667Z",
-      "days_in": 73,
-      "days_left_to_90": 17,
-      "graduated": false
+      "name": "Vanessa Nguyen",
+      "email": "vanessanskyfallia@gmail.com",
+      "joined": "2026-09-01T13:49:37.493Z",
+      "days_in": 100,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Marylin Mahecha",
-      "email": "marylinmskyfallia@gmail.com",
-      "joined": "2026-10-01T19:29:38.747Z",
-      "days_in": 70,
-      "days_left_to_90": 20,
-      "graduated": false
+      "name": "Alexandra Davis",
+      "email": "davisalexandra27@gmail.com",
+      "joined": "2026-08-26T00:26:42.661Z",
+      "days_in": 107,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Juliette Lachance",
-      "email": "juliettelachance24@gmail.com",
-      "joined": "2026-10-02T00:57:35.391Z",
-      "days_in": 69,
-      "days_left_to_90": 21,
-      "graduated": false
+      "name": "Sandrine Wemeni",
+      "email": "sandrinewskyfallia@gmail.com",
+      "joined": "2026-08-25T17:14:15.259Z",
+      "days_in": 107,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Camila Rufino",
-      "email": "rufinoscamila562@gmail.com",
-      "joined": "2026-10-03T00:54:36.627Z",
-      "days_in": 68,
-      "days_left_to_90": 22,
-      "graduated": false
+      "name": "Kelsey Ntamark",
+      "email": "kelseyntamark51@gmail.com",
+      "joined": "2026-08-25T15:20:49.383Z",
+      "days_in": 107,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Alondra Roblero-Hernandez",
-      "email": "alondrarhskyfallia@gmail.com",
-      "joined": "2026-10-03T15:37:19.409Z",
-      "days_in": 68,
-      "days_left_to_90": 22,
-      "graduated": false
+      "name": "Jessica Bienvenue",
+      "email": "jbienvenue@baypath.edu",
+      "joined": "2026-08-24T21:48:50.146Z",
+      "days_in": 108,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Lola Patton",
-      "email": "lolapatton007@gmail.com",
-      "joined": "2026-10-07T14:31:34.046Z",
-      "days_in": 64,
-      "days_left_to_90": 26,
-      "graduated": false
+      "name": "Alexa Carreto",
+      "email": "alexacarreto@gmail.com",
+      "joined": "2026-08-23T16:40:40.128Z",
+      "days_in": 109,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Annie Allen",
-      "email": "anniekay911@gmail.com",
-      "joined": "2026-10-08T21:56:25.309Z",
-      "days_in": 62,
-      "days_left_to_90": 28,
-      "graduated": false
+      "name": "Maria Alonso",
+      "email": "malonsotoa17@gmail.com",
+      "joined": "2026-08-23T16:10:33.935Z",
+      "days_in": 109,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Thalia Aguayo",
-      "email": "thaliaaguayo956@gmail.com",
-      "joined": "2026-10-10T21:37:00.430Z",
-      "days_in": 60,
-      "days_left_to_90": 30,
-      "graduated": false
+      "name": "Makenzie Thompson",
+      "email": "makenzietskyfallia@gmail.com",
+      "joined": "2026-08-22T17:31:39.445Z",
+      "days_in": 110,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Samantha Chan",
-      "email": "sam98kei@gmail.com",
-      "joined": "2026-10-13T01:32:13.477Z",
-      "days_in": 58,
-      "days_left_to_90": 32,
-      "graduated": false
+      "name": "Kiara Rivera",
+      "email": "kiara.rivera913@yahoo.com",
+      "joined": "2026-08-21T17:08:38.709Z",
+      "days_in": 111,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Solana Jaramillo",
-      "email": "solanajskyfallia@gmail.com",
-      "joined": "2026-10-13T15:47:48.594Z",
-      "days_in": 58,
-      "days_left_to_90": 32,
-      "graduated": false
+      "name": "Alejandra Villegas-Tshuma",
+      "email": "alejandravtskyfallia@gmail.com",
+      "joined": "2026-08-17T02:51:04.978Z",
+      "days_in": 116,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Samantha Chan",
-      "email": "samanthacskyfallia@gmail.com",
-      "joined": "2026-10-14T09:06:08.168Z",
-      "days_in": 57,
-      "days_left_to_90": 33,
-      "graduated": false
+      "name": "Nana Ibrahim",
+      "email": "nanaiskyfallia@gmail.com",
+      "joined": "2026-08-16T21:59:56.463Z",
+      "days_in": 116,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Mariama Jalloh",
+      "email": "mari.jalloh237@gmail.com",
+      "joined": "2026-08-15T18:18:39.188Z",
+      "days_in": 117,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Nora Leonard",
+      "email": "noralskyfallia@gmail.com",
+      "joined": "2026-08-14T19:51:39.859Z",
+      "days_in": 118,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Katie Symonds",
+      "email": "katiesskyfallia@gmail.com",
+      "joined": "2026-08-13T01:13:25.347Z",
+      "days_in": 120,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Edwina Giadyu",
+      "email": "edwinabestman1994@gmail.com",
+      "joined": "2026-08-12T12:33:24.157Z",
+      "days_in": 120,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Lina Map",
+      "email": "linamap25@gmail.com",
+      "joined": "2026-08-12T02:18:22.486Z",
+      "days_in": 121,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Betelihem Asres",
+      "email": "betelihemaskyfallai@gmail.com",
+      "joined": "2026-08-11T05:34:49.725Z",
+      "days_in": 121,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Victoria Lapierre",
+      "email": "vlapierre3940@gmail.com",
+      "joined": "2026-08-08T23:12:09.712Z",
+      "days_in": 124,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Margot Courtoglous",
+      "email": "margotc26@icloud.com",
+      "joined": "2026-08-08T00:33:37.638Z",
+      "days_in": 125,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Mollie Cates",
+      "email": "mollieadalynn.08@gmail.com",
+      "joined": "2026-08-07T15:48:05.412Z",
+      "days_in": 125,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Maryam Sajjad",
+      "email": "maryamxwork2@gmail.com",
+      "joined": "2026-08-06T15:30:00.010Z",
+      "days_in": 126,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Sophie Couture",
+      "email": "couturesophie21@gmail.com",
+      "joined": "2026-08-02T17:57:28.972Z",
+      "days_in": 130,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Maddie Archbold",
+      "email": "maddiewintersky@gmail.com",
+      "joined": "2026-07-31T17:00:22.786Z",
+      "days_in": 132,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Jazlynn Bulock",
+      "email": "jazlynn.emani@icloud.com",
+      "joined": "2026-07-30T21:42:20.564Z",
+      "days_in": 133,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Janine Ordaz",
+      "email": "jkordazskyfallia@gmail.com",
+      "joined": "2026-07-30T20:44:06.681Z",
+      "days_in": 133,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Rochelle Hart",
+      "email": "hrochelle839@gmail.com",
+      "joined": "2026-07-27T14:37:33.888Z",
+      "days_in": 136,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Illy-Anna Anderson",
+      "email": "illyanna.anderson@icloud.com",
+      "joined": "2026-07-23T01:06:03.837Z",
+      "days_in": 141,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Hannah Cancino",
+      "email": "hannahcskyfallia@gmail.com",
+      "joined": "2026-07-22T15:39:05.432Z",
+      "days_in": 141,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
       "name": "Larissa Leach",
-      "email": "leachlarissa1@gmail.com",
-      "joined": "2026-10-15T16:21:02.157Z",
-      "days_in": 56,
-      "days_left_to_90": 34,
-      "graduated": false
+      "email": "larissaleach03@gmail.com",
+      "joined": "2026-07-21T14:34:02.238Z",
+      "days_in": 142,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Elsie Maina",
-      "email": "elsie.maina19@gmail.com",
-      "joined": "2026-10-16T22:17:04.841Z",
-      "days_in": 54,
-      "days_left_to_90": 36,
-      "graduated": false
+      "name": "Shreya Sharma",
+      "email": "shreyasskyfallia@gmail.com",
+      "joined": "2026-07-19T02:31:59.243Z",
+      "days_in": 145,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Kate Bosco",
-      "email": "katebskyfallia@gmail.com",
-      "joined": "2026-10-18T09:59:24.841Z",
-      "days_in": 53,
-      "days_left_to_90": 37,
-      "graduated": false
+      "name": "Katy Salgado Ramirez",
+      "email": "kramirezz1216@gmail.com",
+      "joined": "2026-07-16T22:35:38.582Z",
+      "days_in": 147,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Saryah Pittman",
-      "email": "saryahpskyfallia@gmail.com",
-      "joined": "2026-10-18T17:32:55.108Z",
-      "days_in": 53,
-      "days_left_to_90": 37,
-      "graduated": false
+      "name": "Jocelyn Bernal",
+      "email": "jbernalll@yahoo.com",
+      "joined": "2026-07-16T20:35:19.989Z",
+      "days_in": 147,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Hannah Henderson",
-      "email": "hannahhenderson711@gmail.com",
-      "joined": "2026-10-20T16:01:23.299Z",
-      "days_in": 51,
-      "days_left_to_90": 39,
-      "graduated": false
+      "name": "Daniela Torres",
+      "email": "danidesert10@gmail.com",
+      "joined": "2026-07-16T15:12:15.705Z",
+      "days_in": 147,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Katherine Mercedes",
-      "email": "katherinemercedes5@gmail.com",
-      "joined": "2026-10-21T22:29:04.737Z",
-      "days_in": 49,
-      "days_left_to_90": 41,
-      "graduated": false
+      "name": "Neetika Thapa",
+      "email": "neetika.thapa2@gmail.com",
+      "joined": "2026-07-16T02:29:06.728Z",
+      "days_in": 148,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Yasmine Sayenko",
-      "email": "yasminesayenko9@gmail.com",
-      "joined": "2026-10-26T19:19:46.129Z",
-      "days_in": 45,
-      "days_left_to_90": 45,
-      "graduated": false
+      "name": "Mersida Vasija",
+      "email": "mersi.vasija@icloud.com",
+      "joined": "2026-07-14T19:07:12.722Z",
+      "days_in": 149,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "MaKayla McKerchar",
-      "email": "makaylamckerchar@hotmail.com",
-      "joined": "2026-10-29T03:53:54.406Z",
-      "days_in": 42,
-      "days_left_to_90": 48,
-      "graduated": false
+      "name": "Viktoria Nagy",
+      "email": "n_carola@yahoo.com",
+      "joined": "2026-07-14T16:27:15.225Z",
+      "days_in": 149,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Duniya Banda",
-      "email": "duniyabskyfallia@gmail.com",
-      "joined": "2026-11-02T19:19:13.960Z",
-      "days_in": 38,
-      "days_left_to_90": 52,
-      "graduated": false
+      "name": "Vivianna Villegas",
+      "email": "villegasvivianna6@gmail.com",
+      "joined": "2026-07-12T04:24:26.706Z",
+      "days_in": 151,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Casandra Taft",
-      "email": "taftcasandra@gmail.com",
-      "joined": "2026-11-06T14:11:29.669Z",
-      "days_in": 34,
-      "days_left_to_90": 56,
-      "graduated": false
+      "name": "Yarely Mascareno",
+      "email": "yarelyvegaamascareno@gmail.com",
+      "joined": "2026-07-11T00:42:18.331Z",
+      "days_in": 153,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Isabella Buitrago",
-      "email": "isabskyfallia@gmail.com",
-      "joined": "2026-11-06T18:48:18.344Z",
-      "days_in": 34,
-      "days_left_to_90": 56,
-      "graduated": false
+      "name": "Angeline Acevedo",
+      "email": "angelineacevv@gmail.com",
+      "joined": "2026-07-10T22:54:03.110Z",
+      "days_in": 153,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Eylen Acosta",
-      "email": "eylenaskyfallia@gmail.com",
-      "joined": "2026-11-08T04:30:11.200Z",
-      "days_in": 32,
-      "days_left_to_90": 58,
-      "graduated": false
+      "name": "Arianna Angel Gamboa",
+      "email": "ariannaaaa4444@gmail.com",
+      "joined": "2026-07-10T21:18:47.035Z",
+      "days_in": 153,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Liz Leree",
-      "email": "lizethlskyfallia@gmail.com",
-      "joined": "2026-11-09T18:42:24.431Z",
-      "days_in": 31,
-      "days_left_to_90": 59,
-      "graduated": false
+      "name": "Kathryn Brees",
+      "email": "kathryn.c.brees@gmail.com",
+      "joined": "2026-07-10T00:29:31.533Z",
+      "days_in": 154,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Dela Deba",
-      "email": "deladskyfallia@gmail.com",
-      "joined": "2026-11-10T22:21:58.867Z",
-      "days_in": 29,
-      "days_left_to_90": 61,
-      "graduated": false
+      "name": "Tereza Hrub\u00e1",
+      "email": "hrubatereza77@gmail.com",
+      "joined": "2026-07-07T17:18:46.945Z",
+      "days_in": 156,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Angelina Feliz",
-      "email": "angelina.arlette@hotmail.com",
-      "joined": "2026-11-11T02:53:38.290Z",
-      "days_in": 29,
-      "days_left_to_90": 61,
-      "graduated": false
+      "name": "Kay Thwe",
+      "email": "kaythwe2302@gmail.com",
+      "joined": "2026-07-07T15:30:29.434Z",
+      "days_in": 156,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Crystal Corkish",
-      "email": "crystalcskyfallia@gmail.com",
-      "joined": "2026-11-11T02:58:21.862Z",
-      "days_in": 29,
-      "days_left_to_90": 61,
-      "graduated": false
+      "name": "Jazmin Sandoval",
+      "email": "jazminsol94@gmail.com",
+      "joined": "2026-07-07T01:58:07.434Z",
+      "days_in": 157,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Autumn Robles",
-      "email": "peakstride.perf@icloud.com",
-      "joined": "2026-11-13T01:10:51.955Z",
-      "days_in": 27,
-      "days_left_to_90": 63,
-      "graduated": false
+      "name": "Navalth Wollnik",
+      "email": "ngw304@gmail.com",
+      "joined": "2026-07-07T00:00:21.021Z",
+      "days_in": 157,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Aryanna Perez",
-      "email": "aryannapskyfallia@gmail.com",
-      "joined": "2026-11-13T18:59:11.098Z",
-      "days_in": 27,
-      "days_left_to_90": 63,
-      "graduated": false
+      "name": "Malayka Rouse",
+      "email": "laykarouse@hotmail.com",
+      "joined": "2026-07-03T21:01:29.485Z",
+      "days_in": 160,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Dayanna Martinez",
-      "email": "dayannamartinez0406@gmail.com",
-      "joined": "2026-11-14T20:41:33.732Z",
-      "days_in": 25,
-      "days_left_to_90": 65,
-      "graduated": false
+      "name": "Maryem ALEGRE BARRY",
+      "email": "maryem.alegre01@gmail.com",
+      "joined": "2026-07-02T18:57:37.929Z",
+      "days_in": 161,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Anna Bevza",
-      "email": "annab070707@gmail.com",
-      "joined": "2026-11-16T22:07:48.625Z",
-      "days_in": 23,
-      "days_left_to_90": 67,
-      "graduated": false
+      "name": "Sara Bibaut",
+      "email": "sarabibaut@gmail.com",
+      "joined": "2026-07-02T15:54:58.594Z",
+      "days_in": 161,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Danielle Stainrod",
-      "email": "danielle.stainrod@gmail.com",
-      "joined": "2026-11-17T17:00:05.056Z",
-      "days_in": 23,
-      "days_left_to_90": 67,
-      "graduated": false
+      "name": "Dena Hindi",
+      "email": "dena.hindi@gmail.com",
+      "joined": "2026-06-30T23:58:55.608Z",
+      "days_in": 163,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Katherine W.",
-      "email": "katwskyfallia@gmail.com",
-      "joined": "2026-11-18T19:18:32.742Z",
-      "days_in": 22,
-      "days_left_to_90": 68,
-      "graduated": false
+      "name": "Laci Dryden",
+      "email": "lmdryden03@gmail.com",
+      "joined": "2026-06-29T23:32:59.310Z",
+      "days_in": 164,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Amanda Krug",
-      "email": "amandalynnkrug@icloud.com",
-      "joined": "2026-11-18T21:30:43.544Z",
-      "days_in": 21,
-      "days_left_to_90": 69,
-      "graduated": false
+      "name": "Vanessa Nguyen",
+      "email": "vanessa.nguyyen@gmail.com",
+      "joined": "2026-06-29T21:40:59.514Z",
+      "days_in": 164,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Lauren Watson",
-      "email": "18laurenwatson@gmail.com",
-      "joined": "2026-11-23T21:57:11.900Z",
-      "days_in": 16,
-      "days_left_to_90": 74,
-      "graduated": false
+      "name": "Gabriella Faulds",
+      "email": "g.faulds@outlook.com",
+      "joined": "2026-06-27T03:17:04.020Z",
+      "days_in": 167,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Jian Kim",
-      "email": "jiankim779@gmail.com",
-      "joined": "2026-11-25T20:10:33.600Z",
-      "days_in": 14,
-      "days_left_to_90": 76,
-      "graduated": false
+      "name": "Peyton Raper",
+      "email": "peytonraper@gmail.com",
+      "joined": "2026-06-26T13:41:33.300Z",
+      "days_in": 167,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Alejandra Alvarez Pagan",
-      "email": "alejandraaskyfallia@gmail.com",
-      "joined": "2026-12-01T07:41:05.675Z",
-      "days_in": 9,
-      "days_left_to_90": 81,
-      "graduated": false
+      "name": "Andrea Handy-Rubio",
+      "email": "andreahandyrubio@gmail.com",
+      "joined": "2026-06-25T00:35:28.055Z",
+      "days_in": 169,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Zara Iqra",
-      "email": "zaraiskyfallia@gmail.com",
-      "joined": "2026-12-03T18:28:28.369Z",
-      "days_in": 7,
-      "days_left_to_90": 83,
-      "graduated": false
+      "name": "Selena Barajas",
+      "email": "stbarajas19@gmail.com",
+      "joined": "2026-06-22T15:55:39.858Z",
+      "days_in": 171,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Chelsea Stubbs",
-      "email": "chelseaa405@gmail.com",
-      "joined": "2026-12-05T17:58:00.111Z",
-      "days_in": 5,
-      "days_left_to_90": 85,
-      "graduated": false
+      "name": "Ella Smith",
+      "email": "ellaanigh@gmail.com",
+      "joined": "2026-06-20T17:43:33.386Z",
+      "days_in": 173,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Naviah Morris",
-      "email": "naviahmskyfallia@gmail.com",
-      "joined": "2026-12-08T07:08:58.888Z",
-      "days_in": 2,
-      "days_left_to_90": 88,
-      "graduated": false
+      "name": "Marwah Ghulam",
+      "email": "marwahghulam77@gmail.com",
+      "joined": "2026-06-20T17:15:10.831Z",
+      "days_in": 173,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Trinitee Roberson",
-      "email": "triniteerskyfallia@gmail.com",
-      "joined": "2026-12-09T20:53:05.139Z",
-      "days_in": 0,
-      "days_left_to_90": 90,
-      "graduated": false
+      "name": "Alexandra Sherman",
+      "email": "alexandra.sherman20@gmail.com",
+      "joined": "2026-06-20T02:33:48.164Z",
+      "days_in": 174,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
-      "name": "Malenzie-Carol Spiller",
-      "email": "makenziesskyfallia@gmail.com",
-      "joined": "2026-12-10T09:04:10.588Z",
-      "days_in": 0,
-      "days_left_to_90": 90,
-      "graduated": false
+      "name": "Katerina Rovo",
+      "email": "sofiarovo2@gmail.com",
+      "joined": "2026-06-18T19:03:39.853Z",
+      "days_in": 175,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Lindsay To",
+      "email": "lindsaytong4@gmail.com",
+      "joined": "2026-06-17T23:07:17.461Z",
+      "days_in": 176,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Catalina Villalba-Gallego",
+      "email": "catalinagallego6800@gmail.com",
+      "joined": "2026-06-16T22:24:52.627Z",
+      "days_in": 177,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Massimo Alessio Nicolo",
+      "email": "massimo.nicolo88@gmail.com",
+      "joined": "2026-06-14T14:11:29.716Z",
+      "days_in": 179,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Mia Rose",
+      "email": "halo143101@gmail.com",
+      "joined": "2026-06-10T21:52:33.746Z",
+      "days_in": 183,
+      "days_left_to_90": 0,
+      "graduated": true
+    },
+    {
+      "name": "Amika Judnarain",
+      "email": "amikajudnarain57@gmail.com",
+      "joined": "2026-06-10T12:23:54.048Z",
+      "days_in": 183,
+      "days_left_to_90": 0,
+      "graduated": true
     }
   ],
   "commissions_confirmed": {
