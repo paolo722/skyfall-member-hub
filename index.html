@@ -402,8 +402,6 @@ function renderCommissions(data) {
   if (c.override_aop_pct) overridesHtml += `<div style="margin-bottom:6px;">AOP division override: <b style="color:var(--text);">${c.override_aop_pct}%</b> of AOP net profit (standing) — <span style="color:#f59e0b;">${c.override_status || 'status unknown'}</span></div>`;
   if (c.all_time_ledger_note) overridesHtml += `<div style="margin-top:10px; padding-top:10px; border-top:1px solid var(--border); font-size:12px; color:var(--muted);">${c.all_time_ledger_note}</div>`;
   document.getElementById('overridesBody').innerHTML = overridesHtml || 'No standing overrides on this account.';
-
-  document.getElementById('botCheckin').innerHTML = `<span class="tag">Quartermaster · Automated Weekly Update</span>Hey ${MEMBER_NAME.split(' ')[0]}! Confirmed commission status: ${c.status}. Total paid so far: $${(c.paid_usd||0).toLocaleString()} USD${c.paid_cad ? ' + $'+c.paid_cad.toLocaleString()+' CAD' : ''}. Let me know if anything looks off.`;
 }
 
 function renderCompanyYTD(data) {
@@ -428,8 +426,6 @@ function renderCompanyYTD(data) {
   html += '</table>';
   html += '<div style="margin-top:12px; padding-top:10px; border-top:1px solid var(--border); font-size:12px; color:#f59e0b;"><b>Not yet included:</b><br>' + y.blocked.map(b => '• ' + b).join('<br>') + '</div>';
   document.getElementById('overridesBody').innerHTML = html;
-
-  document.getElementById('botCheckin').innerHTML = `<span class="tag">Live Rail Pull · Jan 1 2026 → now</span>Gross: $${y.gross_usd.toLocaleString()} USD + $${y.gross_cad.toLocaleString()} CAD. Net: $${y.net_usd.toLocaleString()} USD + $${y.net_cad.toLocaleString()} CAD. Refreshes automatically every 6 hours direct from Stripe + Whop.`;
 }
 
 function renderRoleTabs(data) {
