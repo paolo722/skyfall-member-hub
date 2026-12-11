@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<title>Skyfall Member Hub - Demo</title>
+<style>
+  :root { --bg:#0b0d14; --card:#141821; --accent:#3b82f6; --accent2:#22c55e; --text:#e8eaf0; --muted:#8a90a6; --border:#232838; }
+  * { box-sizing:border-box; margin:0; padding:0; font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif; }
+  body { background:var(--bg); color:var(--text); padding:28px 32px; }
+  .wrap { max-width:1100px; margin:0 auto; }
+  .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:26px; }
+  .brand { font-size:20px; font-weight:800; letter-spacing:0.5px; }
+  .brand span { color:var(--accent); }
+  .userchip { display:flex; align-items:center; gap:10px; background:var(--card); border:1px solid var(--border); border-radius:30px; padding:6px 16px 6px 6px; font-size:13px; }
+  .avatar { width:30px; height:30px; border-radius:50%; background:linear-gradient(135deg,#3b82f6,#22c55e); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:12px; }
+
+  .tabs { display:flex; gap:8px; margin-bottom:22px; }
+  .tab { padding:9px 18px; border-radius:10px; background:var(--card); border:1px solid var(--border); font-size:13.5px; font-weight:600; cursor:pointer; color:var(--muted); }
+  .tab.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+
+  .panel { display:none; }
+  .panel.active { display:block; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px 24px; margin-bottom:18px; }
+  .card h2 { font-size:15px; margin-bottom:14px; color:var(--text); }
+  .card .label { font-size:11px; text-transform:uppercase; letter-spacing:1px; color:var(--muted); margin-bottom:4px; }
+
+  .progress-row { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:10px; }
+  .progress-row .big { font-size:26px; font-weight:800; }
+  .progress-row .sub { font-size:13px; color:var(--muted); }
+  .bar-bg { height:14px; background:#1c2130; border-radius:8px; overflow:hidden; margin-bottom:8px; }
+  .bar-fill { height:100%; background:linear-gradient(90deg,#3b82f6,#22c55e); border-radius:8px; transition:width .6s; }
+  .bar-caption { font-size:12px; color:var(--muted); }
+
+  .tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:16px; }
+  .tile { border:1px solid var(--border); border-radius:12px; padding:16px; background:#10131c; position:relative; }
+  .tile.locked { opacity:0.45; }
+  .tile .lock-badge { position:absolute; top:10px; right:10px; font-size:10px; background:#2a2f3d; color:var(--muted); padding:3px 8px; border-radius:20px; }
+  .tile h3 { font-size:14px; margin-bottom:6px; }
+  .tile p { font-size:11.5px; color:var(--muted); margin-bottom:10px; line-height:1.4; }
+  .tile button { width:100%; padding:8px; border-radius:8px; border:none; font-size:12px; font-weight:700; cursor:pointer; }
+  .tile.locked button { background:#2a2f3d; color:var(--muted); cursor:not-allowed; }
+  .tile.unlocked button { background:var(--accent2); color:#06281a; }
+
+  .stat-row { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:18px; }
+  .stat { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; }
+  .stat .label { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:0.5px; }
+  .stat .val { font-size:22px; font-weight:800; margin-top:4px; }
+  .stat .val.green { color:var(--accent2); }
+  .stat .val.blue { color:var(--accent); }
+
+  .form-row { display:flex; gap:10px; margin-bottom:14px; }
+  .form-row input, .form-row select { flex:1; background:#10131c; border:1px solid var(--border); color:var(--text); padding:10px 12px; border-radius:8px; font-size:13px; }
+  .form-row button { background:var(--accent); color:#fff; border:none; padding:10px 20px; border-radius:8px; font-weight:700; cursor:pointer; font-size:13px; }
+
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:9px 10px; text-align:left; border-bottom:1px solid var(--border); }
+  th { color:var(--muted); font-size:11px; text-transform:uppercase; letter-spacing:0.5px; font-weight:600; }
+  .badge { background:#1b2b1f; color:var(--accent2); padding:3px 9px; border-radius:20px; font-size:11px; font-weight:700; }
+
+  .bot-msg { background:#10131c; border:1px solid var(--border); border-left:4px solid var(--accent); border-radius:10px; padding:14px 16px; font-size:13px; line-height:1.6; color:#d6d9e3; }
+  .bot-msg .tag { font-size:10.5px; color:var(--accent); font-weight:800; letter-spacing:1px; text-transform:uppercase; margin-bottom:6px; display:block; }
+</style></head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brand">SKYFALL <span>MEMBER HUB</span></div>
+    <div class="userchip"><div class="avatar" id="avatarInitials">--</div> <span id="userNameChip">Loading...</span></div>
+  </div>
+
+  <div class="tabs">
+    <div class="tab active" onclick="showTab('progress')">My Progress</div>
+    <div class="tab" onclick="showTab('commissions')">My Commissions</div>
+  </div>
+
+  <!-- PROGRESS TAB -->
+  <div class="panel active" id="progress">
+    <div class="card">
+      <h2>Graduation Countdown</h2>
+      <div class="progress-row">
+        <div class="big" id="dayBig">Day -- <span class="sub">of 90</span></div>
+        <div class="sub" id="daysLeftLabel">-- days to graduation</div>
+      </div>
+      <div class="bar-bg"><div class="bar-fill" id="barFill" style="width:0%"></div></div>
+      <div class="bar-caption" id="barCaption">Loading real member data...</div>
+    </div>
+
+    <div class="card">
+      <h2>Internal Job Portal</h2>
+      <p style="font-size:12.5px;color:var(--muted);margin-bottom:4px;">Preview, these unlock once you graduate. Keep showing up!</p>
+      <div class="tiles">
+        <div class="tile locked"><span class="lock-badge">🔒 Unlocks Day 90</span>
+          <h3>Epigenetics</h3><p>Apply as an affiliate / operator for the Epigenetics division.</p>
+          <button disabled>Apply</button>
+        </div>
+        <div class="tile locked"><span class="lock-badge">🔒 Unlocks Day 90</span>
+          <h3>Fitness Operator Program</h3><p>Join the FOP team as a coach or sales operator.</p>
+          <button disabled>Apply</button>
+        </div>
+        <div class="tile locked"><span class="lock-badge">🔒 Unlocks Day 90</span>
+          <h3>AI Operator Program</h3><p>Build and sell AI automations as an AOP operator.</p>
+          <button disabled>Apply</button>
+        </div>
+        <div class="tile locked"><span class="lock-badge">🔒 Unlocks Day 90</span>
+          <h3>FIM Institute (Medical)</h3><p>Join David's medical/dental education track team.</p>
+          <button disabled>Apply</button>
+        </div>
+        <div class="tile locked"><span class="lock-badge">🔒 Unlocks Day 90</span>
+          <h3>Data Partner Program</h3><p>Become a referral affiliate for the data initiative.</p>
+          <button disabled>Apply</button>
+        </div>
+        <div class="tile unlocked">
+          <h3>Example: Unlocked View</h3><p>This is what a tile looks like once you hit Day 90.</p>
+          <button onclick="openApply('AI Operator Program')">Apply Now &rarr;</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" id="applyStatusCard" style="display:none;">
+      <h2>My Application</h2>
+      <div id="applyStatusBody"></div>
+    </div>
+  </div>
+
+  <!-- APPLY MODAL -->
+  <div id="applyModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.6); z-index:50; align-items:center; justify-content:center;">
+    <div style="background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; max-width:420px; width:90%;">
+      <h2 id="modalTitle" style="margin-bottom:10px;">Apply: AI Operator Program</h2>
+      <p style="font-size:12.5px; color:var(--muted); margin-bottom:16px;">Submit your interest, a Skyfall lead will review and reach out to schedule a screen.</p>
+      <div class="form-row" style="margin-bottom:10px;">
+        <input type="text" placeholder="Why this division? (optional)" id="applyNote" />
+      </div>
+      <div style="display:flex; gap:10px;">
+        <button onclick="submitApplication()" style="flex:1; background:var(--accent2); color:#06281a; border:none; padding:10px; border-radius:8px; font-weight:700; cursor:pointer;">Submit Application</button>
+        <button onclick="closeApply()" style="flex:1; background:#2a2f3d; color:var(--muted); border:none; padding:10px; border-radius:8px; font-weight:700; cursor:pointer;">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMMISSIONS TAB -->
+  <div class="panel" id="commissions">
+    <div class="stat-row">
+      <div class="stat"><div class="label">Total Paid (USD)</div><div class="val green" id="paidUsd">$0.00</div></div>
+      <div class="stat"><div class="label">Total Paid (CAD)</div><div class="val blue" id="paidCad">$0.00</div></div>
+      <div class="stat"><div class="label">Pending</div><div class="val" id="pendingVal">$0.00</div></div>
+      <div class="stat"><div class="label">Status</div><div class="val" id="statusVal" style="font-size:15px;">--</div></div>
+    </div>
+    <p id="noCommissionNote" style="display:none; font-size:12.5px; color:var(--muted); margin-bottom:18px;">No confirmed commission activity on file yet for this account, numbers will populate once a sale closes.</p>
+
+    <div class="card">
+      <h2>Log a Sale</h2>
+      <div class="form-row">
+        <input type="text" placeholder="Client name" />
+        <select><option>PIF</option><option>Installment</option></select>
+        <input type="text" placeholder="Amount ($)" />
+        <button>Submit Sale</button>
+      </div>
+      <p style="font-size:11.5px;color:var(--muted);">Commission is calculated automatically once submitted, no spreadsheet needed. (Coming online once the live sales-log backend is wired in.)</p>
+    </div>
+
+    <div class="card">
+      <h2>Overrides</h2>
+      <div id="overridesBody" style="font-size:13px; color:var(--muted);">No standing overrides on this account.</div>
+    </div>
+
+    <div class="card">
+      <h2>Weekly Bot Check-In</h2>
+      <div class="bot-msg" id="botCheckin">
+        <span class="tag">Quartermaster &middot; Automated Weekly Update</span>
+        Loading your weekly update...
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+let MEMBER_NAME = new URLSearchParams(location.search).get('member') || 'Diana Perez'; // default demo view
+
+fetch('member_hub_data.json').then(r => r.json()).then(data => {
+  renderProgress(data);
+  renderCommissions(data);
+}).catch(e => {
+  document.getElementById('barCaption').textContent = 'Could not load live data (' + e + ') — showing offline demo mode.';
+});
+
+function initials(name) {
+  return name.split(' ').filter(Boolean).map(p => p[0]).slice(0,2).join('').toUpperCase();
+}
+
+function renderProgress(data) {
+  const m = data.members.find(x => x.name.toLowerCase() === MEMBER_NAME.toLowerCase());
+  document.getElementById('avatarInitials').textContent = initials(MEMBER_NAME);
+  if (!m) {
+    document.getElementById('userNameChip').textContent = MEMBER_NAME + ' (not found)';
+    document.getElementById('barCaption').textContent = 'No roster record found for this name.';
+    return;
+  }
+  document.getElementById('userNameChip').textContent = m.name + ' · SOP Member';
+  const day = m.days_in;
+  const left = m.days_left_to_90;
+  const pct = Math.min(100, Math.round((day/90)*100));
+  document.getElementById('dayBig').innerHTML = 'Day ' + day + ' <span class="sub">of 90</span>';
+  document.getElementById('daysLeftLabel').textContent = m.graduated ? 'Graduated, portal unlocked' : left + ' days to graduation';
+  document.getElementById('barFill').style.width = pct + '%';
+  document.getElementById('barCaption').textContent = pct + '% complete · ' + (m.graduated ? 'Internal Job Portal is unlocked' : 'Internal Job Portal unlocks automatically at Day 90');
+
+  if (m.graduated) {
+    document.querySelectorAll('.tile.locked').forEach(t => {
+      t.classList.remove('locked'); t.classList.add('unlocked');
+      t.querySelector('.lock-badge')?.remove();
+      const btn = t.querySelector('button');
+      btn.disabled = false;
+      const title = t.querySelector('h3').textContent;
+      btn.setAttribute('onclick', `openApply('${title}')`);
+    });
+  }
+}
+
+function renderCommissions(data) {
+  const c = data.commissions_confirmed[MEMBER_NAME];
+  if (!c) {
+    document.getElementById('noCommissionNote').style.display = 'block';
+    document.getElementById('statusVal').textContent = 'No activity';
+    document.getElementById('botCheckin').innerHTML = '<span class="tag">Quartermaster · Automated Weekly Update</span>No sales activity logged yet, once you close your first deal this updates automatically.';
+    return;
+  }
+  document.getElementById('paidUsd').textContent = '$' + (c.paid_usd || 0).toLocaleString(undefined,{minimumFractionDigits:2});
+  document.getElementById('paidCad').textContent = '$' + (c.paid_cad || 0).toLocaleString(undefined,{minimumFractionDigits:2}) + ' CAD';
+  document.getElementById('pendingVal').textContent = '$' + (c.pending_cad || c.pending_usd || 0).toLocaleString(undefined,{minimumFractionDigits:2});
+  document.getElementById('statusVal').textContent = c.status;
+
+  let overridesHtml = '';
+  if (c.override_sop_pct) overridesHtml += `<div style="margin-bottom:6px;">SOP division override: <b style="color:var(--text);">${c.override_sop_pct}%</b> of SOP net profit (standing, Head of SOP)</div>`;
+  if (c.override_aop_pct) overridesHtml += `<div>AOP division override: <b style="color:var(--text);">${c.override_aop_pct}%</b> of AOP net profit (standing)</div>`;
+  document.getElementById('overridesBody').innerHTML = overridesHtml || 'No standing overrides on this account.';
+
+  document.getElementById('botCheckin').innerHTML = `<span class="tag">Quartermaster · Automated Weekly Update</span>Hey ${MEMBER_NAME.split(' ')[0]}! Confirmed commission status: ${c.status}. Total paid so far: $${(c.paid_usd||0).toLocaleString()} USD${c.paid_cad ? ' + $'+c.paid_cad.toLocaleString()+' CAD' : ''}. Let me know if anything looks off.`;
+}
+
+function showTab(id) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+
+const DIVISIONS = {
+  'Epigenetics': { fallback: 'Data Partner Program' },
+  'Fitness Operator Program': { fallback: 'Epigenetics' },
+  'AI Operator Program': { fallback: 'Fitness Operator Program' },
+  'FIM Institute (Medical)': { fallback: 'AI Operator Program' },
+  'Data Partner Program': { fallback: 'FIM Institute (Medical)' },
+};
+
+let currentApply = null;
+
+function openApply(division) {
+  currentApply = division;
+  document.getElementById('modalTitle').textContent = 'Apply: ' + division;
+  document.getElementById('applyModal').style.display = 'flex';
+}
+function closeApply() {
+  document.getElementById('applyModal').style.display = 'none';
+}
+
+function submitApplication() {
+  closeApply();
+  const card = document.getElementById('applyStatusCard');
+  const body = document.getElementById('applyStatusBody');
+  card.style.display = 'block';
+  body.innerHTML = `
+    <div class="bot-msg" style="margin-bottom:12px;">
+      <span class="tag">Status: Applied</span>
+      Your application for <b>${currentApply}</b> has been submitted. A Skyfall lead will review and reach out to schedule a quick screen. Hang tight!
+    </div>`;
+
+  // Simulate review -> interview stage after a short delay
+  setTimeout(() => {
+    body.innerHTML += `
+      <div class="bot-msg" style="margin-bottom:12px; border-left-color:var(--accent2);">
+        <span class="tag" style="color:var(--accent2);">Status: Interview Scheduled</span>
+        Nice, you've been moved to the interview stage for <b>${currentApply}</b>. A quick screen has been booked to see where you'd fit best.
+      </div>`;
+  }, 1200);
+
+  // Simulate a "not quite a fit, smart cross-referral" outcome
+  setTimeout(() => {
+    const alt = DIVISIONS[currentApply].fallback;
+    body.innerHTML += `
+      <div class="bot-msg" style="border-left-color:#c67c00;">
+        <span class="tag" style="color:#c67c00;">Status: Redirected, not rejected</span>
+        Based on your screen, <b>${currentApply}</b> isn't the strongest fit right now, but your profile lines up well with <b>${alt}</b>.
+        You've been automatically moved into that application instead of a flat rejection.
+        <div style="margin-top:10px;"><button onclick="reApply('${alt}')" style="background:var(--accent2); color:#06281a; border:none; padding:8px 16px; border-radius:8px; font-weight:700; cursor:pointer; font-size:12px;">Continue to ${alt} Application &rarr;</button></div>
+      </div>`;
+  }, 2600);
+}
+
+function reApply(division) {
+  currentApply = division;
+  const body = document.getElementById('applyStatusBody');
+  body.innerHTML += `
+    <div class="bot-msg" style="margin-top:12px;">
+      <span class="tag">Status: Applied (Redirected)</span>
+      You're now in the pipeline for <b>${division}</b>. No need to fill out anything again, your original application carried over automatically.
+    </div>`;
+}
+</script>
+</body></html>
