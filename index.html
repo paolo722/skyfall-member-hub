@@ -231,6 +231,19 @@
     </div>
   </div>
 
+  <!-- REP DETAIL DRILL-DOWN (admin + leader) -->
+  <div class="panel" id="repDetail">
+    <div class="card">
+      <span style="cursor:pointer; color:var(--accent); font-size:12.5px;" onclick="closeRepDetail()">&larr; Back</span>
+      <h2 id="repDetailTitle" style="margin-top:10px;">Rep Detail</h2>
+      <p style="font-size:12px;color:var(--muted);margin-bottom:14px;">Client-level sales logged via the Tracking Tool. Sales recorded before the tool existed only show as the aggregate totals on the Leaderboard/All Reps tab, not broken out per client here.</p>
+      <table id="repDetailTable">
+        <tr><th>Client</th><th>Processor</th><th>Gross</th><th>Net</th><th>Commission</th><th>Logged</th></tr>
+      </table>
+      <p id="repDetailEmpty" style="font-size:12px;color:var(--muted);margin-top:10px;">No tracked sales logged yet for this person.</p>
+    </div>
+  </div>
+
   <!-- B2C SALES TAB (Diana only) -->
   <div class="panel" id="b2csales">
     <div class="card">
@@ -244,6 +257,7 @@
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.0/firebase-app.js";
 import { getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.14.0/firebase-auth.js";
+import { getFirestore, collection, addDoc, query, where, getDocs, serverTimestamp, orderBy } from "https://www.gstatic.com/firebasejs/10.14.0/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyBUgCi0Y1tvWhUr9iKu2X2iY-OIdD2uVl8",
@@ -255,6 +269,16 @@ const firebaseConfig = {
 };
 const fbApp = initializeApp(firebaseConfig);
 const fbAuth = getAuth(fbApp);
+const db = getFirestore(fbApp);
+window.FB_DB = db;
+window.FB_COLLECTION = collection;
+window.FB_ADDDOC = addDoc;
+window.FB_QUERY = query;
+window.FB_WHERE = where;
+window.FB_GETDOCS = getDocs;
+window.FB_ORDERBY = orderBy;
+window.FB_TIMESTAMP = serverTimestamp;
+
 
 window.doLogin = function() {
   const email = document.getElementById('loginEmail').value.trim();
@@ -405,6 +429,7 @@ function renderRoleTabs(data) {
   }
 
   populateProcessorDropdown(data);
+  loadMySales();
 }
 
 function renderLeaderboard(data) {
@@ -421,7 +446,7 @@ function renderLeaderboard(data) {
       r.commission_paid_cad ? '$' + r.commission_paid_cad.toLocaleString() + ' CAD' : null,
     ].filter(Boolean).join(' + ') || '$0';
     const medal = r.rank === 1 ? '🥇' : r.rank === 2 ? '🥈' : r.rank === 3 ? '🥉' : r.rank;
-    tr.innerHTML = `<td>${medal}</td><td>${r.name}</td><td>${r.role}</td><td>${sales}</td><td>${paid}</td>`;
+    tr.innerHTML = `<td>${medal}</td><td><span style="cursor:pointer; color:var(--accent); text-decoration:underline;" onclick="viewRepDetail('${r.name.replace(/'/g,"\\'")}')">${r.name}</span></td><td>${r.role}</td><td>${sales}</td><td>${paid}</td>`;
     tbl.appendChild(tr);
   });
 }
@@ -440,7 +465,7 @@ function renderTeamTable(data) {
       r.commission_paid_usd ? '$' + r.commission_paid_usd.toLocaleString() + ' USD' : null,
       r.commission_paid_cad ? '$' + r.commission_paid_cad.toLocaleString() + ' CAD' : null,
     ].filter(Boolean).join(' + ') || '$0';
-    tr.innerHTML = `<td>${r.name}</td><td>${r.role}</td><td>${sales}</td><td>${paid}</td><td>${r.status}</td>`;
+    tr.innerHTML = `<td><span style="cursor:pointer; color:var(--accent); text-decoration:underline;" onclick="viewRepDetail('${r.name.replace(/'/g,"\\'")}')">${r.name}</span></td><td>${r.role}</td><td>${sales}</td><td>${paid}</td><td>${r.status}</td>`;
     tbl.appendChild(tr);
   });
 }
@@ -458,7 +483,7 @@ function populateProcessorDropdown(data) {
 let TRACKING_DATA = null;
 let trkLog = [];
 
-function calcTracking() {
+async function calcTracking() {
   const client = document.getElementById('trkClient').value.trim();
   const amount = parseFloat(document.getElementById('trkAmount').value);
   const procKey = document.getElementById('trkProcessor').value;
@@ -473,22 +498,80 @@ function calcTracking() {
   const net = amount - fee;
   const commission = net * (commissionPct / 100);
 
-  trkLog.push({ client, proc: proc.label, amount, fee, net, commission });
+  const record = { repName: MEMBER_NAME, repEmail: window.LOGGED_IN_EMAIL, client, processor: proc.label, amount, fee, net, commission, loggedAt: new Date().toISOString() };
+
+  try {
+    await window.FB_ADDDOC(window.FB_COLLECTION(window.FB_DB, 'sales'), { ...record, serverTimestamp: window.FB_TIMESTAMP() });
+    document.getElementById('trkResult').innerHTML = `Logged and saved. Net of ${proc.label} fee (~${proc.fee_pct}%, estimated, confirm exact rate with Wolff): <b style="color:var(--text);">$${net.toFixed(2)}</b>. Commission at ${commissionPct}%: <b style="color:var(--accent2);">$${commission.toFixed(2)}</b>.`;
+  } catch (e) {
+    document.getElementById('trkResult').innerHTML = `Calculated but NOT saved (${e.message}). Net: $${net.toFixed(2)}, Commission: $${commission.toFixed(2)}.`;
+  }
+
+  trkLog.unshift(record);
   renderTrkTable();
-  document.getElementById('trkResult').innerHTML = `Logged. Net of ${proc.label} fee (~${proc.fee_pct}%, estimated, confirm exact rate with Wolff): <b style="color:var(--text);">$${net.toFixed(2)}</b>. Commission at ${commissionPct}%: <b style="color:var(--accent2);">$${commission.toFixed(2)}</b>.`;
   document.getElementById('trkClient').value = '';
   document.getElementById('trkAmount').value = '';
 }
 
+async function loadMySales() {
+  if (!window.LOGGED_IN_EMAIL) return;
+  try {
+    const q = window.FB_QUERY(window.FB_COLLECTION(window.FB_DB, 'sales'), window.FB_WHERE('repEmail', '==', window.LOGGED_IN_EMAIL));
+    const snap = await window.FB_GETDOCS(q);
+    const loaded = [];
+    snap.forEach(doc => loaded.push(doc.data()));
+    loaded.sort((a,b) => (b.loggedAt||'').localeCompare(a.loggedAt||''));
+    trkLog = loaded;
+    renderTrkTable();
+  } catch (e) {
+    console.warn('could not load sales history', e);
+  }
+}
+
 function renderTrkTable() {
   const tbl = document.getElementById('trkTable');
-  tbl.innerHTML = '<tr><th>Client</th><th>Processor</th><th>Gross</th><th>Processor Fee</th><th>Net</th><th>Commission</th></tr>';
+  tbl.innerHTML = '<tr><th>Client</th><th>Processor</th><th>Gross</th><th>Processor Fee</th><th>Net</th><th>Commission</th><th>Logged</th></tr>';
   trkLog.forEach(r => {
     const tr = document.createElement('tr');
-    tr.innerHTML = `<td>${r.client}</td><td>${r.proc}</td><td>$${r.amount.toFixed(2)}</td><td>$${r.fee.toFixed(2)}</td><td>$${r.net.toFixed(2)}</td><td><span class="badge">$${r.commission.toFixed(2)}</span></td>`;
+    const proc = r.proc || r.processor;
+    const when = r.loggedAt ? new Date(r.loggedAt).toLocaleDateString() : '';
+    tr.innerHTML = `<td>${r.client}</td><td>${proc}</td><td>$${r.amount.toFixed(2)}</td><td>$${r.fee.toFixed(2)}</td><td>$${r.net.toFixed(2)}</td><td><span class="badge">$${r.commission.toFixed(2)}</span></td><td>${when}</td>`;
     tbl.appendChild(tr);
   });
   document.getElementById('trkEmpty').style.display = trkLog.length ? 'none' : 'block';
+}
+
+async function viewRepDetail(name) {
+  document.getElementById('repDetailTitle').textContent = name + ' — Sales Detail';
+  const tbl = document.getElementById('repDetailTable');
+  tbl.querySelectorAll('tr:not(:first-child)').forEach(tr => tr.remove());
+  document.getElementById('repDetailEmpty').textContent = 'Loading...';
+  showTab('repDetail');
+
+  try {
+    const q = window.FB_QUERY(window.FB_COLLECTION(window.FB_DB, 'sales'), window.FB_WHERE('repName', '==', name));
+    const snap = await window.FB_GETDOCS(q);
+    const rows = [];
+    snap.forEach(doc => rows.push(doc.data()));
+    rows.sort((a,b) => (b.loggedAt||'').localeCompare(a.loggedAt||''));
+    rows.forEach(r => {
+      const tr = document.createElement('tr');
+      const proc = r.proc || r.processor;
+      const when = r.loggedAt ? new Date(r.loggedAt).toLocaleDateString() : '';
+      tr.innerHTML = `<td>${r.client}</td><td>${proc}</td><td>$${r.amount.toFixed(2)}</td><td>$${r.net.toFixed(2)}</td><td>$${r.commission.toFixed(2)}</td><td>${when}</td>`;
+      tbl.appendChild(tr);
+    });
+    document.getElementById('repDetailEmpty').style.display = rows.length ? 'none' : 'block';
+    document.getElementById('repDetailEmpty').textContent = 'No tracked sales logged yet for this person. Historical totals before this tool existed are on the Leaderboard/All Reps tab.';
+  } catch (e) {
+    document.getElementById('repDetailEmpty').style.display = 'block';
+    document.getElementById('repDetailEmpty').textContent = 'Could not load (' + e.message + ').';
+  }
+}
+
+function closeRepDetail() {
+  const roleInfo = (TRACKING_DATA.roles && TRACKING_DATA.roles[MEMBER_NAME]) || {};
+  showTab(roleInfo.role === 'admin' ? 'leaderboard' : 'myteam');
 }
 
 function showTab(id, el) {
