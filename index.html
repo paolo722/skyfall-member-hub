@@ -286,7 +286,7 @@ onAuthStateChanged(fbAuth, (user) => {
 let MEMBER_NAME = null;
 
 window.bootPortal = function(email) {
-  fetch('member_hub_data.json').then(r => r.json()).then(data => {
+  fetch('member_hub_data.json?v=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(data => {
     TRACKING_DATA = data;
     const match = (data.email_to_name || {})[email.toLowerCase()];
     MEMBER_NAME = match || email;
