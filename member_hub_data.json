@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:00:46.026477+00:00",
+  "generated_at": "2026-12-11T17:26:39.071030+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -397,7 +397,7 @@
       "name": "Mackenzie Huebner",
       "email": "huebnermackenzie84@gmail.com",
       "joined": "2026-09-01T17:14:37.862Z",
-      "days_in": 100,
+      "days_in": 101,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -421,7 +421,7 @@
       "name": "Sandrine Wemeni",
       "email": "sandrinewskyfallia@gmail.com",
       "joined": "2026-08-25T17:14:15.259Z",
-      "days_in": 107,
+      "days_in": 108,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -469,7 +469,7 @@
       "name": "Kiara Rivera",
       "email": "kiara.rivera913@yahoo.com",
       "joined": "2026-08-21T17:08:38.709Z",
-      "days_in": 111,
+      "days_in": 112,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -733,7 +733,7 @@
       "name": "Tereza Hrub\u00e1",
       "email": "hrubatereza77@gmail.com",
       "joined": "2026-07-07T17:18:46.945Z",
-      "days_in": 156,
+      "days_in": 157,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -853,7 +853,7 @@
       "name": "Marwah Ghulam",
       "email": "marwahghulam77@gmail.com",
       "joined": "2026-06-20T17:15:10.831Z",
-      "days_in": 173,
+      "days_in": 174,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-11T17:00:28.291659+00:00",
+    "generated_at": "2026-12-11T17:26:23.784919+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284182.48,
     "gross_cad": 244342.09,
@@ -1386,10 +1386,15 @@
     "refunds_cad": 8712.29,
     "net_usd": 252832.36,
     "net_cad": 228103.18,
-    "note": "Live pull direct from Stripe (SKYFALL + SOP accounts) and Whop, refreshed automatically every 6 hours. After processor fees and refunds, before operating costs (ad spend, payroll/commissions, rent, vendors). Shopify x3 and GoAffPro are not connected to this pull and are excluded.",
+    "b2b_gross_usd": 27841.84,
+    "b2b_gross_cad": 208362.12,
+    "b2b_net_usd": 25997.13,
+    "b2b_net_cad": 193641.1,
+    "b2b_note": "B2B division revenue (Stripe legacy account) \u2014 attributed to Gianpaolo + Yuchen combined, not individual rep commission.",
+    "note": "Live pull direct from Stripe (SOP program account + B2B legacy account) and Whop, refreshed automatically every 6 hours. After processor fees and refunds, before operating costs (ad spend, payroll/commissions, rent, vendors). Shopify x3 and GoAffPro are not connected to this pull and are excluded.",
     "breakdown": [
       {
-        "rail": "stripe_skyfall",
+        "rail": "stripe_sop_program",
         "currency": "USD",
         "gross": 103798.0,
         "fees": 5339.199999999998,
@@ -1397,7 +1402,7 @@
         "refunds": 355.0
       },
       {
-        "rail": "stripe_skyfall",
+        "rail": "stripe_sop_program",
         "currency": "CAD",
         "gross": 19751.97,
         "fees": 982.0500000000002,
@@ -1405,7 +1410,7 @@
         "refunds": 0
       },
       {
-        "rail": "stripe_sop",
+        "rail": "stripe_b2b_legacy",
         "currency": "CAD",
         "gross": 208362.12000000066,
         "fees": 7407.730000000028,
@@ -1413,7 +1418,7 @@
         "refunds": 7313.289999999999
       },
       {
-        "rail": "stripe_sop",
+        "rail": "stripe_b2b_legacy",
         "currency": "USD",
         "gross": 27841.840000000004,
         "fees": 1045.7099999999998,
