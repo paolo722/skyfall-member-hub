@@ -228,11 +228,14 @@
     </div>
   </div>
 
-  <!-- B2B SALES TAB (Diana only) -->
+  <!-- B2B SALES TAB (any rep with logged B2B-program sales) -->
   <div class="panel" id="b2bsales">
     <div class="card">
-      <h2>B2B Sales (Diana)</h2>
-      <p id="b2bNote" style="font-size:12.5px;color:var(--muted);">No B2B sales directly attributed to Diana on file yet. Her SOP division override (3.5%) and AOP override (1.5%) are tracked separately under My Commissions.</p>
+      <h2 id="b2bTitle">B2B Sales</h2>
+      <p id="b2bNote" style="font-size:12.5px;color:var(--muted);">Loading…</p>
+      <table id="b2bTable" style="display:none;">
+        <tr><th>Client</th><th>Program</th><th>Amount Sold</th><th>Paid Status</th><th>Commission</th></tr>
+      </table>
     </div>
   </div>
 
@@ -264,11 +267,14 @@
     </div>
   </div>
 
-  <!-- B2C SALES TAB (Diana only) -->
+  <!-- B2C SALES TAB (any rep with logged B2C-program sales) -->
   <div class="panel" id="b2csales">
     <div class="card">
-      <h2>B2C Sales (Diana)</h2>
-      <p style="font-size:12.5px;color:var(--muted);">Confirmed all-time: <b style="color:var(--text);">$31,911.80 USD + $2,394.00 CAD</b> (Sep–Nov, fully reconciled), plus <b style="color:var(--text);">$143,507.44 CAD</b> pre-September historical (unaudited, GoAffPro ledger only).</p>
+      <h2 id="b2cTitle">B2C Sales</h2>
+      <p id="b2cNote" style="font-size:12.5px;color:var(--muted);">Loading…</p>
+      <table id="b2cTable" style="display:none;">
+        <tr><th>Client</th><th>Program</th><th>Amount Sold</th><th>Paid Status</th><th>Commission</th></tr>
+      </table>
     </div>
   </div>
 
@@ -337,6 +343,7 @@ window.bootPortal = function(email) {
     renderProgress(data);
     renderCommissions(data);
     renderRoleTabs(data);
+    renderMySalesSplit(data);
   }).catch(e => {
     document.getElementById('barCaption').textContent = 'Could not load live data (' + e + ') — showing offline demo mode.';
   });
@@ -622,7 +629,7 @@ async function calcTracking() {
 }
 
 async function loadMySales() {
-  if (!window.LOGGED_IN_EMAIL) return;
+  if (!window.LOGGED_IN_EMAIL) { renderTrkTable(); return; }
   try {
     const q = window.FB_QUERY(window.FB_COLLECTION(window.FB_DB, 'sales'), window.FB_WHERE('repEmail', '==', window.LOGGED_IN_EMAIL));
     const snap = await window.FB_GETDOCS(q);
@@ -630,22 +637,64 @@ async function loadMySales() {
     snap.forEach(doc => loaded.push(doc.data()));
     loaded.sort((a,b) => (b.loggedAt||'').localeCompare(a.loggedAt||''));
     trkLog = loaded;
-    renderTrkTable();
   } catch (e) {
-    console.warn('could not load sales history', e);
+    console.warn('could not load live sales history', e);
   }
+  renderTrkTable();
 }
 
 function renderTrkTable() {
   const tbl = document.getElementById('trkTable');
-  tbl.innerHTML = '<tr><th>Client</th><th>Program</th><th>Processor</th><th>Sold</th><th>Paid Status</th><th>Commission</th></tr>';
+  tbl.innerHTML = '<tr><th>Client</th><th>Program</th><th>Processor</th><th>Sold</th><th>Paid Status</th><th>Commission</th><th>Source</th></tr>';
+  // Live-logged sales (via this Tracking Tool, stored in Firestore)
   trkLog.forEach(r => {
     const tr = document.createElement('tr');
     const proc = r.proc || r.processor;
-    tr.innerHTML = `<td>${r.client}</td><td>${r.program || '—'}</td><td>${proc}</td><td>$${r.amount.toFixed(2)}</td><td>${r.paymentStatus || '—'}</td><td><span class="badge">$${r.commission.toFixed(2)}</span></td>`;
+    tr.innerHTML = `<td>${r.client}</td><td>${r.program || '—'}</td><td>${proc}</td><td>$${r.amount.toFixed(2)}</td><td>${r.paymentStatus || '—'}</td><td><span class="badge">$${r.commission.toFixed(2)}</span></td><td>Logged live</td>`;
     tbl.appendChild(tr);
   });
-  document.getElementById('trkEmpty').style.display = trkLog.length ? 'none' : 'block';
+  // Historical/imported sales (from the Airtable CRM import, all-time record)
+  const hist = (TRACKING_DATA.sales_detail && TRACKING_DATA.sales_detail[MEMBER_NAME]) || [];
+  hist.forEach(r => {
+    const tr = document.createElement('tr');
+    const sold = (r.amount_sold != null) ? `$${Number(r.amount_sold).toLocaleString(undefined,{minimumFractionDigits:2})} ${r.currency||''}` : '—';
+    const comm = (r.commission_amount != null) ? `$${Number(r.commission_amount).toLocaleString(undefined,{minimumFractionDigits:2})}` : '—';
+    tr.innerHTML = `<td>${r.client || 'Unknown client'}</td><td>${r.program || '—'}</td><td>${r.processor || '—'}</td><td>${sold}</td><td>${r.status || '—'}</td><td><span class="badge">${comm}</span></td><td>${r.era || 'All-time record'}</td>`;
+    tbl.appendChild(tr);
+  });
+  document.getElementById('trkEmpty').style.display = (trkLog.length || hist.length) ? 'none' : 'block';
+}
+
+function renderMySalesSplit(data) {
+  const B2B_PROGRAMS = new Set(['Spectra', 'PMAX Bronze', 'B2B']);
+  const hist = (data.sales_detail && data.sales_detail[MEMBER_NAME]) || [];
+  const b2b = hist.filter(r => B2B_PROGRAMS.has(r.program));
+  const b2c = hist.filter(r => !B2B_PROGRAMS.has(r.program));
+
+  function fill(rows, tblId, noteId, titleId, label) {
+    const tbl = document.getElementById(tblId);
+    const note = document.getElementById(noteId);
+    const title = document.getElementById(titleId);
+    if (title) title.textContent = `${label} Sales (${MEMBER_NAME})`;
+    tbl.querySelectorAll('tr:not(:first-child)').forEach(tr => tr.remove());
+    if (!rows.length) {
+      note.style.display = 'block';
+      note.textContent = `No ${label} sales on file for ${MEMBER_NAME} yet.`;
+      tbl.style.display = 'none';
+      return;
+    }
+    note.style.display = 'none';
+    tbl.style.display = '';
+    rows.forEach(r => {
+      const tr = document.createElement('tr');
+      const sold = (r.amount_sold != null) ? `$${Number(r.amount_sold).toLocaleString(undefined,{minimumFractionDigits:2})} ${r.currency||''}` : 'Not yet logged';
+      const comm = (r.commission_amount != null) ? `$${Number(r.commission_amount).toLocaleString(undefined,{minimumFractionDigits:2})}` : '—';
+      tr.innerHTML = `<td>${r.client || 'Unknown client'}</td><td>${r.program || '—'}</td><td>${sold}</td><td>${r.status || '—'}</td><td>${comm}</td>`;
+      tbl.appendChild(tr);
+    });
+  }
+  fill(b2b, 'b2bTable', 'b2bNote', 'b2bTitle', 'B2B');
+  fill(b2c, 'b2cTable', 'b2cNote', 'b2cTitle', 'B2C');
 }
 
 async function viewRepDetail(name) {
@@ -655,25 +704,35 @@ async function viewRepDetail(name) {
   document.getElementById('repDetailEmpty').textContent = 'Loading...';
   showTab('repDetail');
 
+  let liveRows = [];
   try {
     const q = window.FB_QUERY(window.FB_COLLECTION(window.FB_DB, 'sales'), window.FB_WHERE('repName', '==', name));
     const snap = await window.FB_GETDOCS(q);
-    const rows = [];
-    snap.forEach(doc => rows.push(doc.data()));
-    rows.sort((a,b) => (b.loggedAt||'').localeCompare(a.loggedAt||''));
-    rows.forEach(r => {
-      const tr = document.createElement('tr');
-      const proc = r.proc || r.processor;
-      const when = r.loggedAt ? new Date(r.loggedAt).toLocaleDateString() : '';
-      tr.innerHTML = `<td>${r.client}</td><td>${r.program || '—'}</td><td>${proc}</td><td>$${r.amount.toFixed(2)}</td><td>${r.paymentStatus || '—'}</td><td>$${r.commission.toFixed(2)}</td><td>${when}</td>`;
-      tbl.appendChild(tr);
-    });
-    document.getElementById('repDetailEmpty').style.display = rows.length ? 'none' : 'block';
-    document.getElementById('repDetailEmpty').textContent = 'No tracked sales logged yet for this person. Historical totals before this tool existed are on the Leaderboard/All Reps tab.';
+    snap.forEach(doc => liveRows.push(doc.data()));
+    liveRows.sort((a,b) => (b.loggedAt||'').localeCompare(a.loggedAt||''));
   } catch (e) {
-    document.getElementById('repDetailEmpty').style.display = 'block';
-    document.getElementById('repDetailEmpty').textContent = 'Could not load (' + e.message + ').';
+    console.warn('could not load live sales for', name, e);
   }
+  liveRows.forEach(r => {
+    const tr = document.createElement('tr');
+    const proc = r.proc || r.processor;
+    const when = r.loggedAt ? new Date(r.loggedAt).toLocaleDateString() : '';
+    tr.innerHTML = `<td>${r.client}</td><td>${r.program || '—'}</td><td>${proc}</td><td>$${r.amount.toFixed(2)}</td><td>${r.paymentStatus || '—'}</td><td>$${r.commission.toFixed(2)}</td><td>${when}</td>`;
+    tbl.appendChild(tr);
+  });
+
+  const hist = (TRACKING_DATA.sales_detail && TRACKING_DATA.sales_detail[name]) || [];
+  hist.forEach(r => {
+    const tr = document.createElement('tr');
+    const sold = (r.amount_sold != null) ? `$${Number(r.amount_sold).toLocaleString(undefined,{minimumFractionDigits:2})} ${r.currency||''}` : '—';
+    const comm = (r.commission_amount != null) ? `$${Number(r.commission_amount).toLocaleString(undefined,{minimumFractionDigits:2})}` : '—';
+    tr.innerHTML = `<td>${r.client || 'Unknown client'}</td><td>${r.program || '—'}</td><td>${r.processor || '—'}</td><td>${sold}</td><td>${r.status || '—'}</td><td>${comm}</td><td>${r.era || 'All-time record'}</td>`;
+    tbl.appendChild(tr);
+  });
+
+  const total = liveRows.length + hist.length;
+  document.getElementById('repDetailEmpty').style.display = total ? 'none' : 'block';
+  document.getElementById('repDetailEmpty').textContent = 'No tracked sales logged yet for this person.';
 }
 
 function closeRepDetail() {
