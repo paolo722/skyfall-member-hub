@@ -152,9 +152,9 @@
   <!-- COMMISSIONS TAB -->
   <div class="panel" id="commissions">
     <div class="stat-row">
-      <div class="stat"><div class="label">Total Paid (USD)</div><div class="val green" id="paidUsd">$0.00</div></div>
-      <div class="stat"><div class="label">Total Paid (CAD)</div><div class="val blue" id="paidCad">$0.00</div></div>
-      <div class="stat"><div class="label">Pending</div><div class="val" id="pendingVal">$0.00</div></div>
+      <div class="stat"><div class="label" data-stat-label="paid-usd">Total Paid (USD)</div><div class="val green" id="paidUsd">$0.00</div></div>
+      <div class="stat"><div class="label" data-stat-label="paid-cad">Total Paid (CAD)</div><div class="val blue" id="paidCad">$0.00</div></div>
+      <div class="stat"><div class="label" data-stat-label="pending">Pending</div><div class="val" id="pendingVal">$0.00</div></div>
       <div class="stat"><div class="label">Status</div><div class="val" id="statusVal" style="font-size:15px;">--</div></div>
     </div>
     <p id="noCommissionNote" style="display:none; font-size:12.5px; color:var(--muted); margin-bottom:18px;">No confirmed commission activity on file yet for this account, numbers will populate once a sale closes.</p>
@@ -406,12 +406,19 @@ function renderCommissions(data) {
 
 function renderCompanyYTD(data) {
   const y = data.company_ytd;
+  document.querySelector('[data-stat-label="paid-usd"]').textContent = 'Net Collected (USD)';
+  document.querySelector('[data-stat-label="paid-cad"]').textContent = 'Net Collected (CAD)';
+  document.querySelector('[data-stat-label="pending"]').textContent = 'Gross Collected';
   document.getElementById('paidUsd').textContent = '$' + y.net_usd.toLocaleString(undefined,{minimumFractionDigits:2});
   document.getElementById('paidCad').textContent = '$' + y.net_cad.toLocaleString(undefined,{minimumFractionDigits:2}) + ' CAD';
-  document.getElementById('pendingVal').textContent = 'n/a';
-  document.getElementById('statusVal').textContent = y.label + ' (as of ' + y.as_of + ')';
+  document.getElementById('pendingVal').textContent = '$' + y.gross_usd.toLocaleString(undefined,{minimumFractionDigits:2}) + ' USD + $' + y.gross_cad.toLocaleString(undefined,{minimumFractionDigits:2}) + ' CAD';
+  document.getElementById('statusVal').textContent = y.label + ' — last refreshed ' + new Date(y.generated_at).toLocaleString();
 
   let html = `<div style="margin-bottom:10px; font-size:12.5px; color:var(--muted);">${y.note}</div>`;
+  html += `<div style="display:flex; gap:24px; margin-bottom:14px;">
+    <div><div class="label">Gross Collected</div><div style="font-size:20px; font-weight:800;">$${y.gross_usd.toLocaleString(undefined,{minimumFractionDigits:2})} USD<br>$${y.gross_cad.toLocaleString(undefined,{minimumFractionDigits:2})} CAD</div></div>
+    <div><div class="label">Net (after fees+refunds)</div><div style="font-size:20px; font-weight:800; color:var(--accent2);">$${y.net_usd.toLocaleString(undefined,{minimumFractionDigits:2})} USD<br>$${y.net_cad.toLocaleString(undefined,{minimumFractionDigits:2})} CAD</div></div>
+  </div>`;
   html += '<table style="margin-top:4px;"><tr><th>Rail</th><th>Currency</th><th>Gross</th><th>Fees</th><th>Refunds</th><th>Net</th></tr>';
   y.breakdown.forEach(b => {
     html += `<tr><td>${b.rail}</td><td>${b.currency}</td><td>$${b.gross.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td>$${b.fees.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td>$${b.refunds.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td><b style="color:var(--text);">$${b.net.toLocaleString(undefined,{minimumFractionDigits:2})}</b></td></tr>`;
@@ -420,7 +427,7 @@ function renderCompanyYTD(data) {
   html += '<div style="margin-top:12px; padding-top:10px; border-top:1px solid var(--border); font-size:12px; color:#f59e0b;"><b>Not yet included:</b><br>' + y.blocked.map(b => '• ' + b).join('<br>') + '</div>';
   document.getElementById('overridesBody').innerHTML = html;
 
-  document.getElementById('botCheckin').innerHTML = `<span class="tag">Wolff · Accountant</span>${y.label}: $${y.net_usd.toLocaleString()} USD + $${y.net_cad.toLocaleString()} CAD, confirmed as of ${y.as_of}. Net profit still pending Shopify/GoAffPro connection and cost-side data.`;
+  document.getElementById('botCheckin').innerHTML = `<span class="tag">Live Rail Pull · Jan 1 2026 → now</span>Gross: $${y.gross_usd.toLocaleString()} USD + $${y.gross_cad.toLocaleString()} CAD. Net: $${y.net_usd.toLocaleString()} USD + $${y.net_cad.toLocaleString()} CAD. Refreshes automatically every 6 hours direct from Stripe + Whop.`;
 }
 
 function renderRoleTabs(data) {
