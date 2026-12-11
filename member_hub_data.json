@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T20:31:18.632565+00:00",
+  "generated_at": "2026-12-11T21:08:00.448129+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
       "email": "gdavcheva5@gmail.com",
       "joined": "2026-12-10T20:45:10.514Z",
-      "days_in": 0,
-      "days_left_to_90": 90,
+      "days_in": 1,
+      "days_left_to_90": 89,
       "graduated": false
     },
     {
@@ -21,8 +21,8 @@
       "name": "Trinitee Roberson",
       "email": "triniteerskyfallia@gmail.com",
       "joined": "2026-12-09T20:53:05.139Z",
-      "days_in": 1,
-      "days_left_to_90": 89,
+      "days_in": 2,
+      "days_left_to_90": 88,
       "graduated": false
     },
     {
@@ -109,8 +109,8 @@
       "name": "Dayanna Martinez",
       "email": "dayannamartinez0406@gmail.com",
       "joined": "2026-11-14T20:41:33.732Z",
-      "days_in": 26,
-      "days_left_to_90": 64,
+      "days_in": 27,
+      "days_left_to_90": 63,
       "graduated": false
     },
     {
@@ -597,7 +597,7 @@
       "name": "Janine Ordaz",
       "email": "jkordazskyfallia@gmail.com",
       "joined": "2026-07-30T20:44:06.681Z",
-      "days_in": 133,
+      "days_in": 134,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -653,7 +653,7 @@
       "name": "Jocelyn Bernal",
       "email": "jbernalll@yahoo.com",
       "joined": "2026-07-16T20:35:19.989Z",
-      "days_in": 147,
+      "days_in": 148,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -765,7 +765,7 @@
       "name": "Malayka Rouse",
       "email": "laykarouse@hotmail.com",
       "joined": "2026-07-03T21:01:29.485Z",
-      "days_in": 160,
+      "days_in": 161,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-11T20:30:56.135744+00:00",
+    "generated_at": "2026-12-11T21:07:42.128865+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284282.48,
     "gross_cad": 244342.09,
