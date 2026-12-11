@@ -1435,7 +1435,7 @@
   "sales_detail": {
     "Anika Toggweiler": [
       {
-        "client": null,
+        "client": "001kuyhbyg3",
         "program": "SOP",
         "amount_sold": 387,
         "amount_collected": 387,
@@ -1448,7 +1448,7 @@
         "sale_id": "Anika Toggweiler-001kuyhbyg3-2026-06-27"
       },
       {
-        "client": null,
+        "client": "1239",
         "program": "SOP",
         "amount_sold": 6500,
         "amount_collected": 6500,
@@ -1461,7 +1461,7 @@
         "sale_id": "Anika Toggweiler-1239-2026-04-09"
       },
       {
-        "client": null,
+        "client": "1652",
         "program": "SOP",
         "amount_sold": 11300,
         "amount_collected": 11300,
@@ -1474,7 +1474,7 @@
         "sale_id": "Anika Toggweiler-1652-2026-02-28"
       },
       {
-        "client": null,
+        "client": "1713",
         "program": "SOP",
         "amount_sold": 2020,
         "amount_collected": 2020,
@@ -1487,7 +1487,7 @@
         "sale_id": "Anika Toggweiler-1713-2026-05-29"
       },
       {
-        "client": null,
+        "client": "23491",
         "program": "SOP",
         "amount_sold": 555,
         "amount_collected": 555,
@@ -1500,7 +1500,7 @@
         "sale_id": "Anika Toggweiler-23491-2026-06-10"
       },
       {
-        "client": null,
+        "client": "2361",
         "program": "SOP",
         "amount_sold": 9500,
         "amount_collected": 9500,
@@ -1513,7 +1513,7 @@
         "sale_id": "Anika Toggweiler-2361-2026-06-01"
       },
       {
-        "client": null,
+        "client": "2675",
         "program": "SOP",
         "amount_sold": 5200,
         "amount_collected": 5200,
@@ -1526,7 +1526,7 @@
         "sale_id": "Anika Toggweiler-2675-2026-05-05"
       },
       {
-        "client": null,
+        "client": "2783",
         "program": "SOP",
         "amount_sold": 305,
         "amount_collected": 305,
@@ -1539,7 +1539,7 @@
         "sale_id": "Anika Toggweiler-2783-2026-04-07"
       },
       {
-        "client": null,
+        "client": "283673",
         "program": "SOP",
         "amount_sold": 265,
         "amount_collected": 265,
@@ -1552,7 +1552,7 @@
         "sale_id": "Anika Toggweiler-283673-2026-06-21"
       },
       {
-        "client": null,
+        "client": "342223",
         "program": "SOP",
         "amount_sold": 555,
         "amount_collected": 555,
@@ -1565,7 +1565,7 @@
         "sale_id": "Anika Toggweiler-342223-2026-06-17"
       },
       {
-        "client": null,
+        "client": "3637",
         "program": "SOP",
         "amount_sold": 915,
         "amount_collected": 915,
@@ -1578,7 +1578,7 @@
         "sale_id": "Anika Toggweiler-3637-2025-11-18"
       },
       {
-        "client": null,
+        "client": "8390",
         "program": "SOP",
         "amount_sold": 305,
         "amount_collected": 305,
@@ -1591,7 +1591,7 @@
         "sale_id": "Anika Toggweiler-8390-2025-12-16"
       },
       {
-        "client": null,
+        "client": "9283",
         "program": "SOP",
         "amount_sold": 305,
         "amount_collected": 305,
@@ -1604,7 +1604,7 @@
         "sale_id": "Anika Toggweiler-9283-2026-02-26"
       },
       {
-        "client": null,
+        "client": "9584",
         "program": "SOP",
         "amount_sold": 915,
         "amount_collected": 915,
@@ -1617,7 +1617,7 @@
         "sale_id": "Anika Toggweiler-9584-2026-04-15"
       },
       {
-        "client": null,
+        "client": "9858",
         "program": "SOP",
         "amount_sold": 915,
         "amount_collected": 915,
@@ -1630,7 +1630,7 @@
         "sale_id": "Anika Toggweiler-9858-2026-03-17"
       },
       {
-        "client": null,
+        "client": "Alexandra Davis",
         "program": "SOP",
         "amount_sold": 9500,
         "amount_collected": 9500,
@@ -1643,7 +1643,7 @@
         "sale_id": "Anika Toggweiler-Alexandra Davis-Aug"
       },
       {
-        "client": null,
+        "client": "Alondra Roblero-Hernandez (client)",
         "program": "SOP",
         "amount_sold": 420,
         "amount_collected": 420,
@@ -1656,7 +1656,7 @@
         "sale_id": "Anika Toggweiler-Alondra Roblero-Hernandez (client)-Nov"
       },
       {
-        "client": null,
+        "client": "Alondra Roblero-Hernandez (client)",
         "program": "SOP",
         "amount_sold": 420,
         "amount_collected": 420,
@@ -1669,7 +1669,7 @@
         "sale_id": "Anika Toggweiler-Alondra Roblero-Hernandez (client)-Oct"
       },
       {
-        "client": null,
+        "client": "Amika Judnarain",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -1682,7 +1682,7 @@
         "sale_id": "Anika Toggweiler-Amika Judnarain-Nov"
       },
       {
-        "client": null,
+        "client": "Amika Judnarain",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -1695,7 +1695,7 @@
         "sale_id": "Anika Toggweiler-Amika Judnarain-Oct"
       },
       {
-        "client": null,
+        "client": "Amika Judnarain",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -1708,7 +1708,7 @@
         "sale_id": "Anika Toggweiler-Amika Judnarain-Sep"
       },
       {
-        "client": null,
+        "client": "Amika24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -1721,7 +1721,7 @@
         "sale_id": "Anika Toggweiler-Amika24-2026-08-10"
       },
       {
-        "client": null,
+        "client": "AmikaSOP2/24July10",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -1734,7 +1734,7 @@
         "sale_id": "Anika Toggweiler-AmikaSOP2/24July10-2026-07-11"
       },
       {
-        "client": null,
+        "client": "Angelina24sop",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -1747,7 +1747,7 @@
         "sale_id": "Anika Toggweiler-Angelina24sop-2026-08-12"
       },
       {
-        "client": null,
+        "client": "Anna",
         "program": "SOP",
         "amount_sold": 9500,
         "amount_collected": 9500,
@@ -1760,7 +1760,7 @@
         "sale_id": "Anika Toggweiler-Anna-2026-05-28"
       },
       {
-        "client": null,
+        "client": "Anne W",
         "program": "SOP",
         "amount_sold": 4200,
         "amount_collected": 4200,
@@ -1773,7 +1773,7 @@
         "sale_id": "Anika Toggweiler-Anne W-2026-04-22"
       },
       {
-        "client": null,
+        "client": "Annie Allen",
         "program": "SOP",
         "amount_sold": 6000,
         "amount_collected": 6000,
@@ -1786,7 +1786,7 @@
         "sale_id": "Anika Toggweiler-Annie Allen-Oct"
       },
       {
-        "client": null,
+        "client": "Arianna Caeymov",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -1799,7 +1799,7 @@
         "sale_id": "Anika Toggweiler-Arianna Caeymov-Nov"
       },
       {
-        "client": null,
+        "client": "Arianna Caeymov",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -1812,7 +1812,7 @@
         "sale_id": "Anika Toggweiler-Arianna Caeymov-Oct"
       },
       {
-        "client": null,
+        "client": "Ariannac",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -1825,7 +1825,7 @@
         "sale_id": "Anika Toggweiler-Ariannac-2026-08-27"
       },
       {
-        "client": null,
+        "client": "Arisop24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -1838,7 +1838,7 @@
         "sale_id": "Anika Toggweiler-Arisop24-2026-08-05"
       },
       {
-        "client": null,
+        "client": "Ashley24SOP",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -1851,7 +1851,7 @@
         "sale_id": "Anika Toggweiler-Ashley24SOP-2026-07-28"
       },
       {
-        "client": null,
+        "client": "Catalina Villalba-Gallego",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -1864,7 +1864,7 @@
         "sale_id": "Anika Toggweiler-Catalina Villalba-Gallego-Nov"
       },
       {
-        "client": null,
+        "client": "Catalina Villalba-Gallego",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -1877,7 +1877,7 @@
         "sale_id": "Anika Toggweiler-Catalina Villalba-Gallego-Oct"
       },
       {
-        "client": null,
+        "client": "Catalina Villalba-Gallego",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -1890,7 +1890,7 @@
         "sale_id": "Anika Toggweiler-Catalina Villalba-Gallego-Sep"
       },
       {
-        "client": null,
+        "client": "Catalina2/24SOP",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -1903,7 +1903,7 @@
         "sale_id": "Anika Toggweiler-Catalina2/24SOP-2026-07-15"
       },
       {
-        "client": null,
+        "client": "Catalina24sop",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -1916,7 +1916,7 @@
         "sale_id": "Anika Toggweiler-Catalina24sop-2026-08-17"
       },
       {
-        "client": null,
+        "client": "Dave Breka",
         "program": "SOP",
         "amount_sold": 4997,
         "amount_collected": 4997,
@@ -1929,7 +1929,7 @@
         "sale_id": "Anika Toggweiler-Dave Breka-2026-05-29"
       },
       {
-        "client": null,
+        "client": "Dela Dehbashi (billed Fatemeh Dehbashi)",
         "program": "SOP",
         "amount_sold": 250,
         "amount_collected": 250,
@@ -1942,7 +1942,7 @@
         "sale_id": "Anika Toggweiler-Dela Dehbashi (billed Fatemeh Dehbashi)-Nov"
       },
       {
-        "client": null,
+        "client": "Dena18sop",
         "program": "SOP",
         "amount_sold": 700,
         "amount_collected": 700,
@@ -1955,7 +1955,7 @@
         "sale_id": "Anika Toggweiler-Dena18sop-2026-07-30"
       },
       {
-        "client": null,
+        "client": "DenaHindi",
         "program": "SOP",
         "amount_sold": 700,
         "amount_collected": 700,
@@ -1968,7 +1968,7 @@
         "sale_id": "Anika Toggweiler-DenaHindi-2026-08-20"
       },
       {
-        "client": null,
+        "client": "Diana",
         "program": "SOP",
         "amount_sold": 9500,
         "amount_collected": 9500,
@@ -1981,7 +1981,7 @@
         "sale_id": "Anika Toggweiler-Diana-2026-06-05"
       },
       {
-        "client": null,
+        "client": "Don",
         "program": "SOP",
         "amount_sold": 9700,
         "amount_collected": 9700,
@@ -1994,7 +1994,7 @@
         "sale_id": "Anika Toggweiler-Don-2026-05-29"
       },
       {
-        "client": null,
+        "client": "Douglas",
         "program": "SOP",
         "amount_sold": 9500,
         "amount_collected": 9500,
@@ -2007,7 +2007,7 @@
         "sale_id": "Anika Toggweiler-Douglas-2026-03-18"
       },
       {
-        "client": null,
+        "client": "Duniya Banda",
         "program": "SOP",
         "amount_sold": 0,
         "amount_collected": 0,
@@ -2020,7 +2020,7 @@
         "sale_id": "Anika Toggweiler-Duniya Banda-Oct"
       },
       {
-        "client": null,
+        "client": "EmilyTateSOp24july",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -2033,7 +2033,7 @@
         "sale_id": "Anika Toggweiler-EmilyTateSOp24july-2026-07-24"
       },
       {
-        "client": null,
+        "client": "Eric T",
         "program": "SOP",
         "amount_sold": 7800,
         "amount_collected": 7800,
@@ -2046,7 +2046,7 @@
         "sale_id": "Anika Toggweiler-Eric T-2026-03-27"
       },
       {
-        "client": null,
+        "client": "Eylen Acosta",
         "program": "SOP",
         "amount_sold": 150,
         "amount_collected": 150,
@@ -2059,7 +2059,7 @@
         "sale_id": "Anika Toggweiler-Eylen Acosta-Nov"
       },
       {
-        "client": null,
+        "client": "Firdausi Ibrahim24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -2072,7 +2072,7 @@
         "sale_id": "Anika Toggweiler-Firdausi Ibrahim24-2026-08-13"
       },
       {
-        "client": null,
+        "client": "Gabriella Faulds \u00d72",
         "program": "SOP",
         "amount_sold": 500,
         "amount_collected": 500,
@@ -2085,7 +2085,7 @@
         "sale_id": "Anika Toggweiler-Gabriella Faulds \u00d72-Oct"
       },
       {
-        "client": null,
+        "client": "Gabriella Faulds",
         "program": "SOP",
         "amount_sold": 250,
         "amount_collected": 250,
@@ -2098,7 +2098,7 @@
         "sale_id": "Anika Toggweiler-Gabriella Faulds-Nov"
       },
       {
-        "client": null,
+        "client": "Gabriella Faulds",
         "program": "SOP",
         "amount_sold": 500,
         "amount_collected": 500,
@@ -2111,7 +2111,7 @@
         "sale_id": "Anika Toggweiler-Gabriella Faulds-Sep"
       },
       {
-        "client": null,
+        "client": "GabriellaSOP24",
         "program": "SOP",
         "amount_sold": 240,
         "amount_collected": 240,
@@ -2124,7 +2124,7 @@
         "sale_id": "Anika Toggweiler-GabriellaSOP24-2026-07-21"
       },
       {
-        "client": null,
+        "client": "Hannah Henderson",
         "program": "SOP",
         "amount_sold": 6500,
         "amount_collected": 6500,
@@ -2137,7 +2137,7 @@
         "sale_id": "Anika Toggweiler-Hannah Henderson-Oct"
       },
       {
-        "client": null,
+        "client": "Isabella Buitrago",
         "program": "SOP",
         "amount_sold": 250,
         "amount_collected": 250,
@@ -2150,7 +2150,7 @@
         "sale_id": "Anika Toggweiler-Isabella Buitrago-Nov"
       },
       {
-        "client": null,
+        "client": "Jessica L",
         "program": "SOP",
         "amount_sold": 1715,
         "amount_collected": 1715,
@@ -2163,7 +2163,7 @@
         "sale_id": "Anika Toggweiler-Jessica L-2026-05-29"
       },
       {
-        "client": null,
+        "client": "John Donovon",
         "program": "SOP",
         "amount_sold": 3500,
         "amount_collected": 3500,
@@ -2176,7 +2176,7 @@
         "sale_id": "Anika Toggweiler-John Donovon-2026-05-29"
       },
       {
-        "client": null,
+        "client": "Jorge Llapur",
         "program": "SOP",
         "amount_sold": 1138.94,
         "amount_collected": 1138.94,
@@ -2189,7 +2189,7 @@
         "sale_id": "Anika Toggweiler-Jorge Llapur-2026-06-11"
       },
       {
-        "client": null,
+        "client": "Juliette Lachance",
         "program": "SOP",
         "amount_sold": 1500,
         "amount_collected": 1500,
@@ -2202,7 +2202,7 @@
         "sale_id": "Anika Toggweiler-Juliette Lachance-Oct"
       },
       {
-        "client": null,
+        "client": "Kahook Kahook",
         "program": "SOP",
         "amount_sold": 900.16,
         "amount_collected": 900.16,
@@ -2215,7 +2215,7 @@
         "sale_id": "Anika Toggweiler-Kahook Kahook-2026-05-21"
       },
       {
-        "client": null,
+        "client": "Kate Bosco",
         "program": "SOP",
         "amount_sold": 330,
         "amount_collected": 330,
@@ -2228,7 +2228,7 @@
         "sale_id": "Anika Toggweiler-Kate Bosco-Nov"
       },
       {
-        "client": null,
+        "client": "Kate Bosco",
         "program": "SOP",
         "amount_sold": 330,
         "amount_collected": 330,
@@ -2241,7 +2241,7 @@
         "sale_id": "Anika Toggweiler-Kate Bosco-Oct"
       },
       {
-        "client": null,
+        "client": "KatySOP24July16",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -2254,7 +2254,7 @@
         "sale_id": "Anika Toggweiler-KatySOP24July16-2026-07-16"
       },
       {
-        "client": null,
+        "client": "Kay Thwe",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -2267,7 +2267,7 @@
         "sale_id": "Anika Toggweiler-Kay Thwe-Nov"
       },
       {
-        "client": null,
+        "client": "Kay Thwe",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -2280,7 +2280,7 @@
         "sale_id": "Anika Toggweiler-Kay Thwe-Oct"
       },
       {
-        "client": null,
+        "client": "Kay Thwe",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -2293,7 +2293,7 @@
         "sale_id": "Anika Toggweiler-Kay Thwe-Sep"
       },
       {
-        "client": null,
+        "client": "Kay24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -2306,7 +2306,7 @@
         "sale_id": "Anika Toggweiler-Kay24-2026-08-08"
       },
       {
-        "client": null,
+        "client": "KaySOP24July7",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -2319,7 +2319,7 @@
         "sale_id": "Anika Toggweiler-KaySOP24July7-2026-07-07"
       },
       {
-        "client": null,
+        "client": "Kiara Rivera",
         "program": "SOP",
         "amount_sold": 0,
         "amount_collected": 0,
@@ -2332,7 +2332,7 @@
         "sale_id": "Anika Toggweiler-Kiara Rivera-Oct"
       },
       {
-        "client": null,
+        "client": "KrisSOP24july2",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -2345,7 +2345,7 @@
         "sale_id": "Anika Toggweiler-KrisSOP24july2-2026-07-02"
       },
       {
-        "client": null,
+        "client": "KristinaSOP36July6",
         "program": "SOP",
         "amount_sold": 290,
         "amount_collected": 290,
@@ -2358,7 +2358,7 @@
         "sale_id": "Anika Toggweiler-KristinaSOP36July6-2026-07-06"
       },
       {
-        "client": null,
+        "client": "Laila Lesher",
         "program": "SOP",
         "amount_sold": 555,
         "amount_collected": 555,
@@ -2371,7 +2371,7 @@
         "sale_id": "Anika Toggweiler-Laila Lesher-2026-06-07"
       },
       {
-        "client": null,
+        "client": "Lanasop1/2july13",
         "program": "SOP",
         "amount_sold": 660,
         "amount_collected": 660,
@@ -2384,7 +2384,7 @@
         "sale_id": "Anika Toggweiler-Lanasop1/2july13-2026-07-14"
       },
       {
-        "client": null,
+        "client": "Maddyson Sturgeon",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -2397,7 +2397,7 @@
         "sale_id": "Anika Toggweiler-Maddyson Sturgeon-Sep"
       },
       {
-        "client": null,
+        "client": "Maria24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -2410,7 +2410,7 @@
         "sale_id": "Anika Toggweiler-Maria24-2026-08-22"
       },
       {
-        "client": null,
+        "client": "Marylin Mahecha",
         "program": "SOP",
         "amount_sold": 0,
         "amount_collected": 0,
@@ -2423,7 +2423,7 @@
         "sale_id": "Anika Toggweiler-Marylin Mahecha-Nov"
       },
       {
-        "client": null,
+        "client": "Navalth G Wollnik",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -2436,7 +2436,7 @@
         "sale_id": "Anika Toggweiler-Navalth G Wollnik-Sep"
       },
       {
-        "client": null,
+        "client": "NavalthSOP24July6",
         "program": "SOP",
         "amount_sold": 540,
         "amount_collected": 540,
@@ -2449,7 +2449,7 @@
         "sale_id": "Anika Toggweiler-NavalthSOP24July6-2026-07-06"
       },
       {
-        "client": null,
+        "client": "Navalthwollnik",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -2462,7 +2462,7 @@
         "sale_id": "Anika Toggweiler-Navalthwollnik-2026-08-26"
       },
       {
-        "client": null,
+        "client": "Neetika Thapa (client)",
         "program": "SOP",
         "amount_sold": 183,
         "amount_collected": 183,
@@ -2475,7 +2475,7 @@
         "sale_id": "Anika Toggweiler-Neetika Thapa (client)-Nov"
       },
       {
-        "client": null,
+        "client": "Neetika Thapa (client)",
         "program": "SOP",
         "amount_sold": 183,
         "amount_collected": 183,
@@ -2488,7 +2488,7 @@
         "sale_id": "Anika Toggweiler-Neetika Thapa (client)-Oct"
       },
       {
-        "client": null,
+        "client": "Neetika Thapa (client)",
         "program": "SOP",
         "amount_sold": 183,
         "amount_collected": 183,
@@ -2501,7 +2501,7 @@
         "sale_id": "Anika Toggweiler-Neetika Thapa (client)-Sep"
       },
       {
-        "client": null,
+        "client": "Neetika36sop",
         "program": "SOP",
         "amount_sold": 240,
         "amount_collected": 240,
@@ -2514,7 +2514,7 @@
         "sale_id": "Anika Toggweiler-Neetika36sop-2026-08-17"
       },
       {
-        "client": null,
+        "client": "NeetikaSOP36July15",
         "program": "SOP",
         "amount_sold": 250,
         "amount_collected": 250,
@@ -2527,7 +2527,7 @@
         "sale_id": "Anika Toggweiler-NeetikaSOP36July15-2026-07-16"
       },
       {
-        "client": null,
+        "client": "Paul B",
         "program": "SOP",
         "amount_sold": 12500,
         "amount_collected": 12500,
@@ -2540,7 +2540,7 @@
         "sale_id": "Anika Toggweiler-Paul B-2026-02-10"
       },
       {
-        "client": null,
+        "client": "Rochelle12SOP",
         "program": "SOP",
         "amount_sold": 1080,
         "amount_collected": 1080,
@@ -2553,7 +2553,7 @@
         "sale_id": "Anika Toggweiler-Rochelle12SOP-2026-07-27"
       },
       {
-        "client": null,
+        "client": "Rubin",
         "program": "SOP",
         "amount_sold": 9500,
         "amount_collected": 9500,
@@ -2566,7 +2566,7 @@
         "sale_id": "Anika Toggweiler-Rubin-2026-04-29"
       },
       {
-        "client": null,
+        "client": "SOp18hdhdi",
         "program": "SOP",
         "amount_sold": 700,
         "amount_collected": 700,
@@ -2579,7 +2579,7 @@
         "sale_id": "Anika Toggweiler-SOp18hdhdi-2026-06-30"
       },
       {
-        "client": null,
+        "client": "SamanthaSOP24July15",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -2592,7 +2592,7 @@
         "sale_id": "Anika Toggweiler-SamanthaSOP24July15-2026-07-16"
       },
       {
-        "client": null,
+        "client": "SaraSOP24.50%July2",
         "program": "SOP",
         "amount_sold": 265,
         "amount_collected": 265,
@@ -2605,7 +2605,7 @@
         "sale_id": "Anika Toggweiler-SaraSOP24.50%July2-2026-07-02"
       },
       {
-        "client": null,
+        "client": "Saryah Pittman",
         "program": "SOP",
         "amount_sold": 2000,
         "amount_collected": 2000,
@@ -2618,7 +2618,7 @@
         "sale_id": "Anika Toggweiler-Saryah Pittman-Oct"
       },
       {
-        "client": null,
+        "client": "Selena Barajas",
         "program": "SOP",
         "amount_sold": 200,
         "amount_collected": 200,
@@ -2631,7 +2631,7 @@
         "sale_id": "Anika Toggweiler-Selena Barajas-Sep"
       },
       {
-        "client": null,
+        "client": "SelenaBAr",
         "program": "SOP",
         "amount_sold": 260,
         "amount_collected": 260,
@@ -2644,7 +2644,7 @@
         "sale_id": "Anika Toggweiler-SelenaBAr-2026-08-26"
       },
       {
-        "client": null,
+        "client": "SelenaSOP",
         "program": "SOP",
         "amount_sold": 270,
         "amount_collected": 270,
@@ -2657,7 +2657,7 @@
         "sale_id": "Anika Toggweiler-SelenaSOP-2026-07-21"
       },
       {
-        "client": null,
+        "client": "Sofia",
         "program": "SOP",
         "amount_sold": 14700,
         "amount_collected": 14700,
@@ -2670,7 +2670,7 @@
         "sale_id": "Anika Toggweiler-Sofia-2026-01-30"
       },
       {
-        "client": null,
+        "client": "Sydney Falls",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -2683,7 +2683,7 @@
         "sale_id": "Anika Toggweiler-Sydney Falls-2026-08-27"
       },
       {
-        "client": null,
+        "client": "Sydney24SOPJuly23",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -2696,7 +2696,7 @@
         "sale_id": "Anika Toggweiler-Sydney24SOPJuly23-2026-07-23"
       },
       {
-        "client": null,
+        "client": "Tim B",
         "program": "SOP",
         "amount_sold": 3698,
         "amount_collected": 3698,
@@ -2709,7 +2709,7 @@
         "sale_id": "Anika Toggweiler-Tim B-2026-03-11"
       },
       {
-        "client": null,
+        "client": "Unknown payer (09-29)",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -2722,7 +2722,7 @@
         "sale_id": "Anika Toggweiler-Unknown payer (09-29)-Sep"
       },
       {
-        "client": null,
+        "client": "Vivian He",
         "program": "SOP",
         "amount_sold": 411.04,
         "amount_collected": 411.04,
@@ -2735,7 +2735,7 @@
         "sale_id": "Anika Toggweiler-Vivian He-2026-05-12"
       },
       {
-        "client": null,
+        "client": "Vivianna Villegas",
         "program": "SOP",
         "amount_sold": 5275,
         "amount_collected": 5275,
@@ -2748,7 +2748,7 @@
         "sale_id": "Anika Toggweiler-Vivianna Villegas-Sep"
       },
       {
-        "client": null,
+        "client": "ViviannaSOP24july6",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -2761,7 +2761,7 @@
         "sale_id": "Anika Toggweiler-ViviannaSOP24july6-2026-07-07"
       },
       {
-        "client": null,
+        "client": "djhidhe",
         "program": "SOP",
         "amount_sold": 277.5,
         "amount_collected": 277.5,
@@ -2774,7 +2774,7 @@
         "sale_id": "Anika Toggweiler-djhidhe-2026-06-17"
       },
       {
-        "client": null,
+        "client": "gabriellafaulds24",
         "program": "SOP",
         "amount_sold": 237.5,
         "amount_collected": 237.5,
@@ -2787,7 +2787,7 @@
         "sale_id": "Anika Toggweiler-gabriellafaulds24-2026-08-26"
       },
       {
-        "client": null,
+        "client": "infinity management",
         "program": "SOP",
         "amount_sold": 347.24,
         "amount_collected": 347.24,
@@ -2800,7 +2800,7 @@
         "sale_id": "Anika Toggweiler-infinity management-2026-05-14"
       },
       {
-        "client": null,
+        "client": "james",
         "program": "SOP",
         "amount_sold": 6500,
         "amount_collected": 6500,
@@ -2813,7 +2813,7 @@
         "sale_id": "Anika Toggweiler-james-2026-05-29"
       },
       {
-        "client": null,
+        "client": "kiara R",
         "program": "SOP",
         "amount_sold": 360,
         "amount_collected": 360,
@@ -2826,7 +2826,7 @@
         "sale_id": "Anika Toggweiler-kiara R-2026-08-27"
       },
       {
-        "client": null,
+        "client": "neetika",
         "program": "SOP",
         "amount_sold": 249,
         "amount_collected": 249,
@@ -2841,7 +2841,7 @@
     ],
     "Kate Kasprzyk": [
       {
-        "client": null,
+        "client": "007SOP",
         "program": "SOP",
         "amount_sold": 1065,
         "amount_collected": 1065,
@@ -2854,7 +2854,7 @@
         "sale_id": "Kate Kasprzyk-007SOP-2026-06-29"
       },
       {
-        "client": null,
+        "client": "193873",
         "program": "SOP",
         "amount_sold": 2378,
         "amount_collected": 2378,
@@ -2867,7 +2867,7 @@
         "sale_id": "Kate Kasprzyk-193873-2026-06-17"
       },
       {
-        "client": null,
+        "client": "32784628",
         "program": "SOP",
         "amount_sold": 450,
         "amount_collected": 450,
@@ -2880,7 +2880,7 @@
         "sale_id": "Kate Kasprzyk-32784628-2026-06-20"
       },
       {
-        "client": null,
+        "client": "Alexandra G Sherman",
         "program": "SOP",
         "amount_sold": 329,
         "amount_collected": 329,
@@ -2893,7 +2893,7 @@
         "sale_id": "Kate Kasprzyk-Alexandra G Sherman-Sep"
       },
       {
-        "client": null,
+        "client": "AlexandraSOP24July20",
         "program": "SOP",
         "amount_sold": 440,
         "amount_collected": 440,
@@ -2906,7 +2906,7 @@
         "sale_id": "Kate Kasprzyk-AlexandraSOP24July20-2026-07-20"
       },
       {
-        "client": null,
+        "client": "Antonia Cuevas",
         "program": "SOP",
         "amount_sold": 420,
         "amount_collected": 420,
@@ -2919,7 +2919,7 @@
         "sale_id": "Kate Kasprzyk-Antonia Cuevas-Nov"
       },
       {
-        "client": null,
+        "client": "Antonia Cuevas",
         "program": "SOP",
         "amount_sold": 420,
         "amount_collected": 420,
@@ -2932,7 +2932,7 @@
         "sale_id": "Kate Kasprzyk-Antonia Cuevas-Oct"
       },
       {
-        "client": null,
+        "client": "CADKathrynBreesPIF",
         "program": "SOP",
         "amount_sold": 7190,
         "amount_collected": 7190,
@@ -2945,7 +2945,7 @@
         "sale_id": "Kate Kasprzyk-CADKathrynBreesPIF-2026-08-31"
       },
       {
-        "client": null,
+        "client": "Camila Rufino Santos",
         "program": "SOP",
         "amount_sold": 265,
         "amount_collected": 265,
@@ -2958,7 +2958,7 @@
         "sale_id": "Kate Kasprzyk-Camila Rufino Santos-Nov"
       },
       {
-        "client": null,
+        "client": "DaniSOP36July16",
         "program": "SOP",
         "amount_sold": 355,
         "amount_collected": 355,
@@ -2971,7 +2971,7 @@
         "sale_id": "Kate Kasprzyk-DaniSOP36July16-2026-07-16"
       },
       {
-        "client": null,
+        "client": "Jazlen Lumas",
         "program": "SOP",
         "amount_sold": 555,
         "amount_collected": 555,
@@ -2984,7 +2984,7 @@
         "sale_id": "Kate Kasprzyk-Jazlen Lumas-2026-06-12"
       },
       {
-        "client": null,
+        "client": "Jazlynn Bulock",
         "program": "SOP",
         "amount_sold": 265,
         "amount_collected": 265,
@@ -2997,7 +2997,7 @@
         "sale_id": "Kate Kasprzyk-Jazlynn Bulock-Sep"
       },
       {
-        "client": null,
+        "client": "Kathryn Brees",
         "program": "SOP",
         "amount_sold": 6500,
         "amount_collected": 6500,
@@ -3010,7 +3010,7 @@
         "sale_id": "Kate Kasprzyk-Kathryn Brees-Sep"
       },
       {
-        "client": null,
+        "client": "Kathryn C Brees",
         "program": "SOP",
         "amount_sold": 750,
         "amount_collected": 750,
@@ -3023,7 +3023,7 @@
         "sale_id": "Kate Kasprzyk-Kathryn C Brees-Sep"
       },
       {
-        "client": null,
+        "client": "Lara Wood",
         "program": "SOP",
         "amount_sold": 3000,
         "amount_collected": 3000,
@@ -3036,7 +3036,7 @@
         "sale_id": "Kate Kasprzyk-Lara Wood-Sep"
       },
       {
-        "client": null,
+        "client": "Lilly24sop1",
         "program": "SOP",
         "amount_sold": 420,
         "amount_collected": 420,
@@ -3049,7 +3049,7 @@
         "sale_id": "Kate Kasprzyk-Lilly24sop1-2026-08-17"
       },
       {
-        "client": null,
+        "client": "Lily Wade",
         "program": "SOP",
         "amount_sold": 415,
         "amount_collected": 415,
@@ -3062,7 +3062,7 @@
         "sale_id": "Kate Kasprzyk-Lily Wade-2026-06-17"
       },
       {
-        "client": null,
+        "client": "Mackenzie Huebner",
         "program": "SOP",
         "amount_sold": 100,
         "amount_collected": 100,
@@ -3075,7 +3075,7 @@
         "sale_id": "Kate Kasprzyk-Mackenzie Huebner-Nov"
       },
       {
-        "client": null,
+        "client": "Mackenzie Huebner",
         "program": "SOP",
         "amount_sold": 100,
         "amount_collected": 100,
@@ -3088,7 +3088,7 @@
         "sale_id": "Kate Kasprzyk-Mackenzie Huebner-Oct"
       },
       {
-        "client": null,
+        "client": "Mackenzie Huebner",
         "program": "SOP",
         "amount_sold": 100,
         "amount_collected": 100,
@@ -3101,7 +3101,7 @@
         "sale_id": "Kate Kasprzyk-Mackenzie Huebner-Sep"
       },
       {
-        "client": null,
+        "client": "Makenzie Thompson",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3114,7 +3114,7 @@
         "sale_id": "Kate Kasprzyk-Makenzie Thompson-2026-08-19"
       },
       {
-        "client": null,
+        "client": "Makenzie Thompson",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3127,7 +3127,7 @@
         "sale_id": "Kate Kasprzyk-Makenzie Thompson-Nov"
       },
       {
-        "client": null,
+        "client": "Makenzie/Kenzie Thompson",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3140,7 +3140,7 @@
         "sale_id": "Kate Kasprzyk-Makenzie/Kenzie Thompson-Oct"
       },
       {
-        "client": null,
+        "client": "Mariama24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -3153,7 +3153,7 @@
         "sale_id": "Kate Kasprzyk-Mariama24-2026-08-14"
       },
       {
-        "client": null,
+        "client": "Mia Halo Rose",
         "program": "SOP",
         "amount_sold": 555,
         "amount_collected": 555,
@@ -3166,7 +3166,7 @@
         "sale_id": "Kate Kasprzyk-Mia Halo Rose-2026-06-10"
       },
       {
-        "client": null,
+        "client": "Mia Rose",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3179,7 +3179,7 @@
         "sale_id": "Kate Kasprzyk-Mia Rose-Nov"
       },
       {
-        "client": null,
+        "client": "Mia Rose",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3192,7 +3192,7 @@
         "sale_id": "Kate Kasprzyk-Mia Rose-Oct"
       },
       {
-        "client": null,
+        "client": "Mia Rose",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3205,7 +3205,7 @@
         "sale_id": "Kate Kasprzyk-Mia Rose-Sep"
       },
       {
-        "client": null,
+        "client": "Miasop24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -3218,7 +3218,7 @@
         "sale_id": "Kate Kasprzyk-Miasop24-2026-07-30"
       },
       {
-        "client": null,
+        "client": "Natasha Hopwood",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3231,7 +3231,7 @@
         "sale_id": "Kate Kasprzyk-Natasha Hopwood-Oct"
       },
       {
-        "client": null,
+        "client": "Natasha Hopwood",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3244,7 +3244,7 @@
         "sale_id": "Kate Kasprzyk-Natasha Hopwood-Sep"
       },
       {
-        "client": null,
+        "client": "Nicola24SOPJuly21",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -3257,7 +3257,7 @@
         "sale_id": "Kate Kasprzyk-Nicola24SOPJuly21-2026-07-22"
       },
       {
-        "client": null,
+        "client": "ShreyaFulljuly18",
         "program": "SOP",
         "amount_sold": 9860,
         "amount_collected": 9860,
@@ -3270,7 +3270,7 @@
         "sale_id": "Kate Kasprzyk-ShreyaFulljuly18-2026-07-19"
       },
       {
-        "client": null,
+        "client": "Tarin20",
         "program": "SOP",
         "amount_sold": 425,
         "amount_collected": 425,
@@ -3283,7 +3283,7 @@
         "sale_id": "Kate Kasprzyk-Tarin20-2026-08-11"
       },
       {
-        "client": null,
+        "client": "Tarni Harling",
         "program": "SOP",
         "amount_sold": 325,
         "amount_collected": 325,
@@ -3296,7 +3296,7 @@
         "sale_id": "Kate Kasprzyk-Tarni Harling-Nov"
       },
       {
-        "client": null,
+        "client": "Tarni Harling",
         "program": "SOP",
         "amount_sold": 325,
         "amount_collected": 325,
@@ -3309,7 +3309,7 @@
         "sale_id": "Kate Kasprzyk-Tarni Harling-Oct"
       },
       {
-        "client": null,
+        "client": "Tarni Harling",
         "program": "SOP",
         "amount_sold": 325,
         "amount_collected": 325,
@@ -3322,7 +3322,7 @@
         "sale_id": "Kate Kasprzyk-Tarni Harling-Sep"
       },
       {
-        "client": null,
+        "client": "Tereza Hrub\u00e1",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -3335,7 +3335,7 @@
         "sale_id": "Kate Kasprzyk-Tereza Hrub\u00e1-Nov"
       },
       {
-        "client": null,
+        "client": "Tereza Hrub\u00e1",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -3348,7 +3348,7 @@
         "sale_id": "Kate Kasprzyk-Tereza Hrub\u00e1-Oct"
       },
       {
-        "client": null,
+        "client": "Tereza Hrub\u00e1",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -3361,7 +3361,7 @@
         "sale_id": "Kate Kasprzyk-Tereza Hrub\u00e1-Sep"
       },
       {
-        "client": null,
+        "client": "Tereza181",
         "program": "SOP",
         "amount_sold": 700,
         "amount_collected": 700,
@@ -3374,7 +3374,7 @@
         "sale_id": "Kate Kasprzyk-Tereza181-2026-08-08"
       },
       {
-        "client": null,
+        "client": "TerezaSOP18july6",
         "program": "SOP",
         "amount_sold": 705,
         "amount_collected": 705,
@@ -3387,7 +3387,7 @@
         "sale_id": "Kate Kasprzyk-TerezaSOP18july6-2026-07-07"
       },
       {
-        "client": null,
+        "client": "Vanessa Nguyen (client)",
         "program": "SOP",
         "amount_sold": 360,
         "amount_collected": 360,
@@ -3400,7 +3400,7 @@
         "sale_id": "Kate Kasprzyk-Vanessa Nguyen (client)-Nov"
       },
       {
-        "client": null,
+        "client": "Vanessa Nguyen (client)",
         "program": "SOP",
         "amount_sold": 360,
         "amount_collected": 360,
@@ -3413,7 +3413,7 @@
         "sale_id": "Kate Kasprzyk-Vanessa Nguyen (client)-Oct"
       },
       {
-        "client": null,
+        "client": "Vanessa Nguyen (client)",
         "program": "SOP",
         "amount_sold": 360,
         "amount_collected": 360,
@@ -3426,7 +3426,7 @@
         "sale_id": "Kate Kasprzyk-Vanessa Nguyen (client)-Sep"
       },
       {
-        "client": null,
+        "client": "VanessaN12mo",
         "program": "SOP",
         "amount_sold": 1050,
         "amount_collected": 1050,
@@ -3439,7 +3439,7 @@
         "sale_id": "Kate Kasprzyk-VanessaN12mo-2026-07-30"
       },
       {
-        "client": null,
+        "client": "Victoria De Santos",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3452,7 +3452,7 @@
         "sale_id": "Kate Kasprzyk-Victoria De Santos-Sep"
       },
       {
-        "client": null,
+        "client": "Victoria24SOPJuly21",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -3465,7 +3465,7 @@
         "sale_id": "Kate Kasprzyk-Victoria24SOPJuly21-2026-07-22"
       },
       {
-        "client": null,
+        "client": "Zoe36SOPJuly22",
         "program": "SOP",
         "amount_sold": 355,
         "amount_collected": 355,
@@ -3478,7 +3478,7 @@
         "sale_id": "Kate Kasprzyk-Zoe36SOPJuly22-2026-07-22"
       },
       {
-        "client": null,
+        "client": "ashley Geldenhuys",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3491,7 +3491,7 @@
         "sale_id": "Kate Kasprzyk-ashley Geldenhuys-2026-08-19"
       },
       {
-        "client": null,
+        "client": "lillySOP24",
         "program": "SOP",
         "amount_sold": 420,
         "amount_collected": 420,
@@ -3506,7 +3506,7 @@
     ],
     "Diana Perez": [
       {
-        "client": null,
+        "client": "007hgfchd",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -3519,7 +3519,7 @@
         "sale_id": "Diana Perez-007hgfchd-2026-06-25"
       },
       {
-        "client": null,
+        "client": "129237",
         "program": "SOP",
         "amount_sold": 415,
         "amount_collected": 415,
@@ -3532,7 +3532,7 @@
         "sale_id": "Diana Perez-129237-2026-06-11"
       },
       {
-        "client": null,
+        "client": "16172727",
         "program": "SOP",
         "amount_sold": 12500,
         "amount_collected": 12500,
@@ -3545,7 +3545,7 @@
         "sale_id": "Diana Perez-16172727-2026-06-22"
       },
       {
-        "client": null,
+        "client": "1854",
         "program": "SOP",
         "amount_sold": 7000,
         "amount_collected": 7000,
@@ -3558,7 +3558,7 @@
         "sale_id": "Diana Perez-1854-2026-05-05"
       },
       {
-        "client": null,
+        "client": "245622",
         "program": "SOP",
         "amount_sold": 555,
         "amount_collected": 555,
@@ -3571,7 +3571,7 @@
         "sale_id": "Diana Perez-245622-2026-06-12"
       },
       {
-        "client": null,
+        "client": "34243",
         "program": "SOP",
         "amount_sold": 4200,
         "amount_collected": 4200,
@@ -3584,7 +3584,7 @@
         "sale_id": "Diana Perez-34243-2026-06-18"
       },
       {
-        "client": null,
+        "client": "342455",
         "program": "SOP",
         "amount_sold": 690,
         "amount_collected": 690,
@@ -3597,7 +3597,7 @@
         "sale_id": "Diana Perez-342455-2026-06-21"
       },
       {
-        "client": null,
+        "client": "64533",
         "program": "SOP",
         "amount_sold": 6997,
         "amount_collected": 6997,
@@ -3610,7 +3610,7 @@
         "sale_id": "Diana Perez-64533-2026-05-13"
       },
       {
-        "client": null,
+        "client": "6642",
         "program": "SOP",
         "amount_sold": 7000,
         "amount_collected": 7000,
@@ -3623,7 +3623,7 @@
         "sale_id": "Diana Perez-6642-2026-06-05"
       },
       {
-        "client": null,
+        "client": "7123",
         "program": "SOP",
         "amount_sold": 8350,
         "amount_collected": 8350,
@@ -3636,7 +3636,7 @@
         "sale_id": "Diana Perez-7123-2026-06-03"
       },
       {
-        "client": null,
+        "client": "72361872",
         "program": "SOP",
         "amount_sold": 270,
         "amount_collected": 270,
@@ -3649,7 +3649,7 @@
         "sale_id": "Diana Perez-72361872-2026-06-21"
       },
       {
-        "client": null,
+        "client": "8723763",
         "program": "SOP",
         "amount_sold": 555,
         "amount_collected": 555,
@@ -3662,7 +3662,7 @@
         "sale_id": "Diana Perez-8723763-2026-06-12"
       },
       {
-        "client": null,
+        "client": "87613823",
         "program": "SOP",
         "amount_sold": 387,
         "amount_collected": 387,
@@ -3675,7 +3675,7 @@
         "sale_id": "Diana Perez-87613823-2026-06-21"
       },
       {
-        "client": null,
+        "client": "Aikina Chinje",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3688,7 +3688,7 @@
         "sale_id": "Diana Perez-Aikina Chinje-Nov"
       },
       {
-        "client": null,
+        "client": "Aixa Bernardino",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3701,7 +3701,7 @@
         "sale_id": "Diana Perez-Aixa Bernardino-Nov"
       },
       {
-        "client": null,
+        "client": "Aixa Bernardino",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3714,7 +3714,7 @@
         "sale_id": "Diana Perez-Aixa Bernardino-Oct"
       },
       {
-        "client": null,
+        "client": "Aixa Bernardino",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3727,7 +3727,7 @@
         "sale_id": "Diana Perez-Aixa Bernardino-Sep"
       },
       {
-        "client": null,
+        "client": "Aixasop24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -3740,7 +3740,7 @@
         "sale_id": "Diana Perez-Aixasop24-2026-08-06"
       },
       {
-        "client": null,
+        "client": "Alejandra Alvarez",
         "program": "SOP",
         "amount_sold": 2800,
         "amount_collected": 2800,
@@ -3753,7 +3753,7 @@
         "sale_id": "Diana Perez-Alejandra Alvarez-Dec"
       },
       {
-        "client": null,
+        "client": "Andrea Handy-Rubio",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3766,7 +3766,7 @@
         "sale_id": "Diana Perez-Andrea Handy-Rubio-Sep"
       },
       {
-        "client": null,
+        "client": "AndreaHandy",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -3779,7 +3779,7 @@
         "sale_id": "Diana Perez-AndreaHandy-2026-08-26"
       },
       {
-        "client": null,
+        "client": "AndreaSOP24july24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -3792,7 +3792,7 @@
         "sale_id": "Diana Perez-AndreaSOP24july24-2026-07-25"
       },
       {
-        "client": null,
+        "client": "Angelina Feliz",
         "program": "SOP",
         "amount_sold": 250,
         "amount_collected": 250,
@@ -3805,7 +3805,7 @@
         "sale_id": "Diana Perez-Angelina Feliz-Nov"
       },
       {
-        "client": null,
+        "client": "Anna Bevza",
         "program": "SOP",
         "amount_sold": 500,
         "amount_collected": 500,
@@ -3818,7 +3818,7 @@
         "sale_id": "Diana Perez-Anna Bevza-Nov"
       },
       {
-        "client": null,
+        "client": "Arianna Angel-Gamboa",
         "program": "SOP",
         "amount_sold": 200,
         "amount_collected": 200,
@@ -3831,7 +3831,7 @@
         "sale_id": "Diana Perez-Arianna Angel-Gamboa-Nov"
       },
       {
-        "client": null,
+        "client": "Arianna Angel-Gamboa",
         "program": "SOP",
         "amount_sold": 200,
         "amount_collected": 200,
@@ -3844,7 +3844,7 @@
         "sale_id": "Diana Perez-Arianna Angel-Gamboa-Oct"
       },
       {
-        "client": null,
+        "client": "Arianna Angel-Gamboa",
         "program": "SOP",
         "amount_sold": 200,
         "amount_collected": 200,
@@ -3857,7 +3857,7 @@
         "sale_id": "Diana Perez-Arianna Angel-Gamboa-Sep"
       },
       {
-        "client": null,
+        "client": "AriannaSOP36july10",
         "program": "SOP",
         "amount_sold": 270,
         "amount_collected": 270,
@@ -3870,7 +3870,7 @@
         "sale_id": "Diana Perez-AriannaSOP36july10-2026-07-10"
       },
       {
-        "client": null,
+        "client": "AthenaSOP2/24july12",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -3883,7 +3883,7 @@
         "sale_id": "Diana Perez-AthenaSOP2/24july12-2026-07-13"
       },
       {
-        "client": null,
+        "client": "Autumn Robles",
         "program": "SOP",
         "amount_sold": 400,
         "amount_collected": 400,
@@ -3896,7 +3896,7 @@
         "sale_id": "Diana Perez-Autumn Robles-Nov"
       },
       {
-        "client": null,
+        "client": "Belle M.",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -3909,7 +3909,7 @@
         "sale_id": "Diana Perez-Belle M.-Sep"
       },
       {
-        "client": null,
+        "client": "Bellem24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -3922,7 +3922,7 @@
         "sale_id": "Diana Perez-Bellem24-2026-08-08"
       },
       {
-        "client": null,
+        "client": "Bianca Cordero",
         "program": "SOP",
         "amount_sold": 600,
         "amount_collected": 600,
@@ -3935,7 +3935,7 @@
         "sale_id": "Diana Perez-Bianca Cordero-Nov"
       },
       {
-        "client": null,
+        "client": "Brianna",
         "program": "SOP",
         "amount_sold": 277.5,
         "amount_collected": 277.5,
@@ -3948,7 +3948,7 @@
         "sale_id": "Diana Perez-Brianna-2026-06-17"
       },
       {
-        "client": null,
+        "client": "Casandra Taft",
         "program": "SOP",
         "amount_sold": 500,
         "amount_collected": 500,
@@ -3961,7 +3961,7 @@
         "sale_id": "Diana Perez-Casandra Taft-Nov"
       },
       {
-        "client": null,
+        "client": "Chris",
         "program": "SOP",
         "amount_sold": 12000,
         "amount_collected": 12000,
@@ -3974,7 +3974,7 @@
         "sale_id": "Diana Perez-Chris-2026-05-11"
       },
       {
-        "client": null,
+        "client": "Christina Sanchez",
         "program": "SOP",
         "amount_sold": 7000,
         "amount_collected": 7000,
@@ -3987,7 +3987,7 @@
         "sale_id": "Diana Perez-Christina Sanchez-Sep"
       },
       {
-        "client": null,
+        "client": "Danielle Lint",
         "program": "SOP",
         "amount_sold": 945.97,
         "amount_collected": 945.97,
@@ -4000,7 +4000,7 @@
         "sale_id": "Diana Perez-Danielle Lint-2026-05-26"
       },
       {
-        "client": null,
+        "client": "Danielle Stainrod",
         "program": "SOP",
         "amount_sold": 265.88,
         "amount_collected": 265.88,
@@ -4013,7 +4013,7 @@
         "sale_id": "Diana Perez-Danielle Stainrod-Nov"
       },
       {
-        "client": null,
+        "client": "Dayanna Rivera Martinez",
         "program": "SOP",
         "amount_sold": 400,
         "amount_collected": 400,
@@ -4026,7 +4026,7 @@
         "sale_id": "Diana Perez-Dayanna Rivera Martinez-Nov"
       },
       {
-        "client": null,
+        "client": "Ella Smith (client)",
         "program": "SOP",
         "amount_sold": 200,
         "amount_collected": 200,
@@ -4039,7 +4039,7 @@
         "sale_id": "Diana Perez-Ella Smith (client)-Nov"
       },
       {
-        "client": null,
+        "client": "Ella Smith (client)",
         "program": "SOP",
         "amount_sold": 200,
         "amount_collected": 200,
@@ -4052,7 +4052,7 @@
         "sale_id": "Diana Perez-Ella Smith (client)-Oct"
       },
       {
-        "client": null,
+        "client": "Ella Smith (client)",
         "program": "SOP",
         "amount_sold": 200,
         "amount_collected": 200,
@@ -4065,7 +4065,7 @@
         "sale_id": "Diana Perez-Ella Smith (client)-Sep"
       },
       {
-        "client": null,
+        "client": "Ella24SOP",
         "program": "SOP",
         "amount_sold": 270,
         "amount_collected": 270,
@@ -4078,7 +4078,7 @@
         "sale_id": "Diana Perez-Ella24SOP-2026-07-20"
       },
       {
-        "client": null,
+        "client": "Elsie Maina (client)",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4091,7 +4091,7 @@
         "sale_id": "Diana Perez-Elsie Maina (client)-Nov"
       },
       {
-        "client": null,
+        "client": "Elsie Maina (client)",
         "program": "SOP",
         "amount_sold": 431.92,
         "amount_collected": 431.92,
@@ -4104,7 +4104,7 @@
         "sale_id": "Diana Perez-Elsie Maina (client)-Oct"
       },
       {
-        "client": null,
+        "client": "Fabiana Castro",
         "program": "SOP",
         "amount_sold": 2900,
         "amount_collected": 2900,
@@ -4117,7 +4117,7 @@
         "sale_id": "Diana Perez-Fabiana Castro-Sep"
       },
       {
-        "client": null,
+        "client": "Imra",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4130,7 +4130,7 @@
         "sale_id": "Diana Perez-Imra-2026-08-23"
       },
       {
-        "client": null,
+        "client": "Irma24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4143,7 +4143,7 @@
         "sale_id": "Diana Perez-Irma24-2026-08-18"
       },
       {
-        "client": null,
+        "client": "IsabelSOP24July8",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -4156,7 +4156,7 @@
         "sale_id": "Diana Perez-IsabelSOP24July8-2026-07-08"
       },
       {
-        "client": null,
+        "client": "Janine Ordaz",
         "program": "SOP",
         "amount_sold": 290,
         "amount_collected": 290,
@@ -4169,7 +4169,7 @@
         "sale_id": "Diana Perez-Janine Ordaz-Oct"
       },
       {
-        "client": null,
+        "client": "Janine Ordaz",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4182,7 +4182,7 @@
         "sale_id": "Diana Perez-Janine Ordaz-Sep"
       },
       {
-        "client": null,
+        "client": "Janinesop24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4195,7 +4195,7 @@
         "sale_id": "Diana Perez-Janinesop24-2026-07-30"
       },
       {
-        "client": null,
+        "client": "JazminSOPFullPayjuly6",
         "program": "SOP",
         "amount_sold": 9990,
         "amount_collected": 9990,
@@ -4208,7 +4208,7 @@
         "sale_id": "Diana Perez-JazminSOPFullPayjuly6-2026-07-07"
       },
       {
-        "client": null,
+        "client": "Jennifer Pachay",
         "program": "SOP",
         "amount_sold": 555,
         "amount_collected": 555,
@@ -4221,7 +4221,7 @@
         "sale_id": "Diana Perez-Jennifer Pachay-2026-06-09"
       },
       {
-        "client": null,
+        "client": "JenniferPSOP2/24July10",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -4234,7 +4234,7 @@
         "sale_id": "Diana Perez-JenniferPSOP2/24July10-2026-07-11"
       },
       {
-        "client": null,
+        "client": "Jimmy Jamal",
         "program": "SOP",
         "amount_sold": 9500,
         "amount_collected": 9500,
@@ -4247,7 +4247,7 @@
         "sale_id": "Diana Perez-Jimmy Jamal-2026-05-29"
       },
       {
-        "client": null,
+        "client": "John",
         "program": "SOP",
         "amount_sold": 9500,
         "amount_collected": 9500,
@@ -4260,7 +4260,7 @@
         "sale_id": "Diana Perez-John-2026-05-25"
       },
       {
-        "client": null,
+        "client": "John",
         "program": "SOP",
         "amount_sold": 7000,
         "amount_collected": 7000,
@@ -4273,7 +4273,7 @@
         "sale_id": "Diana Perez-John-2026-06-05"
       },
       {
-        "client": null,
+        "client": "Kalli Leger",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4286,7 +4286,7 @@
         "sale_id": "Diana Perez-Kalli Leger-2026-08-19"
       },
       {
-        "client": null,
+        "client": "Katherine Mercedes",
         "program": "SOP",
         "amount_sold": 250,
         "amount_collected": 250,
@@ -4299,7 +4299,7 @@
         "sale_id": "Diana Perez-Katherine Mercedes-Oct"
       },
       {
-        "client": null,
+        "client": "Kelsey Ntamark",
         "program": "SOP",
         "amount_sold": 270,
         "amount_collected": 270,
@@ -4312,7 +4312,7 @@
         "sale_id": "Diana Perez-Kelsey Ntamark-Oct"
       },
       {
-        "client": null,
+        "client": "Kelsey36",
         "program": "SOP",
         "amount_sold": 350,
         "amount_collected": 350,
@@ -4325,7 +4325,7 @@
         "sale_id": "Diana Perez-Kelsey36-2026-08-23"
       },
       {
-        "client": null,
+        "client": "Laci Dryden",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4338,7 +4338,7 @@
         "sale_id": "Diana Perez-Laci Dryden-Nov"
       },
       {
-        "client": null,
+        "client": "Laci Dryden",
         "program": "SOP",
         "amount_sold": 798,
         "amount_collected": 798,
@@ -4351,7 +4351,7 @@
         "sale_id": "Diana Perez-Laci Dryden-Sep"
       },
       {
-        "client": null,
+        "client": "Lauren Watson",
         "program": "SOP",
         "amount_sold": 4055,
         "amount_collected": 4055,
@@ -4364,7 +4364,7 @@
         "sale_id": "Diana Perez-Lauren Watson-Nov"
       },
       {
-        "client": null,
+        "client": "Layla18SOPJuly21",
         "program": "SOP",
         "amount_sold": 695,
         "amount_collected": 695,
@@ -4377,7 +4377,7 @@
         "sale_id": "Diana Perez-Layla18SOPJuly21-2026-07-22"
       },
       {
-        "client": null,
+        "client": "Lindsay To (lindsaytong4@)",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4390,7 +4390,7 @@
         "sale_id": "Diana Perez-Lindsay To (lindsaytong4@)-Sep"
       },
       {
-        "client": null,
+        "client": "Lindsay To",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4403,7 +4403,7 @@
         "sale_id": "Diana Perez-Lindsay To-Nov"
       },
       {
-        "client": null,
+        "client": "Lizeth Leree (payer: Jose Salazae Gallegos)",
         "program": "SOP",
         "amount_sold": 500,
         "amount_collected": 500,
@@ -4416,7 +4416,7 @@
         "sale_id": "Diana Perez-Lizeth Leree (payer: Jose Salazae Gallegos)-Nov"
       },
       {
-        "client": null,
+        "client": "Malayka Rouse",
         "program": "SOP",
         "amount_sold": 150,
         "amount_collected": 150,
@@ -4429,7 +4429,7 @@
         "sale_id": "Diana Perez-Malayka Rouse-Sep"
       },
       {
-        "client": null,
+        "client": "Malyaka",
         "program": "SOP",
         "amount_sold": 200,
         "amount_collected": 200,
@@ -4442,7 +4442,7 @@
         "sale_id": "Diana Perez-Malyaka-2026-08-27"
       },
       {
-        "client": null,
+        "client": "MalyakaSOP36July5",
         "program": "SOP",
         "amount_sold": 200,
         "amount_collected": 200,
@@ -4455,7 +4455,7 @@
         "sale_id": "Diana Perez-MalyakaSOP36July5-2026-07-07"
       },
       {
-        "client": null,
+        "client": "Marwa Ghulam",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4468,7 +4468,7 @@
         "sale_id": "Diana Perez-Marwa Ghulam-Nov"
       },
       {
-        "client": null,
+        "client": "Marwa Ghulam",
         "program": "SOP",
         "amount_sold": 798,
         "amount_collected": 798,
@@ -4481,7 +4481,7 @@
         "sale_id": "Diana Perez-Marwa Ghulam-Oct"
       },
       {
-        "client": null,
+        "client": "Marwa2/24sopjuly20",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4494,7 +4494,7 @@
         "sale_id": "Diana Perez-Marwa2/24sopjuly20-2026-07-20"
       },
       {
-        "client": null,
+        "client": "Maryam Sajjad",
         "program": "SOP",
         "amount_sold": 270,
         "amount_collected": 270,
@@ -4507,7 +4507,7 @@
         "sale_id": "Diana Perez-Maryam Sajjad-Sep"
       },
       {
-        "client": null,
+        "client": "Mollie Cates",
         "program": "SOP",
         "amount_sold": 270,
         "amount_collected": 270,
@@ -4520,7 +4520,7 @@
         "sale_id": "Diana Perez-Mollie Cates-Oct"
       },
       {
-        "client": null,
+        "client": "Mollie36",
         "program": "SOP",
         "amount_sold": 355,
         "amount_collected": 355,
@@ -4533,7 +4533,7 @@
         "sale_id": "Diana Perez-Mollie36-2026-08-06"
       },
       {
-        "client": null,
+        "client": "Natalia24SOPjuly18",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4546,7 +4546,7 @@
         "sale_id": "Diana Perez-Natalia24SOPjuly18-2026-07-20"
       },
       {
-        "client": null,
+        "client": "NorwennSOP24July14July14",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -4559,7 +4559,7 @@
         "sale_id": "Diana Perez-NorwennSOP24July14July14-2026-07-14"
       },
       {
-        "client": null,
+        "client": "Oslan",
         "program": "SOP",
         "amount_sold": 7000,
         "amount_collected": 7000,
@@ -4572,7 +4572,7 @@
         "sale_id": "Diana Perez-Oslan-2026-05-26"
       },
       {
-        "client": null,
+        "client": "Reiko Jade Manantan",
         "program": "SOP",
         "amount_sold": 500,
         "amount_collected": 500,
@@ -4585,7 +4585,7 @@
         "sale_id": "Diana Perez-Reiko Jade Manantan-Nov"
       },
       {
-        "client": null,
+        "client": "Riwa24SOPJuly20",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4598,7 +4598,7 @@
         "sale_id": "Diana Perez-Riwa24SOPJuly20-2026-07-20"
       },
       {
-        "client": null,
+        "client": "SOP24JoleenJuly1",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -4611,7 +4611,7 @@
         "sale_id": "Diana Perez-SOP24JoleenJuly1-2026-07-02"
       },
       {
-        "client": null,
+        "client": "SOP24Sara",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4624,7 +4624,7 @@
         "sale_id": "Diana Perez-SOP24Sara-2026-08-02"
       },
       {
-        "client": null,
+        "client": "SOP24Sophie1",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4637,7 +4637,7 @@
         "sale_id": "Diana Perez-SOP24Sophie1-2026-08-02"
       },
       {
-        "client": null,
+        "client": "SOPCAD Sandrine1",
         "program": "SOP",
         "amount_sold": 380,
         "amount_collected": 380,
@@ -4650,7 +4650,7 @@
         "sale_id": "Diana Perez-SOPCAD Sandrine1-2026-08-25"
       },
       {
-        "client": null,
+        "client": "Sam",
         "program": "SOP",
         "amount_sold": 7000,
         "amount_collected": 7000,
@@ -4663,7 +4663,7 @@
         "sale_id": "Diana Perez-Sam-2026-06-05"
       },
       {
-        "client": null,
+        "client": "Sandrine Wemeni",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4676,7 +4676,7 @@
         "sale_id": "Diana Perez-Sandrine Wemeni-Nov"
       },
       {
-        "client": null,
+        "client": "Sandrine Wemeni",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4689,7 +4689,7 @@
         "sale_id": "Diana Perez-Sandrine Wemeni-Oct"
       },
       {
-        "client": null,
+        "client": "Sandrine Wemeni",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4702,7 +4702,7 @@
         "sale_id": "Diana Perez-Sandrine Wemeni-Sep"
       },
       {
-        "client": null,
+        "client": "Sara Bibaut",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4715,7 +4715,7 @@
         "sale_id": "Diana Perez-Sara Bibaut-Sep"
       },
       {
-        "client": null,
+        "client": "SaraSOP24July2",
         "program": "SOP",
         "amount_sold": 265,
         "amount_collected": 265,
@@ -4728,7 +4728,7 @@
         "sale_id": "Diana Perez-SaraSOP24July2-2026-07-02"
       },
       {
-        "client": null,
+        "client": "Serayna Bryan",
         "program": "SOP",
         "amount_sold": 371,
         "amount_collected": 371,
@@ -4741,7 +4741,7 @@
         "sale_id": "Diana Perez-Serayna Bryan-Nov"
       },
       {
-        "client": null,
+        "client": "Sophie Couture",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4754,7 +4754,7 @@
         "sale_id": "Diana Perez-Sophie Couture-Nov"
       },
       {
-        "client": null,
+        "client": "Sophie Couture",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4767,7 +4767,7 @@
         "sale_id": "Diana Perez-Sophie Couture-Sep"
       },
       {
-        "client": null,
+        "client": "Taylor Meredith",
         "program": "SOP",
         "amount_sold": 3122.11,
         "amount_collected": 3122.11,
@@ -4780,7 +4780,7 @@
         "sale_id": "Diana Perez-Taylor Meredith-Sep"
       },
       {
-        "client": null,
+        "client": "Valeria24SOPJuly6",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -4793,7 +4793,7 @@
         "sale_id": "Diana Perez-Valeria24SOPJuly6-2026-07-06"
       },
       {
-        "client": null,
+        "client": "Valeriaonemoretime",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4806,7 +4806,7 @@
         "sale_id": "Diana Perez-Valeriaonemoretime-2026-08-07"
       },
       {
-        "client": null,
+        "client": "Victoria Lapierre",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4819,7 +4819,7 @@
         "sale_id": "Diana Perez-Victoria Lapierre-Oct"
       },
       {
-        "client": null,
+        "client": "Victoria Lapierre",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4832,7 +4832,7 @@
         "sale_id": "Diana Perez-Victoria Lapierre-Sep"
       },
       {
-        "client": null,
+        "client": "Victoria24",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4845,7 +4845,7 @@
         "sale_id": "Diana Perez-Victoria24-2026-08-08"
       },
       {
-        "client": null,
+        "client": "Virinil Chindasri",
         "program": "SOP",
         "amount_sold": 270.76,
         "amount_collected": 270.76,
@@ -4858,7 +4858,7 @@
         "sale_id": "Diana Perez-Virinil Chindasri-2026-05-08"
       },
       {
-        "client": null,
+        "client": "Yasmine Sayenko",
         "program": "SOP",
         "amount_sold": 3787,
         "amount_collected": 3787,
@@ -4871,7 +4871,7 @@
         "sale_id": "Diana Perez-Yasmine Sayenko-Oct"
       },
       {
-        "client": null,
+        "client": "Yuli Garcia",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -4884,7 +4884,7 @@
         "sale_id": "Diana Perez-Yuli Garcia-Sep"
       },
       {
-        "client": null,
+        "client": "Yuli1sop",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -4897,7 +4897,7 @@
         "sale_id": "Diana Perez-Yuli1sop-2026-08-07"
       },
       {
-        "client": null,
+        "client": "briannaSOP2/24july15",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -4910,7 +4910,7 @@
         "sale_id": "Diana Perez-briannaSOP2/24july15-2026-07-14"
       },
       {
-        "client": null,
+        "client": "d",
         "program": "SOP",
         "amount_sold": 12498,
         "amount_collected": 12498,
@@ -4923,7 +4923,7 @@
         "sale_id": "Diana Perez-d-2026-06-25"
       },
       {
-        "client": null,
+        "client": "gelana gorjaltsan",
         "program": "SOP",
         "amount_sold": 303.21,
         "amount_collected": 303.21,
@@ -4936,7 +4936,7 @@
         "sale_id": "Diana Perez-gelana gorjaltsan-2026-06-03"
       },
       {
-        "client": null,
+        "client": "gelana gorjaltsan",
         "program": "SOP",
         "amount_sold": 699,
         "amount_collected": 699,
@@ -4949,7 +4949,7 @@
         "sale_id": "Diana Perez-gelana gorjaltsan-2026-08-25"
       },
       {
-        "client": null,
+        "client": "mollie a cates",
         "program": "SOP",
         "amount_sold": 270,
         "amount_collected": 270,
@@ -4962,7 +4962,7 @@
         "sale_id": "Diana Perez-mollie a cates-Sep"
       },
       {
-        "client": null,
+        "client": "sop12jessicab",
         "program": "SOP",
         "amount_sold": 1020,
         "amount_collected": 1020,
@@ -4975,7 +4975,7 @@
         "sale_id": "Diana Perez-sop12jessicab-2026-08-24"
       },
       {
-        "client": null,
+        "client": "sop20334",
         "program": "SOP",
         "amount_sold": 530,
         "amount_collected": 530,
@@ -4990,7 +4990,7 @@
     ],
     "Massimo Nicolo": [
       {
-        "client": null,
+        "client": "Nebeema (ADs Silver)",
         "program": "B2B",
         "amount_sold": 1300,
         "amount_collected": 1300,
@@ -5003,7 +5003,7 @@
         "sale_id": "Massimo Nicolo-Nebeema (ADs Silver)-Nov"
       },
       {
-        "client": null,
+        "client": "Pastita Italiana / giuseppe calabro",
         "program": "B2B",
         "amount_sold": 158.43,
         "amount_collected": 158.43,
@@ -5016,7 +5016,7 @@
         "sale_id": "Massimo Nicolo-Pastita Italiana / giuseppe calabro-Dec"
       },
       {
-        "client": null,
+        "client": "Szymon Chlebowski (billed Daniil Epelbaum)",
         "program": "B2B",
         "amount_sold": 304,
         "amount_collected": 304,
@@ -5029,7 +5029,7 @@
         "sale_id": "Massimo Nicolo-Szymon Chlebowski (billed Daniil Epelbaum)-Dec"
       },
       {
-        "client": null,
+        "client": "Willy's Pizza / Ziad Elfarou (willyspizzaottawa@)",
         "program": "B2B",
         "amount_sold": 201.14,
         "amount_collected": 201.14,
@@ -5044,7 +5044,7 @@
     ],
     "Ioana Zaha": [
       {
-        "client": null,
+        "client": "Aspen Empire (B2B)",
         "program": "B2B",
         "amount_sold": 3125,
         "amount_collected": 3125,
@@ -5057,7 +5057,7 @@
         "sale_id": "Ioana Zaha-Aspen Empire (B2B)-Sep"
       },
       {
-        "client": null,
+        "client": "Larissa Leach",
         "program": "SOP",
         "amount_sold": 270,
         "amount_collected": 270,
@@ -5070,7 +5070,7 @@
         "sale_id": "Ioana Zaha-Larissa Leach-Nov"
       },
       {
-        "client": null,
+        "client": "Larissa Leach",
         "program": "SOP",
         "amount_sold": 270,
         "amount_collected": 270,
@@ -5083,7 +5083,7 @@
         "sale_id": "Ioana Zaha-Larissa Leach-Oct"
       },
       {
-        "client": null,
+        "client": "Lia Jansen",
         "program": "SOP",
         "amount_sold": 420,
         "amount_collected": 420,
@@ -5096,7 +5096,7 @@
         "sale_id": "Ioana Zaha-Lia Jansen-Sep"
       },
       {
-        "client": null,
+        "client": "Sydney Boyd (client)",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -5109,7 +5109,7 @@
         "sale_id": "Ioana Zaha-Sydney Boyd (client)-Sep"
       },
       {
-        "client": null,
+        "client": "Thalia Aguayo (billed 'Maria Maria')",
         "program": "SOP",
         "amount_sold": 7500,
         "amount_collected": 7500,
@@ -5122,7 +5122,7 @@
         "sale_id": "Ioana Zaha-Thalia Aguayo (billed 'Maria Maria')-Oct"
       },
       {
-        "client": null,
+        "client": "Viktoria (recurring)",
         "program": "SOP",
         "amount_sold": 299,
         "amount_collected": 299,
@@ -5137,7 +5137,7 @@
     ],
     "Ella Smith": [
       {
-        "client": null,
+        "client": "(setter only in reconciled era \u2014 no closes yet)",
         "program": "SOP",
         "amount_sold": 0,
         "amount_collected": 0,
@@ -5150,7 +5150,7 @@
         "sale_id": "Ella Smith-(setter only in reconciled era \u2014 no closes yet)-\u2014"
       },
       {
-        "client": null,
+        "client": "Irma Rodriguez",
         "program": "SOP",
         "amount_sold": 399,
         "amount_collected": 399,
@@ -5163,7 +5163,7 @@
         "sale_id": "Ella Smith-Irma Rodriguez-2026-08-18"
       },
       {
-        "client": null,
+        "client": "Victoria24/1",
         "program": "SOP",
         "amount_sold": 525,
         "amount_collected": 525,
@@ -5178,7 +5178,7 @@
     ],
     "Sophie Couture": [
       {
-        "client": null,
+        "client": "Aryanna Perez",
         "program": "SOP",
         "amount_sold": 336.72,
         "amount_collected": 336.72,
@@ -5191,7 +5191,7 @@
         "sale_id": "Sophie Couture-Aryanna Perez-Nov"
       },
       {
-        "client": null,
+        "client": "Jessica Bienvenue",
         "program": "SOP",
         "amount_sold": 795,
         "amount_collected": 795,
@@ -5204,7 +5204,7 @@
         "sale_id": "Sophie Couture-Jessica Bienvenue-2026-08-24"
       },
       {
-        "client": null,
+        "client": "SOPCAD Sandrine",
         "program": "SOP",
         "amount_sold": 380,
         "amount_collected": 380,
@@ -5219,7 +5219,7 @@
     ],
     "Lola Patton": [
       {
-        "client": null,
+        "client": "(setter only \u2014 no closes; credits on Crystal Corkish CA$301 + Autumn Robles CA$38.50 via GoAffPro)",
         "program": "SOP",
         "amount_sold": 0,
         "amount_collected": 0,
