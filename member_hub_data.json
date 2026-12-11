@@ -1365,5 +1365,69 @@
       "detail": "GoAffPro ledger entry 'Ohy', CA$297,540.00 (commission credit CA$29,754.23), dated Nov 14, still approved/unvoided as of Dec 10 Quartermaster pull. Excluded from all confirmed figures shown in this portal, but will appear as phantom sales/commission in any raw GoAffPro export until G voids it.",
       "owner": "G"
     }
-  ]
+  ],
+  "company_ytd": {
+    "label": "2026 YTD Net Collections (confirmed rails)",
+    "as_of": "Dec 11 2026",
+    "net_usd": 229499.37,
+    "net_cad": 223126.29,
+    "note": "After processor fees, refunds and chargebacks. NOT net profit \u2014 ad spend, payroll/commissions, vendor costs, rent, and software are not yet deducted. Shopify x3 and GoAffPro are not connected to this rail and are excluded.",
+    "breakdown": [
+      {
+        "rail": "Stripe SKYFALL (SOP program)",
+        "currency": "USD",
+        "gross": 102740.79,
+        "fees": 5264.9,
+        "refunds": 6160.22,
+        "net": 91315.67
+      },
+      {
+        "rail": "Stripe SKYFALL",
+        "currency": "CAD",
+        "gross": 20499.19,
+        "fees": 982.05,
+        "refunds": 1068.87,
+        "net": 18448.27
+      },
+      {
+        "rail": "Stripe legacy (B2B marketing)",
+        "currency": "CAD",
+        "gross": 208200.91,
+        "fees": 7402.43,
+        "refunds": 10413.62,
+        "net": 190384.86
+      },
+      {
+        "rail": "Stripe legacy",
+        "currency": "USD",
+        "gross": 26441.84,
+        "fees": 993.61,
+        "refunds": 1239.24,
+        "net": 24208.99
+      },
+      {
+        "rail": "Whop (SOP + B2B + Valet King)",
+        "currency": "USD",
+        "gross": 150132.66,
+        "fees": 23811.21,
+        "refunds": 12346.74,
+        "net": 113974.71
+      },
+      {
+        "rail": "Whop",
+        "currency": "CAD",
+        "gross": 16228.0,
+        "fees": 535.84,
+        "refunds": 1399.0,
+        "net": 14293.16
+      }
+    ],
+    "blocked": [
+      "Shopify x3 \u2014 tokens lack read_orders scope, G re-scope pending, unknown revenue could be material",
+      "GoAffPro \u2014 never connected to Wolff's rails, zero visibility",
+      "Cost side entirely missing: ad spend (007), payroll/commissions (Quartermaster), contractors/software/rent/vendors (awaiting G's bank statements) \u2014 once connected, this converts to real net profit",
+      "Whop figures exclude $2,409.98 USD sales tax collected (liability, not revenue)",
+      "Stripe 'pending availability' captured payments included (money captured, not yet released); reserve holds/payouts excluded"
+    ]
+  }
 }

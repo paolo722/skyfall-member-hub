@@ -187,17 +187,30 @@
         <input type="text" id="trkAmount" placeholder="Gross amount ($)" />
       </div>
       <div class="form-row">
+        <select id="trkProgram">
+          <option value="SOP">SOP</option>
+          <option value="AOP">AOP</option>
+          <option value="B2B">B2B</option>
+        </select>
         <select id="trkProcessor"></select>
+      </div>
+      <div class="form-row">
+        <select id="trkPaymentStatus">
+          <option value="Paid in Full">Paid in Full (PIF)</option>
+          <option value="Financed - active">Financed, payments active</option>
+          <option value="Financed - delinquent">Financed, delinquent</option>
+          <option value="Partial - deposit only">Partial, deposit only</option>
+        </select>
         <button onclick="calcTracking()">Calculate &amp; Log</button>
       </div>
       <div id="trkResult" style="font-size:12.5px; color:var(--muted); margin-top:8px;"></div>
     </div>
     <div class="card">
-      <h2>My Logged Sales (this session)</h2>
+      <h2>My Logged Sales (all time)</h2>
       <table id="trkTable">
-        <tr><th>Client</th><th>Processor</th><th>Gross</th><th>Processor Fee</th><th>Net</th><th>Commission</th></tr>
+        <tr><th>Client</th><th>Program</th><th>Processor</th><th>Sold</th><th>Paid Status</th><th>Commission</th></tr>
       </table>
-      <p id="trkEmpty" style="font-size:12px;color:var(--muted);margin-top:10px;">No sales logged this session yet.</p>
+      <p id="trkEmpty" style="font-size:12px;color:var(--muted);margin-top:10px;">No sales logged yet.</p>
     </div>
   </div>
 
@@ -242,7 +255,7 @@
       <h2 id="repDetailTitle" style="margin-top:10px;">Rep Detail</h2>
       <p style="font-size:12px;color:var(--muted);margin-bottom:14px;">Client-level sales logged via the Tracking Tool. Sales recorded before the tool existed only show as the aggregate totals on the Leaderboard/All Reps tab, not broken out per client here.</p>
       <table id="repDetailTable">
-        <tr><th>Client</th><th>Processor</th><th>Gross</th><th>Net</th><th>Commission</th><th>Logged</th></tr>
+        <tr><th>Client</th><th>Program</th><th>Processor</th><th>Amount Sold</th><th>Paid Status</th><th>Commission</th><th>Logged</th></tr>
       </table>
       <p id="repDetailEmpty" style="font-size:12px;color:var(--muted);margin-top:10px;">No tracked sales logged yet for this person.</p>
     </div>
@@ -365,6 +378,11 @@ function renderProgress(data) {
 }
 
 function renderCommissions(data) {
+  const roleInfo = (data.roles && data.roles[MEMBER_NAME]) || {};
+  if (roleInfo.role === 'admin' && data.company_ytd) {
+    renderCompanyYTD(data);
+    return;
+  }
   const c = data.commissions_confirmed[MEMBER_NAME];
   if (!c) {
     document.getElementById('noCommissionNote').style.display = 'block';
@@ -384,6 +402,25 @@ function renderCommissions(data) {
   document.getElementById('overridesBody').innerHTML = overridesHtml || 'No standing overrides on this account.';
 
   document.getElementById('botCheckin').innerHTML = `<span class="tag">Quartermaster · Automated Weekly Update</span>Hey ${MEMBER_NAME.split(' ')[0]}! Confirmed commission status: ${c.status}. Total paid so far: $${(c.paid_usd||0).toLocaleString()} USD${c.paid_cad ? ' + $'+c.paid_cad.toLocaleString()+' CAD' : ''}. Let me know if anything looks off.`;
+}
+
+function renderCompanyYTD(data) {
+  const y = data.company_ytd;
+  document.getElementById('paidUsd').textContent = '$' + y.net_usd.toLocaleString(undefined,{minimumFractionDigits:2});
+  document.getElementById('paidCad').textContent = '$' + y.net_cad.toLocaleString(undefined,{minimumFractionDigits:2}) + ' CAD';
+  document.getElementById('pendingVal').textContent = 'n/a';
+  document.getElementById('statusVal').textContent = y.label + ' (as of ' + y.as_of + ')';
+
+  let html = `<div style="margin-bottom:10px; font-size:12.5px; color:var(--muted);">${y.note}</div>`;
+  html += '<table style="margin-top:4px;"><tr><th>Rail</th><th>Currency</th><th>Gross</th><th>Fees</th><th>Refunds</th><th>Net</th></tr>';
+  y.breakdown.forEach(b => {
+    html += `<tr><td>${b.rail}</td><td>${b.currency}</td><td>$${b.gross.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td>$${b.fees.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td>$${b.refunds.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td><b style="color:var(--text);">$${b.net.toLocaleString(undefined,{minimumFractionDigits:2})}</b></td></tr>`;
+  });
+  html += '</table>';
+  html += '<div style="margin-top:12px; padding-top:10px; border-top:1px solid var(--border); font-size:12px; color:#f59e0b;"><b>Not yet included:</b><br>' + y.blocked.map(b => '• ' + b).join('<br>') + '</div>';
+  document.getElementById('overridesBody').innerHTML = html;
+
+  document.getElementById('botCheckin').innerHTML = `<span class="tag">Wolff · Accountant</span>${y.label}: $${y.net_usd.toLocaleString()} USD + $${y.net_cad.toLocaleString()} CAD, confirmed as of ${y.as_of}. Net profit still pending Shopify/GoAffPro connection and cost-side data.`;
 }
 
 function renderRoleTabs(data) {
@@ -502,6 +539,8 @@ async function calcTracking() {
   const client = document.getElementById('trkClient').value.trim();
   const amount = parseFloat(document.getElementById('trkAmount').value);
   const procKey = document.getElementById('trkProcessor').value;
+  const program = document.getElementById('trkProgram').value;
+  const paymentStatus = document.getElementById('trkPaymentStatus').value;
   const proc = TRACKING_DATA.processor_fees[procKey];
   if (!client || !amount || amount <= 0) {
     document.getElementById('trkResult').textContent = 'Enter a client name and a valid gross amount.';
@@ -513,11 +552,11 @@ async function calcTracking() {
   const net = amount - fee;
   const commission = net * (commissionPct / 100);
 
-  const record = { repName: MEMBER_NAME, repEmail: window.LOGGED_IN_EMAIL, client, processor: proc.label, amount, fee, net, commission, loggedAt: new Date().toISOString() };
+  const record = { repName: MEMBER_NAME, repEmail: window.LOGGED_IN_EMAIL, client, program, processor: proc.label, paymentStatus, amount, fee, net, commission, loggedAt: new Date().toISOString() };
 
   try {
     await window.FB_ADDDOC(window.FB_COLLECTION(window.FB_DB, 'sales'), { ...record, serverTimestamp: window.FB_TIMESTAMP() });
-    document.getElementById('trkResult').innerHTML = `Logged and saved. Net of ${proc.label} fee (~${proc.fee_pct}%, estimated, confirm exact rate with Wolff): <b style="color:var(--text);">$${net.toFixed(2)}</b>. Commission at ${commissionPct}%: <b style="color:var(--accent2);">$${commission.toFixed(2)}</b>.`;
+    document.getElementById('trkResult').innerHTML = `Logged and saved (${program}). Net of ${proc.label} fee (~${proc.fee_pct}%, estimated, confirm exact rate with Wolff): <b style="color:var(--text);">$${net.toFixed(2)}</b>. Commission at ${commissionPct}%: <b style="color:var(--accent2);">$${commission.toFixed(2)}</b>.`;
   } catch (e) {
     document.getElementById('trkResult').innerHTML = `Calculated but NOT saved (${e.message}). Net: $${net.toFixed(2)}, Commission: $${commission.toFixed(2)}.`;
   }
@@ -545,12 +584,11 @@ async function loadMySales() {
 
 function renderTrkTable() {
   const tbl = document.getElementById('trkTable');
-  tbl.innerHTML = '<tr><th>Client</th><th>Processor</th><th>Gross</th><th>Processor Fee</th><th>Net</th><th>Commission</th><th>Logged</th></tr>';
+  tbl.innerHTML = '<tr><th>Client</th><th>Program</th><th>Processor</th><th>Sold</th><th>Paid Status</th><th>Commission</th></tr>';
   trkLog.forEach(r => {
     const tr = document.createElement('tr');
     const proc = r.proc || r.processor;
-    const when = r.loggedAt ? new Date(r.loggedAt).toLocaleDateString() : '';
-    tr.innerHTML = `<td>${r.client}</td><td>${proc}</td><td>$${r.amount.toFixed(2)}</td><td>$${r.fee.toFixed(2)}</td><td>$${r.net.toFixed(2)}</td><td><span class="badge">$${r.commission.toFixed(2)}</span></td><td>${when}</td>`;
+    tr.innerHTML = `<td>${r.client}</td><td>${r.program || '—'}</td><td>${proc}</td><td>$${r.amount.toFixed(2)}</td><td>${r.paymentStatus || '—'}</td><td><span class="badge">$${r.commission.toFixed(2)}</span></td>`;
     tbl.appendChild(tr);
   });
   document.getElementById('trkEmpty').style.display = trkLog.length ? 'none' : 'block';
@@ -573,7 +611,7 @@ async function viewRepDetail(name) {
       const tr = document.createElement('tr');
       const proc = r.proc || r.processor;
       const when = r.loggedAt ? new Date(r.loggedAt).toLocaleDateString() : '';
-      tr.innerHTML = `<td>${r.client}</td><td>${proc}</td><td>$${r.amount.toFixed(2)}</td><td>$${r.net.toFixed(2)}</td><td>$${r.commission.toFixed(2)}</td><td>${when}</td>`;
+      tr.innerHTML = `<td>${r.client}</td><td>${r.program || '—'}</td><td>${proc}</td><td>$${r.amount.toFixed(2)}</td><td>${r.paymentStatus || '—'}</td><td>$${r.commission.toFixed(2)}</td><td>${when}</td>`;
       tbl.appendChild(tr);
     });
     document.getElementById('repDetailEmpty').style.display = rows.length ? 'none' : 'block';
