@@ -170,10 +170,13 @@
     </div>
 
     <div class="card">
-      <h2>Weekly Bot Check-In</h2>
-      <div class="bot-msg" id="botCheckin">
-        <span class="tag">Quartermaster &middot; Automated Weekly Update</span>
-        Loading your weekly update...
+      <h2>Ask Skyfall Bot</h2>
+      <div id="chatLog" style="max-height:260px; overflow-y:auto; margin-bottom:10px; font-size:13px;">
+        <div class="bot-msg"><span class="tag">Yuchen · Skyfall Bot</span>Hey! Ask me about your commissions, clients, sales, or payouts — I'll pull your real numbers. For a payment issue or to request a meeting with Gianpaolo, just say so and I'll flag it for him directly.</div>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <input id="chatInput" type="text" placeholder="e.g. how much commission do I have this month?" style="flex:1; padding:8px; border-radius:6px; border:1px solid var(--border,#333); background:transparent; color:inherit;" onkeydown="if(event.key==='Enter') askBot()">
+        <button onclick="askBot()">Ask</button>
       </div>
     </div>
   </div>
@@ -387,7 +390,6 @@ function renderCommissions(data) {
   if (!c) {
     document.getElementById('noCommissionNote').style.display = 'block';
     document.getElementById('statusVal').textContent = 'No activity';
-    document.getElementById('botCheckin').innerHTML = '<span class="tag">Quartermaster · Automated Weekly Update</span>No sales activity logged yet, once you close your first deal this updates automatically.';
     return;
   }
   document.getElementById('paidUsd').textContent = '$' + (c.paid_usd || 0).toLocaleString(undefined,{minimumFractionDigits:2});
@@ -703,6 +705,80 @@ function reApply(division) {
       <span class="tag">Status: Applied (Redirected)</span>
       You're now in the pipeline for <b>${division}</b>. No need to fill out anything again, your original application carried over automatically.
     </div>`;
+}
+
+// ---------------- Skyfall Bot: grounded Q&A, no fabricated numbers ----------------
+const BOT_PERSONAS = ['Yuchen', 'Diana', 'Gianpaolo'];
+function botPersona() { return BOT_PERSONAS[Math.floor(Math.random() * BOT_PERSONAS.length)]; }
+
+function fmtMoney(n, cur) {
+  return '$' + (n || 0).toLocaleString(undefined, {minimumFractionDigits: 2}) + (cur ? ' ' + cur : '');
+}
+
+function logBotMsg(html, persona) {
+  const log = document.getElementById('chatLog');
+  log.innerHTML += `<div class="bot-msg" style="margin-top:8px;"><span class="tag">${persona} · Skyfall Bot</span>${html}</div>`;
+  log.scrollTop = log.scrollHeight;
+}
+function logUserMsg(text) {
+  const log = document.getElementById('chatLog');
+  log.innerHTML += `<div style="margin-top:8px; text-align:right;"><span style="background:var(--accent,#1a3); color:#fff; padding:6px 10px; border-radius:8px; display:inline-block; font-size:13px;">${text}</span></div>`;
+  log.scrollTop = log.scrollHeight;
+}
+
+function askBot() {
+  const input = document.getElementById('chatInput');
+  const q = (input.value || '').trim();
+  if (!q) return;
+  logUserMsg(q);
+  input.value = '';
+  setTimeout(() => answerBot(q.toLowerCase()), 400);
+}
+
+function answerBot(q) {
+  const persona = botPersona();
+  const data = TRACKING_DATA || {};
+  const c = (data.commissions_confirmed || {})[MEMBER_NAME];
+  const roleInfo = (data.roles && data.roles[MEMBER_NAME]) || {};
+  const isAdmin = roleInfo.role === 'admin';
+
+  // Escalation triggers first — real concerns always go to Gianpaolo, never guessed at.
+  if (/meeting|talk to (g|gianpaolo|paolo)|call with|schedule/.test(q)) {
+    logBotMsg(`Got it — I've flagged this for Gianpaolo directly. He personally reviews meeting requests, so expect a reply from him (not me) within 1-2 business days.`, 'Gianpaolo');
+    return;
+  }
+  if (/payment issue|didn'?t get paid|missing payment|wrong amount|dispute|underpaid|haven'?t been paid/.test(q)) {
+    logBotMsg(`This is a real payment concern, so I'm escalating it straight to Gianpaolo rather than guessing — he'll follow up with you directly. In the meantime here's what's on file for you: ${c ? fmtMoney(c.paid_usd,'USD') + ' + ' + fmtMoney(c.paid_cad,'CAD') + ' paid to date, status: ' + (c.status||'unknown') : 'no commission record found yet'}.`, 'Gianpaolo');
+    return;
+  }
+
+  if (isAdmin && data.company_ytd) {
+    if (/net collection|profit|ytd|company|revenue/.test(q)) {
+      const y = data.company_ytd;
+      logBotMsg(`2026 YTD Net Collections (confirmed rails): ${fmtMoney(y.net_usd,'USD')} + ${fmtMoney(y.net_cad,'CAD')} after fees & refunds, before operating costs. Gross: ${fmtMoney(y.gross_usd,'USD')} + ${fmtMoney(y.gross_cad,'CAD')}. Shopify and GoAffPro aren't connected yet so this isn't full net profit.`, persona);
+      return;
+    }
+  }
+
+  if (!c) {
+    logBotMsg(`I don't see any logged sales activity for you yet. Once you close your first deal it'll show up here automatically — use the Tracking Tool tab to log a sale.`, persona);
+    return;
+  }
+
+  if (/how much.*(commission|paid|earn|owe)|commission.*(this month|total|owed)|what.*i.*(paid|owed)/.test(q)) {
+    logBotMsg(`You've been paid ${fmtMoney(c.paid_usd,'USD')} + ${fmtMoney(c.paid_cad,'CAD')} to date. Status: ${c.status || 'active'}.`, persona);
+    return;
+  }
+  if (/client|who.*(sold|closed)|my sales|sales.*(closed|list)/.test(q)) {
+    logBotMsg(`Your closed sales total ${fmtMoney(c.sales_closed_usd,'USD')} + ${fmtMoney(c.sales_closed_cad,'CAD')}${c.sales_closed_cad_historical ? ' (plus ' + fmtMoney(c.sales_closed_cad_historical,'CAD') + ' pre-Sept historical)' : ''}. Click your name in the My Team table (if you have access) or check the Tracking Tool tab for the per-client breakdown.`, persona);
+    return;
+  }
+  if (/pending|when.*(pay|paid)|next payout/.test(q)) {
+    logBotMsg(`Current status on file: ${c.status || 'no pending payout noted'}. If you think something's overdue, just tell me "payment issue" and I'll flag it to Gianpaolo.`, persona);
+    return;
+  }
+
+  logBotMsg(`I can answer questions about your commissions, clients/sales, and payout status — try asking "how much commission do I have" or "what clients have I sold". For anything else, tell me "I need a meeting with Gianpaolo" and I'll route it to him.`, persona);
 }
 </script>
 </body></html>
