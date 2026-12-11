@@ -910,9 +910,12 @@
     "Diana Perez": {
       "paid_usd": 6785.54,
       "paid_cad": 166.12,
-      "status": "paid in full",
+      "status": "paid in full (reconciled era, 3 payout cycles: Sep/Oct/Nov)",
       "override_sop_pct": 3.5,
-      "override_aop_pct": 1.5
+      "override_aop_pct": 1.5,
+      "all_time_ledger_cad": 14148.03,
+      "all_time_ledger_note": "All-time GoAffPro ledger (6 payments, incl. pre-Sept wires): CA$14,148.03 \u2014 do not sum with the USD figure above, different measure",
+      "override_status": "PENDING \u2014 effective Dec 2026 cycle, $0 accrued, blocked on Wolff net-profit data"
     },
     "Anika Toggweiler": {
       "paid_usd": 5764.4,
@@ -1025,11 +1028,11 @@
       "name": "Diana Perez",
       "role": "Leader",
       "sales_closed_usd": 31911.8,
-      "sales_closed_cad": 2394.0,
+      "sales_closed_cad": 5516.110000000001,
       "sales_hist_cad": 143507.44,
       "commission_paid_usd": 6785.54,
       "commission_paid_cad": 166.12,
-      "status": "paid in full",
+      "status": "paid in full (3 cycles); includes Taylor Meredith CA$3,122.11 per G Dec 10 ruling",
       "rank": 2
     },
     {
@@ -1100,7 +1103,7 @@
       "role": "B2B Setter",
       "sales_closed_cad": 3122.11,
       "commission_paid_usd": 0,
-      "status": "commission reassigned to Diana per G ruling Dec 10, no direct payout on file",
+      "status": "Sale reassigned to Diana per G Dec 10 ruling, shown under Diana now",
       "rank": 4
     },
     {
@@ -1263,11 +1266,11 @@
       "name": "Diana Perez",
       "role": "Leader",
       "sales_closed_usd": 31911.8,
-      "sales_closed_cad": 2394.0,
+      "sales_closed_cad": 5516.110000000001,
       "sales_hist_cad": 143507.44,
       "commission_paid_usd": 6785.54,
       "commission_paid_cad": 166.12,
-      "status": "paid in full",
+      "status": "paid in full (3 cycles); includes Taylor Meredith CA$3,122.11 per G Dec 10 ruling",
       "rank": 2
     },
     {
@@ -1284,7 +1287,7 @@
       "role": "B2B Setter",
       "sales_closed_cad": 3122.11,
       "commission_paid_usd": 0,
-      "status": "commission reassigned to Diana per G ruling Dec 10, no direct payout on file",
+      "status": "Sale reassigned to Diana per G Dec 10 ruling, shown under Diana now",
       "rank": 4
     },
     {
@@ -1354,6 +1357,13 @@
       "commission_paid_usd": 339.5,
       "status": "paid in full",
       "rank": 12
+    }
+  ],
+  "known_issues": [
+    {
+      "flag": "Diana fat-finger entry still live",
+      "detail": "GoAffPro ledger entry 'Ohy', CA$297,540.00 (commission credit CA$29,754.23), dated Nov 14, still approved/unvoided as of Dec 10 Quartermaster pull. Excluded from all confirmed figures shown in this portal, but will appear as phantom sales/commission in any raw GoAffPro export until G voids it.",
+      "owner": "G"
     }
   ]
 }

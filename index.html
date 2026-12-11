@@ -222,6 +222,10 @@
 
   <!-- LEADERBOARD TAB (admin + leader) -->
   <div class="panel" id="leaderboard">
+    <div class="card" id="knownIssuesCard" style="display:none; border-color:#f59e0b;">
+      <h2 style="color:#f59e0b;">⚠ Needs Your Action</h2>
+      <div id="knownIssuesBody" style="font-size:12.5px;"></div>
+    </div>
     <div class="card">
       <h2 id="leaderboardTitle">Leaderboard</h2>
       <p style="font-size:12px;color:var(--muted);margin-bottom:14px;">Ranked by total confirmed sales closed (USD + CAD converted at ~0.73 for ranking only). Reps with no recorded activity rank last.</p>
@@ -374,8 +378,9 @@ function renderCommissions(data) {
   document.getElementById('statusVal').textContent = c.status;
 
   let overridesHtml = '';
-  if (c.override_sop_pct) overridesHtml += `<div style="margin-bottom:6px;">SOP division override: <b style="color:var(--text);">${c.override_sop_pct}%</b> of SOP net profit (standing, Head of SOP)</div>`;
-  if (c.override_aop_pct) overridesHtml += `<div>AOP division override: <b style="color:var(--text);">${c.override_aop_pct}%</b> of AOP net profit (standing)</div>`;
+  if (c.override_sop_pct) overridesHtml += `<div style="margin-bottom:6px;">SOP division override: <b style="color:var(--text);">${c.override_sop_pct}%</b> of SOP net profit (standing, Head of SOP) — <span style="color:#f59e0b;">${c.override_status || 'status unknown'}</span></div>`;
+  if (c.override_aop_pct) overridesHtml += `<div style="margin-bottom:6px;">AOP division override: <b style="color:var(--text);">${c.override_aop_pct}%</b> of AOP net profit (standing) — <span style="color:#f59e0b;">${c.override_status || 'status unknown'}</span></div>`;
+  if (c.all_time_ledger_note) overridesHtml += `<div style="margin-top:10px; padding-top:10px; border-top:1px solid var(--border); font-size:12px; color:var(--muted);">${c.all_time_ledger_note}</div>`;
   document.getElementById('overridesBody').innerHTML = overridesHtml || 'No standing overrides on this account.';
 
   document.getElementById('botCheckin').innerHTML = `<span class="tag">Quartermaster · Automated Weekly Update</span>Hey ${MEMBER_NAME.split(' ')[0]}! Confirmed commission status: ${c.status}. Total paid so far: $${(c.paid_usd||0).toLocaleString()} USD${c.paid_cad ? ' + $'+c.paid_cad.toLocaleString()+' CAD' : ''}. Let me know if anything looks off.`;
@@ -406,6 +411,7 @@ function renderRoleTabs(data) {
     showTab('leaderboard');
     renderTeamTable(data);
     renderLeaderboard(data);
+    renderKnownIssues(data);
   } else if (role === 'leader') {
     addTab('myteam', 'My Team');
     addTab('leaderboard', 'Leaderboard');
@@ -430,6 +436,15 @@ function renderRoleTabs(data) {
 
   populateProcessorDropdown(data);
   loadMySales();
+}
+
+function renderKnownIssues(data) {
+  const issues = data.known_issues || [];
+  if (!issues.length) return;
+  document.getElementById('knownIssuesCard').style.display = 'block';
+  document.getElementById('knownIssuesBody').innerHTML = issues.map(i =>
+    `<div style="margin-bottom:10px;"><b style="color:var(--text);">${i.flag}</b><br>${i.detail}</div>`
+  ).join('');
 }
 
 function renderLeaderboard(data) {
