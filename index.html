@@ -406,6 +406,10 @@ function renderCommissions(data) {
 
 function renderCompanyYTD(data) {
   const y = data.company_ytd;
+  const fx = y.fx_cad_to_usd || 0.70; // CAD -> USD live rate
+  window.YTD_FX = fx;
+  window.YTD_DISPLAY_CCY = window.YTD_DISPLAY_CCY || 'both';
+
   document.querySelector('[data-stat-label="paid-usd"]').textContent = 'Net Collected (USD)';
   document.querySelector('[data-stat-label="paid-cad"]').textContent = 'Net Collected (CAD)';
   document.querySelector('[data-stat-label="pending"]').textContent = 'Gross Collected';
@@ -414,16 +418,60 @@ function renderCompanyYTD(data) {
   document.getElementById('pendingVal').textContent = '$' + y.gross_usd.toLocaleString(undefined,{minimumFractionDigits:2}) + ' USD + $' + y.gross_cad.toLocaleString(undefined,{minimumFractionDigits:2}) + ' CAD';
   document.getElementById('statusVal').textContent = y.label + ' — last refreshed ' + new Date(y.generated_at).toLocaleString();
 
+  window._YTD_DATA = y;
+  renderCompanyYTDBody();
+}
+
+function toggleYTDCurrency(ccy) {
+  window.YTD_DISPLAY_CCY = ccy;
+  renderCompanyYTDBody();
+}
+
+function renderCompanyYTDBody() {
+  const y = window._YTD_DATA;
+  if (!y) return;
+  const fx = window.YTD_FX || 0.70;
+  const ccy = window.YTD_DISPLAY_CCY || 'both';
+
+  // Converts a native-currency amount into the selected display currency.
+  function conv(amountUsd, amountCad) {
+    if (ccy === 'usd') return { usd: amountUsd + amountCad * fx, label: 'USD' };
+    if (ccy === 'cad') return { usd: amountUsd / fx + amountCad, label: 'CAD' };
+    return null; // 'both' falls back to native side-by-side display
+  }
+
   let html = `<div style="margin-bottom:10px; font-size:12.5px; color:var(--muted);">${y.note}</div>`;
-  html += `<div style="display:flex; gap:24px; margin-bottom:14px;">
-    <div><div class="label">Gross Collected</div><div style="font-size:20px; font-weight:800;">$${y.gross_usd.toLocaleString(undefined,{minimumFractionDigits:2})} USD<br>$${y.gross_cad.toLocaleString(undefined,{minimumFractionDigits:2})} CAD</div></div>
-    <div><div class="label">Net (after fees+refunds)</div><div style="font-size:20px; font-weight:800; color:var(--accent2);">$${y.net_usd.toLocaleString(undefined,{minimumFractionDigits:2})} USD<br>$${y.net_cad.toLocaleString(undefined,{minimumFractionDigits:2})} CAD</div></div>
+  html += `<div style="margin-bottom:12px; display:flex; gap:6px;">
+    <button onclick="toggleYTDCurrency('both')" style="padding:5px 12px; border-radius:6px; border:1px solid var(--border,#333); background:${ccy==='both'?'var(--accent,#1a3)':'transparent'}; color:${ccy==='both'?'#fff':'inherit'}; cursor:pointer; font-size:12px;">Native (USD + CAD)</button>
+    <button onclick="toggleYTDCurrency('usd')" style="padding:5px 12px; border-radius:6px; border:1px solid var(--border,#333); background:${ccy==='usd'?'var(--accent,#1a3)':'transparent'}; color:${ccy==='usd'?'#fff':'inherit'}; cursor:pointer; font-size:12px;">All in USD</button>
+    <button onclick="toggleYTDCurrency('cad')" style="padding:5px 12px; border-radius:6px; border:1px solid var(--border,#333); background:${ccy==='cad'?'var(--accent,#1a3)':'transparent'}; color:${ccy==='cad'?'#fff':'inherit'}; cursor:pointer; font-size:12px;">All in CAD</button>
+    <span style="font-size:11px; color:var(--muted); align-self:center; margin-left:6px;">live FX: 1 CAD = $${fx.toFixed(4)} USD</span>
   </div>`;
-  html += '<table style="margin-top:4px;"><tr><th>Rail</th><th>Currency</th><th>Gross</th><th>Fees</th><th>Refunds</th><th>Net</th></tr>';
-  y.breakdown.forEach(b => {
-    html += `<tr><td>${b.rail}</td><td>${b.currency}</td><td>$${b.gross.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td>$${b.fees.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td>$${b.refunds.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td><b style="color:var(--text);">$${b.net.toLocaleString(undefined,{minimumFractionDigits:2})}</b></td></tr>`;
-  });
-  html += '</table>';
+
+  if (ccy === 'both') {
+    html += `<div style="display:flex; gap:24px; margin-bottom:14px;">
+      <div><div class="label">Gross Collected</div><div style="font-size:20px; font-weight:800;">$${y.gross_usd.toLocaleString(undefined,{minimumFractionDigits:2})} USD<br>$${y.gross_cad.toLocaleString(undefined,{minimumFractionDigits:2})} CAD</div></div>
+      <div><div class="label">Net (after fees+refunds)</div><div style="font-size:20px; font-weight:800; color:var(--accent2);">$${y.net_usd.toLocaleString(undefined,{minimumFractionDigits:2})} USD<br>$${y.net_cad.toLocaleString(undefined,{minimumFractionDigits:2})} CAD</div></div>
+    </div>`;
+    html += '<table style="margin-top:4px;"><tr><th>Rail</th><th>Currency</th><th>Gross</th><th>Fees</th><th>Refunds</th><th>Net</th></tr>';
+    y.breakdown.forEach(b => {
+      html += `<tr><td>${b.rail}</td><td>${b.currency}</td><td>$${b.gross.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td>$${b.fees.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td>$${b.refunds.toLocaleString(undefined,{minimumFractionDigits:2})}</td><td><b style="color:var(--text);">$${b.net.toLocaleString(undefined,{minimumFractionDigits:2})}</b></td></tr>`;
+    });
+    html += '</table>';
+  } else {
+    const gross = conv(y.gross_usd, y.gross_cad);
+    const net = conv(y.net_usd, y.net_cad);
+    html += `<div style="display:flex; gap:24px; margin-bottom:14px;">
+      <div><div class="label">Gross Collected (${gross.label})</div><div style="font-size:20px; font-weight:800;">$${gross.usd.toLocaleString(undefined,{minimumFractionDigits:2})}</div></div>
+      <div><div class="label">Net (${net.label})</div><div style="font-size:20px; font-weight:800; color:var(--accent2);">$${net.usd.toLocaleString(undefined,{minimumFractionDigits:2})}</div></div>
+    </div>`;
+    html += `<table style="margin-top:4px;"><tr><th>Rail</th><th>Native</th><th>Converted (${gross.label})</th></tr>`;
+    y.breakdown.forEach(b => {
+      const bNative = b.currency === 'USD' ? conv(b.net, 0) : conv(0, b.net);
+      html += `<tr><td>${b.rail}</td><td>$${b.net.toLocaleString(undefined,{minimumFractionDigits:2})} ${b.currency} (net)</td><td><b style="color:var(--text);">$${bNative.usd.toLocaleString(undefined,{minimumFractionDigits:2})}</b></td></tr>`;
+    });
+    html += '</table>';
+  }
   html += '<div style="margin-top:12px; padding-top:10px; border-top:1px solid var(--border); font-size:12px; color:#f59e0b;"><b>Not yet included:</b><br>' + y.blocked.map(b => '• ' + b).join('<br>') + '</div>';
   document.getElementById('overridesBody').innerHTML = html;
 }

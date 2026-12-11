@@ -1440,6 +1440,7 @@
       "Shopify x3 \u2014 tokens lack read_orders scope, unknown revenue could be material",
       "GoAffPro \u2014 not pulled live here (used only for commission reconciliation)",
       "Cost side entirely missing: ad spend, payroll/commissions, contractors/software/rent/vendors \u2014 once connected, this converts to real net profit"
-    ]
+    ],
+    "fx_cad_to_usd": 0.696
   }
 }
