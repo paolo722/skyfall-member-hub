@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:34:46.356578+00:00",
+  "generated_at": "2026-12-11T20:01:13.043325+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -501,7 +501,7 @@
       "name": "Nora Leonard",
       "email": "noralskyfallia@gmail.com",
       "joined": "2026-08-14T19:51:39.859Z",
-      "days_in": 118,
+      "days_in": 119,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,20 +1376,20 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-11T19:31:01.576487+00:00",
+    "generated_at": "2026-12-11T20:00:55.151156+00:00",
     "fx_cad_to_usd": 0.696,
-    "gross_usd": 256440.64,
-    "gross_cad": 35979.97,
-    "fees_usd": 29154.41,
-    "fees_cad": 1517.89,
-    "refunds_usd": 12701.74,
-    "refunds_cad": 1399.0,
-    "net_usd": 226931.23,
-    "net_cad": 34462.08,
-    "b2b_gross_usd": 0,
-    "b2b_gross_cad": 0,
-    "b2b_net_usd": 0,
-    "b2b_net_cad": 0,
+    "gross_usd": 284282.48,
+    "gross_cad": 244342.09,
+    "fees_usd": 30200.12,
+    "fees_cad": 8925.62,
+    "refunds_usd": 13500.74,
+    "refunds_cad": 8712.29,
+    "net_usd": 252928.36,
+    "net_cad": 228103.18,
+    "b2b_gross_usd": 27841.84,
+    "b2b_gross_cad": 208362.12,
+    "b2b_net_usd": 25997.13,
+    "b2b_net_cad": 193641.1,
     "b2b_note": "B2B division revenue (Stripe legacy account) \u2014 attributed to Gianpaolo + Yuchen combined, not individual rep commission.",
     "note": "Live pull direct from Stripe (SOP program account + B2B legacy account) and Whop, refreshed automatically every 6 hours. After processor fees and refunds, before operating costs (ad spend, payroll/commissions, rent, vendors). Shopify x3 and GoAffPro are not connected to this pull and are excluded.",
     "breakdown": [
@@ -1408,6 +1408,22 @@
         "fees": 982.0500000000002,
         "net": 18769.919999999995,
         "refunds": 0
+      },
+      {
+        "rail": "stripe_b2b_legacy",
+        "currency": "CAD",
+        "gross": 208362.12000000066,
+        "fees": 7407.730000000028,
+        "net": 193641.10000000018,
+        "refunds": 7313.289999999999
+      },
+      {
+        "rail": "stripe_b2b_legacy",
+        "currency": "USD",
+        "gross": 27841.840000000004,
+        "fees": 1045.7099999999998,
+        "net": 25997.129999999994,
+        "refunds": 799.0
       },
       {
         "rail": "whop",
