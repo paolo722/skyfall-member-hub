@@ -943,5 +943,174 @@
       "paid_usd": 339.5,
       "status": "paid in full (setter)"
     }
-  }
+  },
+  "roles": {
+    "Diana Perez": {
+      "role": "leader",
+      "team": "SOP",
+      "commission_pct": null,
+      "override_sop_pct": 3.5,
+      "override_aop_pct": 1.5,
+      "b2b_sales": [],
+      "b2c_sales": []
+    },
+    "Anika Toggweiler": {
+      "role": "closer",
+      "team": "SOP",
+      "override_sop_pct": 2.0
+    },
+    "Sophie Couture": {
+      "role": "closer",
+      "team": "SOP"
+    },
+    "Ella Smith": {
+      "role": "closer",
+      "team": "SOP"
+    },
+    "Juliette Lachance": {
+      "role": "closer",
+      "team": "SOP"
+    },
+    "Mia Rose": {
+      "role": "b2b_setter",
+      "team": "SOP"
+    },
+    "Catalina Villalba-Gallego": {
+      "role": "b2b_setter",
+      "team": "SOP"
+    },
+    "Taylor Meredith": {
+      "role": "b2b_setter",
+      "team": "SOP"
+    },
+    "Lauren Ward": {
+      "role": "b2b_setter",
+      "team": "SOP",
+      "note": "Laurie"
+    }
+  },
+  "processor_fees": {
+    "whop_subscription": {
+      "label": "Whop Internal Subscription",
+      "fee_pct": 3.0,
+      "note": "approx platform fee, confirm exact % with Wolff"
+    },
+    "stripe_subscription": {
+      "label": "Stripe Internal Subscription",
+      "fee_pct": 2.9,
+      "note": "standard Stripe processing, confirm exact % with Wolff"
+    },
+    "splitit": {
+      "label": "Splitit",
+      "fee_pct": 5.0,
+      "note": "BNPL merchant fee, estimated, confirm with Wolff"
+    },
+    "claritypay": {
+      "label": "ClarityPay",
+      "fee_pct": 6.0,
+      "note": "BNPL merchant fee, estimated, confirm with Wolff"
+    },
+    "klarna": {
+      "label": "Klarna",
+      "fee_pct": 5.99,
+      "note": "BNPL merchant fee, estimated, confirm with Wolff"
+    }
+  },
+  "team_overview": [
+    {
+      "name": "Diana Perez",
+      "role": "Leader",
+      "sales_closed_usd": 31911.8,
+      "sales_closed_cad": 2394.0,
+      "sales_hist_cad": 143507.44,
+      "commission_paid_usd": 6785.54,
+      "commission_paid_cad": 166.12,
+      "status": "paid in full"
+    },
+    {
+      "name": "Anika Toggweiler",
+      "role": "Closer",
+      "sales_closed_usd": 39391.0,
+      "sales_closed_cad": 1250.0,
+      "sales_hist_cad": 168453.38,
+      "commission_paid_usd": 5764.4,
+      "commission_paid_cad": 142.43,
+      "status": "paid in full"
+    },
+    {
+      "name": "Kate Kasprzyk",
+      "role": "Closer (Fitness/SOP)",
+      "sales_closed_usd": 19086.0,
+      "sales_hist_cad": 30236.0,
+      "commission_paid_usd": 2707.63,
+      "status": "paid in full"
+    },
+    {
+      "name": "Sophie Couture",
+      "role": "Closer",
+      "sales_closed_usd": 336.72,
+      "sales_hist_cad": 1175.0,
+      "commission_paid_usd": 126.82,
+      "commission_paid_cad": 19.95,
+      "status": "paid in full"
+    },
+    {
+      "name": "Ella Smith",
+      "role": "Closer",
+      "sales_closed_usd": 0,
+      "sales_hist_cad": 924.0,
+      "commission_paid_usd": 133.27,
+      "status": "paid in full (setter credits)"
+    },
+    {
+      "name": "Juliette Lachance",
+      "role": "Closer",
+      "sales_closed_usd": 0,
+      "commission_paid_usd": 0,
+      "status": "no recorded activity yet"
+    },
+    {
+      "name": "Mia Rose",
+      "role": "B2B Setter",
+      "sales_closed_usd": 0,
+      "commission_paid_usd": 0,
+      "status": "no recorded activity yet"
+    },
+    {
+      "name": "Catalina Villalba-Gallego",
+      "role": "B2B Setter",
+      "sales_closed_usd": 0,
+      "commission_paid_usd": 0,
+      "status": "no recorded activity yet"
+    },
+    {
+      "name": "Taylor Meredith",
+      "role": "B2B Setter",
+      "sales_closed_cad": 3122.11,
+      "commission_paid_usd": 0,
+      "status": "commission reassigned to Diana per G ruling Dec 10, no direct payout on file"
+    },
+    {
+      "name": "Lauren Ward (Laurie)",
+      "role": "B2B Setter",
+      "sales_closed_usd": 0,
+      "commission_paid_usd": 0,
+      "status": "no recorded activity yet"
+    },
+    {
+      "name": "Massimo Nicolo",
+      "role": "B2B Closer",
+      "sales_closed_cad": 1963.57,
+      "commission_paid_cad": 245.6,
+      "pending_cad": 200.47,
+      "status": "partial, pending Dec 28 run"
+    },
+    {
+      "name": "Lola Patton",
+      "role": "Setter",
+      "sales_closed_usd": 0,
+      "commission_paid_usd": 339.5,
+      "status": "paid in full"
+    }
+  ]
 }

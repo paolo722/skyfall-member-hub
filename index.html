@@ -67,9 +67,9 @@
     <div class="userchip"><div class="avatar" id="avatarInitials">--</div> <span id="userNameChip">Loading...</span></div>
   </div>
 
-  <div class="tabs">
-    <div class="tab active" onclick="showTab('progress')">My Progress</div>
-    <div class="tab" onclick="showTab('commissions')">My Commissions</div>
+  <div class="tabs" id="tabBar">
+    <div class="tab active" onclick="showTab('progress', this)" data-tab="progress">My Progress</div>
+    <div class="tab" onclick="showTab('commissions', this)" data-tab="commissions">My Commissions</div>
   </div>
 
   <!-- PROGRESS TAB -->
@@ -148,13 +148,7 @@
 
     <div class="card">
       <h2>Log a Sale</h2>
-      <div class="form-row">
-        <input type="text" placeholder="Client name" />
-        <select><option>PIF</option><option>Installment</option></select>
-        <input type="text" placeholder="Amount ($)" />
-        <button>Submit Sale</button>
-      </div>
-      <p style="font-size:11.5px;color:var(--muted);">Commission is calculated automatically once submitted, no spreadsheet needed. (Coming online once the live sales-log backend is wired in.)</p>
+      <p style="font-size:12.5px;color:var(--muted);">Use the <b style="color:var(--text);">Tracking Tool</b> tab above to log a new sale, it auto-calculates your commission based on the payment processor used.</p>
     </div>
 
     <div class="card">
@@ -171,14 +165,66 @@
     </div>
   </div>
 
+  <!-- TRACKING TOOL TAB -->
+  <div class="panel" id="tracking">
+    <div class="card">
+      <h2>Log a New Sale</h2>
+      <div class="form-row">
+        <input type="text" id="trkClient" placeholder="Client name" />
+        <input type="text" id="trkAmount" placeholder="Gross amount ($)" />
+      </div>
+      <div class="form-row">
+        <select id="trkProcessor"></select>
+        <button onclick="calcTracking()">Calculate &amp; Log</button>
+      </div>
+      <div id="trkResult" style="font-size:12.5px; color:var(--muted); margin-top:8px;"></div>
+    </div>
+    <div class="card">
+      <h2>My Logged Sales (this session)</h2>
+      <table id="trkTable">
+        <tr><th>Client</th><th>Processor</th><th>Gross</th><th>Processor Fee</th><th>Net</th><th>Commission</th></tr>
+      </table>
+      <p id="trkEmpty" style="font-size:12px;color:var(--muted);margin-top:10px;">No sales logged this session yet.</p>
+    </div>
+  </div>
+
+  <!-- MY TEAM TAB (Diana / leader only) -->
+  <div class="panel" id="myteam">
+    <div class="card">
+      <h2>SOP Team Performance</h2>
+      <p style="font-size:12px;color:var(--muted);margin-bottom:14px;">Real confirmed figures where on file. "No recorded activity" means no closed sale is in the system yet, not that the number is zero by estimate.</p>
+      <table id="teamTable">
+        <tr><th>Name</th><th>Role</th><th>Sales Closed</th><th>Commission Paid</th><th>Status</th></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- B2B SALES TAB (Diana only) -->
+  <div class="panel" id="b2bsales">
+    <div class="card">
+      <h2>B2B Sales (Diana)</h2>
+      <p id="b2bNote" style="font-size:12.5px;color:var(--muted);">No B2B sales directly attributed to Diana on file yet. Her SOP division override (3.5%) and AOP override (1.5%) are tracked separately under My Commissions.</p>
+    </div>
+  </div>
+
+  <!-- B2C SALES TAB (Diana only) -->
+  <div class="panel" id="b2csales">
+    <div class="card">
+      <h2>B2C Sales (Diana)</h2>
+      <p style="font-size:12.5px;color:var(--muted);">Confirmed all-time: <b style="color:var(--text);">$31,911.80 USD + $2,394.00 CAD</b> (Sep–Nov, fully reconciled), plus <b style="color:var(--text);">$143,507.44 CAD</b> pre-September historical (unaudited, GoAffPro ledger only).</p>
+    </div>
+  </div>
+
 </div>
 
 <script>
 let MEMBER_NAME = new URLSearchParams(location.search).get('member') || 'Diana Perez'; // default demo view
 
 fetch('member_hub_data.json').then(r => r.json()).then(data => {
+  TRACKING_DATA = data;
   renderProgress(data);
   renderCommissions(data);
+  renderRoleTabs(data);
 }).catch(e => {
   document.getElementById('barCaption').textContent = 'Could not load live data (' + e + ') — showing offline demo mode.';
 });
@@ -190,9 +236,12 @@ function initials(name) {
 function renderProgress(data) {
   const m = data.members.find(x => x.name.toLowerCase() === MEMBER_NAME.toLowerCase());
   document.getElementById('avatarInitials').textContent = initials(MEMBER_NAME);
+  const roleInfo = (data.roles && data.roles[MEMBER_NAME]) || null;
   if (!m) {
-    document.getElementById('userNameChip').textContent = MEMBER_NAME + ' (not found)';
-    document.getElementById('barCaption').textContent = 'No roster record found for this name.';
+    const roleLabel = roleInfo ? ({leader:'Head of SOP', closer:'Closer', b2b_setter:'B2B Setter', setter:'Setter'})[roleInfo.role] || roleInfo.role : null;
+    document.getElementById('userNameChip').textContent = MEMBER_NAME + (roleLabel ? ' · ' + roleLabel : ' (not found)');
+    if (roleInfo) { document.getElementById('barCaption').textContent = 'Staff/team account, no 90-day student progress tracked.'; }
+    else { document.getElementById('barCaption').textContent = 'No roster record found for this name.'; }
     return;
   }
   document.getElementById('userNameChip').textContent = m.name + ' · SOP Member';
@@ -237,11 +286,107 @@ function renderCommissions(data) {
   document.getElementById('botCheckin').innerHTML = `<span class="tag">Quartermaster · Automated Weekly Update</span>Hey ${MEMBER_NAME.split(' ')[0]}! Confirmed commission status: ${c.status}. Total paid so far: $${(c.paid_usd||0).toLocaleString()} USD${c.paid_cad ? ' + $'+c.paid_cad.toLocaleString()+' CAD' : ''}. Let me know if anything looks off.`;
 }
 
-function showTab(id) {
+function renderRoleTabs(data) {
+  const roleInfo = (data.roles && data.roles[MEMBER_NAME]) || null;
+  const tabBar = document.getElementById('tabBar');
+  const role = roleInfo ? roleInfo.role : 'student';
+
+  function addTab(id, label) {
+    const t = document.createElement('div');
+    t.className = 'tab'; t.setAttribute('data-tab', id); t.textContent = label;
+    t.onclick = () => showTab(id);
+    tabBar.appendChild(t);
+  }
+
+  if (role === 'leader') {
+    addTab('myteam', 'My Team');
+    addTab('b2bsales', 'B2B Sales');
+    addTab('b2csales', 'B2C Sales');
+    addTab('tracking', 'Tracking Tool');
+    document.getElementById('progress').style.display = 'none';
+    document.querySelector('[data-tab="progress"]').style.display = 'none';
+    showTab('commissions');
+    renderTeamTable(data);
+  } else if (role === 'closer' || role === 'b2b_setter') {
+    addTab('tracking', 'Tracking Tool');
+  } else if (role === 'setter') {
+    addTab('tracking', 'Tracking Tool');
+  }
+
+  populateProcessorDropdown(data);
+}
+
+function renderTeamTable(data) {
+  const tbl = document.getElementById('teamTable');
+  (data.team_overview || []).forEach(r => {
+    const tr = document.createElement('tr');
+    const sales = [
+      r.sales_closed_usd ? '$' + r.sales_closed_usd.toLocaleString() + ' USD' : null,
+      r.sales_closed_cad ? '$' + r.sales_closed_cad.toLocaleString() + ' CAD' : null,
+      r.sales_hist_cad ? '$' + r.sales_hist_cad.toLocaleString() + ' CAD (hist)' : null,
+    ].filter(Boolean).join(' + ') || 'No recorded activity';
+    const paid = [
+      r.commission_paid_usd ? '$' + r.commission_paid_usd.toLocaleString() + ' USD' : null,
+      r.commission_paid_cad ? '$' + r.commission_paid_cad.toLocaleString() + ' CAD' : null,
+    ].filter(Boolean).join(' + ') || '$0';
+    tr.innerHTML = `<td>${r.name}</td><td>${r.role}</td><td>${sales}</td><td>${paid}</td><td>${r.status}</td>`;
+    tbl.appendChild(tr);
+  });
+}
+
+function populateProcessorDropdown(data) {
+  const sel = document.getElementById('trkProcessor');
+  if (!sel) return;
+  Object.entries(data.processor_fees || {}).forEach(([key, p]) => {
+    const o = document.createElement('option');
+    o.value = key; o.textContent = p.label + ' (~' + p.fee_pct + '% fee)';
+    sel.appendChild(o);
+  });
+}
+
+let TRACKING_DATA = null;
+let trkLog = [];
+
+function calcTracking() {
+  const client = document.getElementById('trkClient').value.trim();
+  const amount = parseFloat(document.getElementById('trkAmount').value);
+  const procKey = document.getElementById('trkProcessor').value;
+  const proc = TRACKING_DATA.processor_fees[procKey];
+  if (!client || !amount || amount <= 0) {
+    document.getElementById('trkResult').textContent = 'Enter a client name and a valid gross amount.';
+    return;
+  }
+  const roleInfo = (TRACKING_DATA.roles && TRACKING_DATA.roles[MEMBER_NAME]) || {};
+  const commissionPct = roleInfo.commission_pct || (roleInfo.role === 'closer' ? 20 : roleInfo.role === 'b2b_setter' ? 5 : 15); // fallback standard rates
+  const fee = amount * (proc.fee_pct / 100);
+  const net = amount - fee;
+  const commission = net * (commissionPct / 100);
+
+  trkLog.push({ client, proc: proc.label, amount, fee, net, commission });
+  renderTrkTable();
+  document.getElementById('trkResult').innerHTML = `Logged. Net of ${proc.label} fee (~${proc.fee_pct}%, estimated, confirm exact rate with Wolff): <b style="color:var(--text);">$${net.toFixed(2)}</b>. Commission at ${commissionPct}%: <b style="color:var(--accent2);">$${commission.toFixed(2)}</b>.`;
+  document.getElementById('trkClient').value = '';
+  document.getElementById('trkAmount').value = '';
+}
+
+function renderTrkTable() {
+  const tbl = document.getElementById('trkTable');
+  tbl.innerHTML = '<tr><th>Client</th><th>Processor</th><th>Gross</th><th>Processor Fee</th><th>Net</th><th>Commission</th></tr>';
+  trkLog.forEach(r => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td>${r.client}</td><td>${r.proc}</td><td>$${r.amount.toFixed(2)}</td><td>$${r.fee.toFixed(2)}</td><td>$${r.net.toFixed(2)}</td><td><span class="badge">$${r.commission.toFixed(2)}</span></td>`;
+    tbl.appendChild(tr);
+  });
+  document.getElementById('trkEmpty').style.display = trkLog.length ? 'none' : 'block';
+}
+
+function showTab(id, el) {
   document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-  event.target.classList.add('active');
+  const panel = document.getElementById(id);
+  if (panel) panel.classList.add('active');
+  const target = el || (typeof event !== 'undefined' && event && event.target) || document.querySelector(`[data-tab="${id}"]`);
+  if (target) target.classList.add('active');
 }
 
 const DIVISIONS = {
