@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T19:34:46.356578+00:00",
+  "generated_at": "2026-12-12T00:30:49.706678+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
       "email": "gdavcheva5@gmail.com",
       "joined": "2026-12-10T20:45:10.514Z",
-      "days_in": 0,
-      "days_left_to_90": 90,
+      "days_in": 1,
+      "days_left_to_90": 89,
       "graduated": false
     },
     {
@@ -21,8 +21,8 @@
       "name": "Trinitee Roberson",
       "email": "triniteerskyfallia@gmail.com",
       "joined": "2026-12-09T20:53:05.139Z",
-      "days_in": 1,
-      "days_left_to_90": 89,
+      "days_in": 2,
+      "days_left_to_90": 88,
       "graduated": false
     },
     {
@@ -61,24 +61,24 @@
       "name": "Jian Kim",
       "email": "jiankim779@gmail.com",
       "joined": "2026-11-25T20:10:33.600Z",
-      "days_in": 15,
-      "days_left_to_90": 75,
+      "days_in": 16,
+      "days_left_to_90": 74,
       "graduated": false
     },
     {
       "name": "Lauren Watson",
       "email": "18laurenwatson@gmail.com",
       "joined": "2026-11-23T21:57:11.900Z",
-      "days_in": 17,
-      "days_left_to_90": 73,
+      "days_in": 18,
+      "days_left_to_90": 72,
       "graduated": false
     },
     {
       "name": "Amanda Krug",
       "email": "amandalynnkrug@icloud.com",
       "joined": "2026-11-18T21:30:43.544Z",
-      "days_in": 22,
-      "days_left_to_90": 68,
+      "days_in": 23,
+      "days_left_to_90": 67,
       "graduated": false
     },
     {
@@ -101,16 +101,16 @@
       "name": "Anna Bevza",
       "email": "annab070707@gmail.com",
       "joined": "2026-11-16T22:07:48.625Z",
-      "days_in": 24,
-      "days_left_to_90": 66,
+      "days_in": 25,
+      "days_left_to_90": 65,
       "graduated": false
     },
     {
       "name": "Dayanna Martinez",
       "email": "dayannamartinez0406@gmail.com",
       "joined": "2026-11-14T20:41:33.732Z",
-      "days_in": 26,
-      "days_left_to_90": 64,
+      "days_in": 27,
+      "days_left_to_90": 63,
       "graduated": false
     },
     {
@@ -149,8 +149,8 @@
       "name": "Dela Deba",
       "email": "deladskyfallia@gmail.com",
       "joined": "2026-11-10T22:21:58.867Z",
-      "days_in": 30,
-      "days_left_to_90": 60,
+      "days_in": 31,
+      "days_left_to_90": 59,
       "graduated": false
     },
     {
@@ -213,8 +213,8 @@
       "name": "Katherine Mercedes",
       "email": "katherinemercedes5@gmail.com",
       "joined": "2026-10-21T22:29:04.737Z",
-      "days_in": 50,
-      "days_left_to_90": 40,
+      "days_in": 51,
+      "days_left_to_90": 39,
       "graduated": false
     },
     {
@@ -245,8 +245,8 @@
       "name": "Elsie Maina",
       "email": "elsie.maina19@gmail.com",
       "joined": "2026-10-16T22:17:04.841Z",
-      "days_in": 55,
-      "days_left_to_90": 35,
+      "days_in": 56,
+      "days_left_to_90": 34,
       "graduated": false
     },
     {
@@ -285,16 +285,16 @@
       "name": "Thalia Aguayo",
       "email": "thaliaaguayo956@gmail.com",
       "joined": "2026-10-10T21:37:00.430Z",
-      "days_in": 61,
-      "days_left_to_90": 29,
+      "days_in": 62,
+      "days_left_to_90": 28,
       "graduated": false
     },
     {
       "name": "Annie Allen",
       "email": "anniekay911@gmail.com",
       "joined": "2026-10-08T21:56:25.309Z",
-      "days_in": 63,
-      "days_left_to_90": 27,
+      "days_in": 64,
+      "days_left_to_90": 26,
       "graduated": false
     },
     {
@@ -349,15 +349,15 @@
       "name": "Fabiana Castro",
       "email": "fabianacskyfallia@gmail.com",
       "joined": "2026-09-14T20:09:35.840Z",
-      "days_in": 87,
-      "days_left_to_90": 3,
+      "days_in": 88,
+      "days_left_to_90": 2,
       "graduated": false
     },
     {
       "name": "Natasha Hopwood",
       "email": "hopwoodnatasha7@gmail.com",
       "joined": "2026-09-11T20:02:29.622Z",
-      "days_in": 90,
+      "days_in": 91,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -413,7 +413,7 @@
       "name": "Alexandra Davis",
       "email": "davisalexandra27@gmail.com",
       "joined": "2026-08-26T00:26:42.661Z",
-      "days_in": 107,
+      "days_in": 108,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -437,7 +437,7 @@
       "name": "Jessica Bienvenue",
       "email": "jbienvenue@baypath.edu",
       "joined": "2026-08-24T21:48:50.146Z",
-      "days_in": 108,
+      "days_in": 109,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -485,7 +485,7 @@
       "name": "Nana Ibrahim",
       "email": "nanaiskyfallia@gmail.com",
       "joined": "2026-08-16T21:59:56.463Z",
-      "days_in": 116,
+      "days_in": 117,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -501,7 +501,7 @@
       "name": "Nora Leonard",
       "email": "noralskyfallia@gmail.com",
       "joined": "2026-08-14T19:51:39.859Z",
-      "days_in": 118,
+      "days_in": 119,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -541,7 +541,7 @@
       "name": "Victoria Lapierre",
       "email": "vlapierre3940@gmail.com",
       "joined": "2026-08-08T23:12:09.712Z",
-      "days_in": 124,
+      "days_in": 125,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -589,7 +589,7 @@
       "name": "Jazlynn Bulock",
       "email": "jazlynn.emani@icloud.com",
       "joined": "2026-07-30T21:42:20.564Z",
-      "days_in": 133,
+      "days_in": 134,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -597,7 +597,7 @@
       "name": "Janine Ordaz",
       "email": "jkordazskyfallia@gmail.com",
       "joined": "2026-07-30T20:44:06.681Z",
-      "days_in": 133,
+      "days_in": 134,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -645,7 +645,7 @@
       "name": "Katy Salgado Ramirez",
       "email": "kramirezz1216@gmail.com",
       "joined": "2026-07-16T22:35:38.582Z",
-      "days_in": 147,
+      "days_in": 148,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -653,7 +653,7 @@
       "name": "Jocelyn Bernal",
       "email": "jbernalll@yahoo.com",
       "joined": "2026-07-16T20:35:19.989Z",
-      "days_in": 147,
+      "days_in": 148,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -709,7 +709,7 @@
       "name": "Angeline Acevedo",
       "email": "angelineacevv@gmail.com",
       "joined": "2026-07-10T22:54:03.110Z",
-      "days_in": 153,
+      "days_in": 154,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -717,7 +717,7 @@
       "name": "Arianna Angel Gamboa",
       "email": "ariannaaaa4444@gmail.com",
       "joined": "2026-07-10T21:18:47.035Z",
-      "days_in": 153,
+      "days_in": 154,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -725,7 +725,7 @@
       "name": "Kathryn Brees",
       "email": "kathryn.c.brees@gmail.com",
       "joined": "2026-07-10T00:29:31.533Z",
-      "days_in": 154,
+      "days_in": 155,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -757,7 +757,7 @@
       "name": "Navalth Wollnik",
       "email": "ngw304@gmail.com",
       "joined": "2026-07-07T00:00:21.021Z",
-      "days_in": 157,
+      "days_in": 158,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -765,7 +765,7 @@
       "name": "Malayka Rouse",
       "email": "laykarouse@hotmail.com",
       "joined": "2026-07-03T21:01:29.485Z",
-      "days_in": 160,
+      "days_in": 161,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -789,7 +789,7 @@
       "name": "Dena Hindi",
       "email": "dena.hindi@gmail.com",
       "joined": "2026-06-30T23:58:55.608Z",
-      "days_in": 163,
+      "days_in": 164,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -797,7 +797,7 @@
       "name": "Laci Dryden",
       "email": "lmdryden03@gmail.com",
       "joined": "2026-06-29T23:32:59.310Z",
-      "days_in": 164,
+      "days_in": 165,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -805,7 +805,7 @@
       "name": "Vanessa Nguyen",
       "email": "vanessa.nguyyen@gmail.com",
       "joined": "2026-06-29T21:40:59.514Z",
-      "days_in": 164,
+      "days_in": 165,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -877,7 +877,7 @@
       "name": "Lindsay To",
       "email": "lindsaytong4@gmail.com",
       "joined": "2026-06-17T23:07:17.461Z",
-      "days_in": 176,
+      "days_in": 177,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -885,7 +885,7 @@
       "name": "Catalina Villalba-Gallego",
       "email": "catalinagallego6800@gmail.com",
       "joined": "2026-06-16T22:24:52.627Z",
-      "days_in": 177,
+      "days_in": 178,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -901,7 +901,7 @@
       "name": "Mia Rose",
       "email": "halo143101@gmail.com",
       "joined": "2026-06-10T21:52:33.746Z",
-      "days_in": 183,
+      "days_in": 184,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,20 +1376,20 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-11T19:31:01.576487+00:00",
+    "generated_at": "2026-12-12T00:30:32.553405+00:00",
     "fx_cad_to_usd": 0.696,
-    "gross_usd": 256440.64,
-    "gross_cad": 35979.97,
-    "fees_usd": 29154.41,
-    "fees_cad": 1517.89,
-    "refunds_usd": 12701.74,
-    "refunds_cad": 1399.0,
-    "net_usd": 226931.23,
-    "net_cad": 34462.08,
-    "b2b_gross_usd": 0,
-    "b2b_gross_cad": 0,
-    "b2b_net_usd": 0,
-    "b2b_net_cad": 0,
+    "gross_usd": 284582.48,
+    "gross_cad": 244342.09,
+    "fees_usd": 30210.09,
+    "fees_cad": 8925.62,
+    "refunds_usd": 13500.74,
+    "refunds_cad": 8712.29,
+    "net_usd": 253218.39,
+    "net_cad": 228103.18,
+    "b2b_gross_usd": 27841.84,
+    "b2b_gross_cad": 208362.12,
+    "b2b_net_usd": 25997.13,
+    "b2b_net_cad": 193641.1,
     "b2b_note": "B2B division revenue (Stripe legacy account) \u2014 attributed to Gianpaolo + Yuchen combined, not individual rep commission.",
     "note": "Live pull direct from Stripe (SOP program account + B2B legacy account) and Whop, refreshed automatically every 6 hours. After processor fees and refunds, before operating costs (ad spend, payroll/commissions, rent, vendors). Shopify x3 and GoAffPro are not connected to this pull and are excluded.",
     "breakdown": [
@@ -1410,11 +1410,27 @@
         "refunds": 0
       },
       {
+        "rail": "stripe_b2b_legacy",
+        "currency": "CAD",
+        "gross": 208362.12000000066,
+        "fees": 7407.730000000028,
+        "net": 193641.10000000018,
+        "refunds": 7313.289999999999
+      },
+      {
+        "rail": "stripe_b2b_legacy",
+        "currency": "USD",
+        "gross": 27841.840000000004,
+        "fees": 1045.7099999999998,
+        "net": 25997.129999999994,
+        "refunds": 799.0
+      },
+      {
         "rail": "whop",
         "currency": "USD",
-        "gross": 152542.63999999996,
-        "fees": 23811.210000000003,
-        "net": 128731.42999999996,
+        "gross": 152842.63999999996,
+        "fees": 23821.180000000004,
+        "net": 129021.45999999996,
         "refunds": 12346.74
       },
       {
