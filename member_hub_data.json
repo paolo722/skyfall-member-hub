@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:30:47.551706+00:00",
+  "generated_at": "2026-12-12T10:00:48.170312+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -237,8 +237,8 @@
       "name": "Kate Bosco",
       "email": "katebskyfallia@gmail.com",
       "joined": "2026-10-18T09:59:24.841Z",
-      "days_in": 54,
-      "days_left_to_90": 36,
+      "days_in": 55,
+      "days_left_to_90": 35,
       "graduated": false
     },
     {
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T09:30:31.487822+00:00",
+    "generated_at": "2026-12-12T10:00:31.586208+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284582.48,
     "gross_cad": 244342.09,
