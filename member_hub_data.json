@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:30:47.691869+00:00",
+  "generated_at": "2026-12-12T03:00:45.271364+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -133,16 +133,16 @@
       "name": "Crystal Corkish",
       "email": "crystalcskyfallia@gmail.com",
       "joined": "2026-11-11T02:58:21.862Z",
-      "days_in": 30,
-      "days_left_to_90": 60,
+      "days_in": 31,
+      "days_left_to_90": 59,
       "graduated": false
     },
     {
       "name": "Angelina Feliz",
       "email": "angelina.arlette@hotmail.com",
       "joined": "2026-11-11T02:53:38.290Z",
-      "days_in": 30,
-      "days_left_to_90": 60,
+      "days_in": 31,
+      "days_left_to_90": 59,
       "graduated": false
     },
     {
@@ -477,7 +477,7 @@
       "name": "Alejandra Villegas-Tshuma",
       "email": "alejandravtskyfallia@gmail.com",
       "joined": "2026-08-17T02:51:04.978Z",
-      "days_in": 116,
+      "days_in": 117,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -637,7 +637,7 @@
       "name": "Shreya Sharma",
       "email": "shreyasskyfallia@gmail.com",
       "joined": "2026-07-19T02:31:59.243Z",
-      "days_in": 145,
+      "days_in": 146,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -861,7 +861,7 @@
       "name": "Alexandra Sherman",
       "email": "alexandra.sherman20@gmail.com",
       "joined": "2026-06-20T02:33:48.164Z",
-      "days_in": 174,
+      "days_in": 175,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T02:30:31.344781+00:00",
+    "generated_at": "2026-12-12T03:00:31.485876+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284582.48,
     "gross_cad": 244342.09,
