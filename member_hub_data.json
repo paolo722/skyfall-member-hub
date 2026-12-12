@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:00:48.899026+00:00",
+  "generated_at": "2026-12-12T15:30:48.796705+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -373,7 +373,7 @@
       "name": "Antonia Cuevas",
       "email": "acuevas2021@gmail.com",
       "joined": "2026-09-09T15:30:37.365Z",
-      "days_in": 93,
+      "days_in": 94,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -429,7 +429,7 @@
       "name": "Kelsey Ntamark",
       "email": "kelseyntamark51@gmail.com",
       "joined": "2026-08-25T15:20:49.383Z",
-      "days_in": 108,
+      "days_in": 109,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -565,7 +565,7 @@
       "name": "Maryam Sajjad",
       "email": "maryamxwork2@gmail.com",
       "joined": "2026-08-06T15:30:00.010Z",
-      "days_in": 127,
+      "days_in": 128,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -661,7 +661,7 @@
       "name": "Daniela Torres",
       "email": "danidesert10@gmail.com",
       "joined": "2026-07-16T15:12:15.705Z",
-      "days_in": 148,
+      "days_in": 149,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -741,7 +741,7 @@
       "name": "Kay Thwe",
       "email": "kaythwe2302@gmail.com",
       "joined": "2026-07-07T15:30:29.434Z",
-      "days_in": 157,
+      "days_in": 158,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T15:00:31.595471+00:00",
+    "generated_at": "2026-12-12T15:30:31.612815+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
     "gross_cad": 244342.09,
