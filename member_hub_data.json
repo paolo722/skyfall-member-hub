@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-12T15:30:48.796705+00:00",
+  "generated_at": "2026-12-12T16:00:47.687635+00:00",
   "members": [
+    {
+      "name": "Micaela Minaya",
+      "email": "micaelamskyfallia@gmail.com",
+      "joined": "2026-12-12T15:35:48.020Z",
+      "days_in": 0,
+      "days_left_to_90": 90,
+      "graduated": false
+    },
     {
       "name": "Gordana Davcheva",
       "email": "gdavcheva5@gmail.com",
@@ -269,8 +277,8 @@
       "name": "Solana Jaramillo",
       "email": "solanajskyfallia@gmail.com",
       "joined": "2026-10-13T15:47:48.594Z",
-      "days_in": 59,
-      "days_left_to_90": 31,
+      "days_in": 60,
+      "days_left_to_90": 30,
       "graduated": false
     },
     {
@@ -309,8 +317,8 @@
       "name": "Alondra Roblero-Hernandez",
       "email": "alondrarhskyfallia@gmail.com",
       "joined": "2026-10-03T15:37:19.409Z",
-      "days_in": 69,
-      "days_left_to_90": 21,
+      "days_in": 70,
+      "days_left_to_90": 20,
       "graduated": false
     },
     {
@@ -557,7 +565,7 @@
       "name": "Mollie Cates",
       "email": "mollieadalynn.08@gmail.com",
       "joined": "2026-08-07T15:48:05.412Z",
-      "days_in": 126,
+      "days_in": 127,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -621,7 +629,7 @@
       "name": "Hannah Cancino",
       "email": "hannahcskyfallia@gmail.com",
       "joined": "2026-07-22T15:39:05.432Z",
-      "days_in": 142,
+      "days_in": 143,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -781,7 +789,7 @@
       "name": "Sara Bibaut",
       "email": "sarabibaut@gmail.com",
       "joined": "2026-07-02T15:54:58.594Z",
-      "days_in": 162,
+      "days_in": 163,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -837,7 +845,7 @@
       "name": "Selena Barajas",
       "email": "stbarajas19@gmail.com",
       "joined": "2026-06-22T15:55:39.858Z",
-      "days_in": 172,
+      "days_in": 173,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T15:30:31.612815+00:00",
+    "generated_at": "2026-12-12T16:00:31.507829+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
     "gross_cad": 244342.09,
