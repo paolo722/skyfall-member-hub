@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:00:48.215785+00:00",
+  "generated_at": "2026-12-12T07:30:46.961864+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -29,8 +29,8 @@
       "name": "Naviah Morris",
       "email": "naviahmskyfallia@gmail.com",
       "joined": "2026-12-08T07:08:58.888Z",
-      "days_in": 3,
-      "days_left_to_90": 87,
+      "days_in": 4,
+      "days_left_to_90": 86,
       "graduated": false
     },
     {
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T07:00:31.556644+00:00",
+    "generated_at": "2026-12-12T07:30:31.386420+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284582.48,
     "gross_cad": 244342.09,
