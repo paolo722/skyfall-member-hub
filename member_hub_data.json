@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:30:46.961864+00:00",
+  "generated_at": "2026-12-12T08:00:48.308339+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -53,8 +53,8 @@
       "name": "Alejandra Alvarez Pagan",
       "email": "alejandraaskyfallia@gmail.com",
       "joined": "2026-12-01T07:41:05.675Z",
-      "days_in": 10,
-      "days_left_to_90": 80,
+      "days_in": 11,
+      "days_left_to_90": 79,
       "graduated": false
     },
     {
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T07:30:31.386420+00:00",
+    "generated_at": "2026-12-12T08:00:31.698861+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284582.48,
     "gross_cad": 244342.09,
