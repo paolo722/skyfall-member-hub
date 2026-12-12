@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:00:47.554116+00:00",
+  "generated_at": "2026-12-12T06:30:49.815879+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T06:00:31.468885+00:00",
+    "generated_at": "2026-12-12T06:30:31.341286+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284582.48,
     "gross_cad": 244342.09,
