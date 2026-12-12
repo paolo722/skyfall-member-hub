@@ -1017,13 +1017,13 @@
     },
     "splitit": {
       "label": "Splitit",
-      "fee_pct": 5.0,
-      "note": "BNPL merchant fee, estimated, confirm with Wolff"
+      "fee_pct": 25.0,
+      "note": "confirmed rate (G, Dec 11)"
     },
     "claritypay": {
       "label": "ClarityPay",
-      "fee_pct": 6.0,
-      "note": "BNPL merchant fee, estimated, confirm with Wolff"
+      "fee_pct": 20.0,
+      "note": "confirmed rate (G, Dec 11)"
     },
     "klarna": {
       "label": "Klarna",
