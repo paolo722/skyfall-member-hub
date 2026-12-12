@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:30:48.485231+00:00",
+  "generated_at": "2026-12-12T06:00:47.554116+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -533,7 +533,7 @@
       "name": "Betelihem Asres",
       "email": "betelihemaskyfallai@gmail.com",
       "joined": "2026-08-11T05:34:49.725Z",
-      "days_in": 122,
+      "days_in": 123,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T05:30:31.563673+00:00",
+    "generated_at": "2026-12-12T06:00:31.468885+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284582.48,
     "gross_cad": 244342.09,
