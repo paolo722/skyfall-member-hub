@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:00:46.957975+00:00",
+  "generated_at": "2026-12-12T12:30:47.875106+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -909,7 +909,7 @@
       "name": "Amika Judnarain",
       "email": "amikajudnarain57@gmail.com",
       "joined": "2026-06-10T12:23:54.048Z",
-      "days_in": 184,
+      "days_in": 185,
       "days_left_to_90": 0,
       "graduated": true
     }
@@ -1376,15 +1376,15 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T12:00:31.570286+00:00",
+    "generated_at": "2026-12-12T12:30:31.555677+00:00",
     "fx_cad_to_usd": 0.696,
-    "gross_usd": 284582.48,
+    "gross_usd": 284839.28,
     "gross_cad": 244342.09,
-    "fees_usd": 30210.09,
+    "fees_usd": 30219.05,
     "fees_cad": 8925.62,
     "refunds_usd": 13500.74,
     "refunds_cad": 8712.29,
-    "net_usd": 253218.39,
+    "net_usd": 253466.23,
     "net_cad": 228103.18,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 208362.12,
@@ -1428,9 +1428,9 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 152842.63999999996,
-        "fees": 23821.180000000004,
-        "net": 129021.45999999996,
+        "gross": 153099.43999999994,
+        "fees": 23830.140000000003,
+        "net": 129269.29999999996,
         "refunds": 12346.74
       },
       {
