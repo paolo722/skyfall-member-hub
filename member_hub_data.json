@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:30:49.090538+00:00",
+  "generated_at": "2026-12-12T23:00:48.999421+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -653,7 +653,7 @@
       "name": "Katy Salgado Ramirez",
       "email": "kramirezz1216@gmail.com",
       "joined": "2026-07-16T22:35:38.582Z",
-      "days_in": 148,
+      "days_in": 149,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -717,7 +717,7 @@
       "name": "Angeline Acevedo",
       "email": "angelineacevv@gmail.com",
       "joined": "2026-07-10T22:54:03.110Z",
-      "days_in": 154,
+      "days_in": 155,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,16 +1384,16 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T22:30:31.602113+00:00",
+    "generated_at": "2026-12-12T23:00:31.894726+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
-    "gross_cad": 244471.09,
+    "gross_cad": 245321.09,
     "fees_usd": 30219.05,
-    "fees_cad": 8930.25,
+    "fees_cad": 8957.95,
     "refunds_usd": 13500.74,
     "refunds_cad": 8712.29,
     "net_usd": 253466.23,
-    "net_cad": 228227.55,
+    "net_cad": 229049.85,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 208362.12,
     "b2b_net_usd": 25997.13,
@@ -1436,9 +1436,9 @@
       {
         "rail": "whop",
         "currency": "CAD",
-        "gross": 16357.0,
-        "fees": 540.4700000000003,
-        "net": 15816.530000000002,
+        "gross": 17207.0,
+        "fees": 568.1700000000003,
+        "net": 16638.830000000005,
         "refunds": 1399.0
       },
       {
