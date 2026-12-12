@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:00:51.072025+00:00",
+  "generated_at": "2026-12-12T18:30:49.071817+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -53,8 +53,8 @@
       "name": "Zara Iqra",
       "email": "zaraiskyfallia@gmail.com",
       "joined": "2026-12-03T18:28:28.369Z",
-      "days_in": 8,
-      "days_left_to_90": 82,
+      "days_in": 9,
+      "days_left_to_90": 81,
       "graduated": false
     },
     {
@@ -501,7 +501,7 @@
       "name": "Mariama Jalloh",
       "email": "mari.jalloh237@gmail.com",
       "joined": "2026-08-15T18:18:39.188Z",
-      "days_in": 118,
+      "days_in": 119,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T18:00:31.664995+00:00",
+    "generated_at": "2026-12-12T18:30:31.671723+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
     "gross_cad": 244471.09,
