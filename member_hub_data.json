@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:30:53.205267+00:00",
+  "generated_at": "2026-12-12T20:00:49.113382+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -509,7 +509,7 @@
       "name": "Nora Leonard",
       "email": "noralskyfallia@gmail.com",
       "joined": "2026-08-14T19:51:39.859Z",
-      "days_in": 119,
+      "days_in": 120,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T19:30:31.747264+00:00",
+    "generated_at": "2026-12-12T20:00:31.799680+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
     "gross_cad": 244471.09,
