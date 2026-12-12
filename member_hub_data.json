@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:30:48.596647+00:00",
+  "generated_at": "2026-12-12T22:00:48.924822+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -77,8 +77,8 @@
       "name": "Lauren Watson",
       "email": "18laurenwatson@gmail.com",
       "joined": "2026-11-23T21:57:11.900Z",
-      "days_in": 18,
-      "days_left_to_90": 72,
+      "days_in": 19,
+      "days_left_to_90": 71,
       "graduated": false
     },
     {
@@ -293,16 +293,16 @@
       "name": "Thalia Aguayo",
       "email": "thaliaaguayo956@gmail.com",
       "joined": "2026-10-10T21:37:00.430Z",
-      "days_in": 62,
-      "days_left_to_90": 28,
+      "days_in": 63,
+      "days_left_to_90": 27,
       "graduated": false
     },
     {
       "name": "Annie Allen",
       "email": "anniekay911@gmail.com",
       "joined": "2026-10-08T21:56:25.309Z",
-      "days_in": 64,
-      "days_left_to_90": 26,
+      "days_in": 65,
+      "days_left_to_90": 25,
       "graduated": false
     },
     {
@@ -445,7 +445,7 @@
       "name": "Jessica Bienvenue",
       "email": "jbienvenue@baypath.edu",
       "joined": "2026-08-24T21:48:50.146Z",
-      "days_in": 109,
+      "days_in": 110,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -493,7 +493,7 @@
       "name": "Nana Ibrahim",
       "email": "nanaiskyfallia@gmail.com",
       "joined": "2026-08-16T21:59:56.463Z",
-      "days_in": 117,
+      "days_in": 118,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -597,7 +597,7 @@
       "name": "Jazlynn Bulock",
       "email": "jazlynn.emani@icloud.com",
       "joined": "2026-07-30T21:42:20.564Z",
-      "days_in": 134,
+      "days_in": 135,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -813,7 +813,7 @@
       "name": "Vanessa Nguyen",
       "email": "vanessa.nguyyen@gmail.com",
       "joined": "2026-06-29T21:40:59.514Z",
-      "days_in": 165,
+      "days_in": 166,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -909,7 +909,7 @@
       "name": "Mia Rose",
       "email": "halo143101@gmail.com",
       "joined": "2026-06-10T21:52:33.746Z",
-      "days_in": 184,
+      "days_in": 185,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T21:30:31.737080+00:00",
+    "generated_at": "2026-12-12T22:00:31.857251+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
     "gross_cad": 244471.09,
