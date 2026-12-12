@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:30:48.117874+00:00",
+  "generated_at": "2026-12-12T04:00:47.936149+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -197,8 +197,8 @@
       "name": "MaKayla McKerchar",
       "email": "makaylamckerchar@hotmail.com",
       "joined": "2026-10-29T03:53:54.406Z",
-      "days_in": 43,
-      "days_left_to_90": 47,
+      "days_in": 44,
+      "days_left_to_90": 46,
       "graduated": false
     },
     {
@@ -1376,7 +1376,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T03:30:31.237513+00:00",
+    "generated_at": "2026-12-12T04:00:31.397663+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284582.48,
     "gross_cad": 244342.09,
