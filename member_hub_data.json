@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:00:48.097737+00:00",
+  "generated_at": "2026-12-12T00:30:49.706678+00:00",
   "members": [
     {
       "name": "Gordana Davcheva",
@@ -413,7 +413,7 @@
       "name": "Alexandra Davis",
       "email": "davisalexandra27@gmail.com",
       "joined": "2026-08-26T00:26:42.661Z",
-      "days_in": 107,
+      "days_in": 108,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -725,7 +725,7 @@
       "name": "Kathryn Brees",
       "email": "kathryn.c.brees@gmail.com",
       "joined": "2026-07-10T00:29:31.533Z",
-      "days_in": 154,
+      "days_in": 155,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1376,15 +1376,15 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-12T00:00:31.490062+00:00",
+    "generated_at": "2026-12-12T00:30:32.553405+00:00",
     "fx_cad_to_usd": 0.696,
-    "gross_usd": 284282.48,
+    "gross_usd": 284582.48,
     "gross_cad": 244342.09,
-    "fees_usd": 30200.12,
+    "fees_usd": 30210.09,
     "fees_cad": 8925.62,
     "refunds_usd": 13500.74,
     "refunds_cad": 8712.29,
-    "net_usd": 252928.36,
+    "net_usd": 253218.39,
     "net_cad": 228103.18,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 208362.12,
@@ -1428,9 +1428,9 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 152542.63999999996,
-        "fees": 23811.210000000003,
-        "net": 128731.42999999996,
+        "gross": 152842.63999999996,
+        "fees": 23821.180000000004,
+        "net": 129021.45999999996,
         "refunds": 12346.74
       },
       {
