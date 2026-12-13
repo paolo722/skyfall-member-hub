@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:30:48.301649+00:00",
+  "generated_at": "2026-12-13T02:06:45.092785+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -285,8 +285,8 @@
       "name": "Samantha Chan",
       "email": "sam98kei@gmail.com",
       "joined": "2026-10-13T01:32:13.477Z",
-      "days_in": 60,
-      "days_left_to_90": 30,
+      "days_in": 61,
+      "days_left_to_90": 29,
       "graduated": false
     },
     {
@@ -397,7 +397,7 @@
       "name": "Lara Wood",
       "email": "laraw01@hotmail.com",
       "joined": "2026-09-03T01:55:14.727Z",
-      "days_in": 100,
+      "days_in": 101,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -757,7 +757,7 @@
       "name": "Jazmin Sandoval",
       "email": "jazminsol94@gmail.com",
       "joined": "2026-07-07T01:58:07.434Z",
-      "days_in": 158,
+      "days_in": 159,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-13T01:30:31.793490+00:00",
+    "generated_at": "2026-12-13T02:06:29.183725+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
     "gross_cad": 245321.09,
