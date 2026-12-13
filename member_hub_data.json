@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:30:38.912626+00:00",
+  "generated_at": "2026-12-13T04:00:40.144731+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -205,8 +205,8 @@
       "name": "MaKayla McKerchar",
       "email": "makaylamckerchar@hotmail.com",
       "joined": "2026-10-29T03:53:54.406Z",
-      "days_in": 44,
-      "days_left_to_90": 46,
+      "days_in": 45,
+      "days_left_to_90": 45,
       "graduated": false
     },
     {
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-13T03:30:21.646830+00:00",
+    "generated_at": "2026-12-13T04:00:22.121247+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
     "gross_cad": 245321.09,
