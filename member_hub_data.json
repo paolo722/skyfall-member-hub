@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:00:22.248470+00:00",
+  "generated_at": "2026-12-13T07:30:21.296900+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -37,8 +37,8 @@
       "name": "Naviah Morris",
       "email": "naviahmskyfallia@gmail.com",
       "joined": "2026-12-08T07:08:58.888Z",
-      "days_in": 4,
-      "days_left_to_90": 86,
+      "days_in": 5,
+      "days_left_to_90": 85,
       "graduated": false
     },
     {
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-13T07:00:05.224489+00:00",
+    "generated_at": "2026-12-13T07:30:05.211778+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
     "gross_cad": 245321.09,
