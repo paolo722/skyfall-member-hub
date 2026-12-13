@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:30:21.987471+00:00",
+  "generated_at": "2026-12-13T10:00:21.737877+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -245,8 +245,8 @@
       "name": "Kate Bosco",
       "email": "katebskyfallia@gmail.com",
       "joined": "2026-10-18T09:59:24.841Z",
-      "days_in": 55,
-      "days_left_to_90": 35,
+      "days_in": 56,
+      "days_left_to_90": 34,
       "graduated": false
     },
     {
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-13T09:30:05.249925+00:00",
+    "generated_at": "2026-12-13T10:00:05.198238+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
     "gross_cad": 245321.09,
