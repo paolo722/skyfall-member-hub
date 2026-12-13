@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:43:56.768229+00:00",
+  "generated_at": "2026-12-13T23:00:57.874786+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -717,7 +717,7 @@
       "name": "Angeline Acevedo",
       "email": "angelineacevv@gmail.com",
       "joined": "2026-07-10T22:54:03.110Z",
-      "days_in": 155,
+      "days_in": 156,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-13T22:43:41.231384+00:00",
+    "generated_at": "2026-12-13T23:00:41.189298+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 286679.28,
     "gross_cad": 245321.09,
