@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:30:22.592031+00:00",
+  "generated_at": "2026-12-13T22:00:23.140314+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -77,16 +77,16 @@
       "name": "Lauren Watson",
       "email": "18laurenwatson@gmail.com",
       "joined": "2026-11-23T21:57:11.900Z",
-      "days_in": 19,
-      "days_left_to_90": 71,
+      "days_in": 20,
+      "days_left_to_90": 70,
       "graduated": false
     },
     {
       "name": "Amanda Krug",
       "email": "amandalynnkrug@icloud.com",
       "joined": "2026-11-18T21:30:43.544Z",
-      "days_in": 24,
-      "days_left_to_90": 66,
+      "days_in": 25,
+      "days_left_to_90": 65,
       "graduated": false
     },
     {
@@ -293,16 +293,16 @@
       "name": "Thalia Aguayo",
       "email": "thaliaaguayo956@gmail.com",
       "joined": "2026-10-10T21:37:00.430Z",
-      "days_in": 63,
-      "days_left_to_90": 27,
+      "days_in": 64,
+      "days_left_to_90": 26,
       "graduated": false
     },
     {
       "name": "Annie Allen",
       "email": "anniekay911@gmail.com",
       "joined": "2026-10-08T21:56:25.309Z",
-      "days_in": 65,
-      "days_left_to_90": 25,
+      "days_in": 66,
+      "days_left_to_90": 24,
       "graduated": false
     },
     {
@@ -445,7 +445,7 @@
       "name": "Jessica Bienvenue",
       "email": "jbienvenue@baypath.edu",
       "joined": "2026-08-24T21:48:50.146Z",
-      "days_in": 110,
+      "days_in": 111,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -493,7 +493,7 @@
       "name": "Nana Ibrahim",
       "email": "nanaiskyfallia@gmail.com",
       "joined": "2026-08-16T21:59:56.463Z",
-      "days_in": 118,
+      "days_in": 119,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -597,7 +597,7 @@
       "name": "Jazlynn Bulock",
       "email": "jazlynn.emani@icloud.com",
       "joined": "2026-07-30T21:42:20.564Z",
-      "days_in": 135,
+      "days_in": 136,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -813,7 +813,7 @@
       "name": "Vanessa Nguyen",
       "email": "vanessa.nguyyen@gmail.com",
       "joined": "2026-06-29T21:40:59.514Z",
-      "days_in": 166,
+      "days_in": 167,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -909,7 +909,7 @@
       "name": "Mia Rose",
       "email": "halo143101@gmail.com",
       "joined": "2026-06-10T21:52:33.746Z",
-      "days_in": 185,
+      "days_in": 186,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,15 +1384,15 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-13T21:30:05.464600+00:00",
+    "generated_at": "2026-12-13T22:00:05.390245+00:00",
     "fx_cad_to_usd": 0.696,
-    "gross_usd": 286429.28,
+    "gross_usd": 286679.28,
     "gross_cad": 245321.09,
-    "fees_usd": 30271.04,
+    "fees_usd": 30283.16,
     "fees_cad": 8957.95,
     "refunds_usd": 13500.74,
     "refunds_cad": 8712.29,
-    "net_usd": 255004.24,
+    "net_usd": 255242.12,
     "net_cad": 229049.85,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 208362.12,
@@ -1436,9 +1436,9 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 154689.43999999994,
-        "fees": 23882.130000000005,
-        "net": 130807.30999999994,
+        "gross": 154939.43999999994,
+        "fees": 23894.250000000004,
+        "net": 131045.18999999994,
         "refunds": 12346.74
       },
       {
