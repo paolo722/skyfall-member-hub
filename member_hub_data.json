@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:30:22.396144+00:00",
+  "generated_at": "2026-12-13T13:00:22.308525+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -525,7 +525,7 @@
       "name": "Edwina Giadyu",
       "email": "edwinabestman1994@gmail.com",
       "joined": "2026-08-12T12:33:24.157Z",
-      "days_in": 122,
+      "days_in": 123,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-13T12:30:05.328023+00:00",
+    "generated_at": "2026-12-13T13:00:05.250830+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 284839.28,
     "gross_cad": 245321.09,
