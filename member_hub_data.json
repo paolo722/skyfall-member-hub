@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:30:47.095293+00:00",
+  "generated_at": "2026-12-14T20:00:47.956131+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -509,7 +509,7 @@
       "name": "Nora Leonard",
       "email": "noralskyfallia@gmail.com",
       "joined": "2026-08-14T19:51:39.859Z",
-      "days_in": 121,
+      "days_in": 122,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,15 +1384,15 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-14T19:30:30.864819+00:00",
+    "generated_at": "2026-12-14T20:00:30.999316+00:00",
     "fx_cad_to_usd": 0.696,
-    "gross_usd": 286679.28,
+    "gross_usd": 287179.28,
     "gross_cad": 245321.09,
-    "fees_usd": 30283.16,
+    "fees_usd": 30299.56,
     "fees_cad": 8957.95,
     "refunds_usd": 13500.74,
     "refunds_cad": 8712.29,
-    "net_usd": 255242.12,
+    "net_usd": 255725.72,
     "net_cad": 229049.85,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 208362.12,
@@ -1436,9 +1436,9 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 154939.43999999994,
-        "fees": 23894.250000000004,
-        "net": 131045.18999999994,
+        "gross": 155439.43999999994,
+        "fees": 23910.650000000005,
+        "net": 131528.78999999995,
         "refunds": 12346.74
       },
       {
