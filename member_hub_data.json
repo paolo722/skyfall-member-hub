@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:30:20.200686+00:00",
+  "generated_at": "2026-12-14T07:00:21.732668+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-14T06:30:04.354698+00:00",
+    "generated_at": "2026-12-14T07:00:04.761336+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 286679.28,
     "gross_cad": 245321.09,
