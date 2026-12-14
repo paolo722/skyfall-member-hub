@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:00:48.120214+00:00",
+  "generated_at": "2026-12-14T19:30:47.095293+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -93,8 +93,8 @@
       "name": "Katherine W.",
       "email": "katwskyfallia@gmail.com",
       "joined": "2026-11-18T19:18:32.742Z",
-      "days_in": 25,
-      "days_left_to_90": 65,
+      "days_in": 26,
+      "days_left_to_90": 64,
       "graduated": false
     },
     {
@@ -197,8 +197,8 @@
       "name": "Duniya Banda",
       "email": "duniyabskyfallia@gmail.com",
       "joined": "2026-11-02T19:19:13.960Z",
-      "days_in": 41,
-      "days_left_to_90": 49,
+      "days_in": 42,
+      "days_left_to_90": 48,
       "graduated": false
     },
     {
@@ -213,8 +213,8 @@
       "name": "Yasmine Sayenko",
       "email": "yasminesayenko9@gmail.com",
       "joined": "2026-10-26T19:19:46.129Z",
-      "days_in": 48,
-      "days_left_to_90": 42,
+      "days_in": 49,
+      "days_left_to_90": 41,
       "graduated": false
     },
     {
@@ -341,8 +341,8 @@
       "name": "Marylin Mahecha",
       "email": "marylinmskyfallia@gmail.com",
       "joined": "2026-10-01T19:29:38.747Z",
-      "days_in": 73,
-      "days_left_to_90": 17,
+      "days_in": 74,
+      "days_left_to_90": 16,
       "graduated": false
     },
     {
@@ -685,7 +685,7 @@
       "name": "Mersida Vasija",
       "email": "mersi.vasija@icloud.com",
       "joined": "2026-07-14T19:07:12.722Z",
-      "days_in": 152,
+      "days_in": 153,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -877,7 +877,7 @@
       "name": "Katerina Rovo",
       "email": "sofiarovo2@gmail.com",
       "joined": "2026-06-18T19:03:39.853Z",
-      "days_in": 178,
+      "days_in": 179,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-14T19:00:30.802314+00:00",
+    "generated_at": "2026-12-14T19:30:30.864819+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 286679.28,
     "gross_cad": 245321.09,
