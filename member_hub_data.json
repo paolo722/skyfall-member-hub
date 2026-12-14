@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:00:21.037578+00:00",
+  "generated_at": "2026-12-14T04:30:20.635013+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -173,8 +173,8 @@
       "name": "Eylen Acosta",
       "email": "eylenaskyfallia@gmail.com",
       "joined": "2026-11-08T04:30:11.200Z",
-      "days_in": 35,
-      "days_left_to_90": 55,
+      "days_in": 36,
+      "days_left_to_90": 54,
       "graduated": false
     },
     {
@@ -701,7 +701,7 @@
       "name": "Vivianna Villegas",
       "email": "villegasvivianna6@gmail.com",
       "joined": "2026-07-12T04:24:26.706Z",
-      "days_in": 154,
+      "days_in": 155,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-14T04:00:04.283265+00:00",
+    "generated_at": "2026-12-14T04:30:04.514703+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 286679.28,
     "gross_cad": 245321.09,
