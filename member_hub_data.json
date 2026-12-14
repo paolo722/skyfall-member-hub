@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:30:20.584589+00:00",
+  "generated_at": "2026-12-14T08:00:21.829781+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -61,8 +61,8 @@
       "name": "Alejandra Alvarez Pagan",
       "email": "alejandraaskyfallia@gmail.com",
       "joined": "2026-12-01T07:41:05.675Z",
-      "days_in": 12,
-      "days_left_to_90": 78,
+      "days_in": 13,
+      "days_left_to_90": 77,
       "graduated": false
     },
     {
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-14T07:30:04.615976+00:00",
+    "generated_at": "2026-12-14T08:00:04.712381+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 286679.28,
     "gross_cad": 245321.09,
