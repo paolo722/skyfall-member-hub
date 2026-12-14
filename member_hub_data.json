@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:00:30.447104+00:00",
+  "generated_at": "2026-12-14T15:30:21.740625+00:00",
   "members": [
     {
       "name": "Micaela Minaya",
@@ -437,7 +437,7 @@
       "name": "Kelsey Ntamark",
       "email": "kelseyntamark51@gmail.com",
       "joined": "2026-08-25T15:20:49.383Z",
-      "days_in": 110,
+      "days_in": 111,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -573,7 +573,7 @@
       "name": "Maryam Sajjad",
       "email": "maryamxwork2@gmail.com",
       "joined": "2026-08-06T15:30:00.010Z",
-      "days_in": 129,
+      "days_in": 130,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -669,7 +669,7 @@
       "name": "Daniela Torres",
       "email": "danidesert10@gmail.com",
       "joined": "2026-07-16T15:12:15.705Z",
-      "days_in": 150,
+      "days_in": 151,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -1384,7 +1384,7 @@
   ],
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-14T15:00:04.683693+00:00",
+    "generated_at": "2026-12-14T15:30:05.084555+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 286679.28,
     "gross_cad": 245321.09,
