@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:30:31.653606+00:00",
+  "generated_at": "2026-12-15T08:00:31.876822+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -69,8 +69,8 @@
       "name": "Alejandra Alvarez Pagan",
       "email": "alejandraaskyfallia@gmail.com",
       "joined": "2026-12-01T07:41:05.675Z",
-      "days_in": 13,
-      "days_left_to_90": 77,
+      "days_in": 14,
+      "days_left_to_90": 76,
       "graduated": false
     },
     {
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-15T07:30:16.548742+00:00",
+    "generated_at": "2026-12-15T08:00:16.682062+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 287909.28,
     "gross_cad": 246421.09,
