@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:00:32.655822+00:00",
+  "generated_at": "2026-12-15T04:30:34.019924+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -181,8 +181,8 @@
       "name": "Eylen Acosta",
       "email": "eylenaskyfallia@gmail.com",
       "joined": "2026-11-08T04:30:11.200Z",
-      "days_in": 36,
-      "days_left_to_90": 54,
+      "days_in": 37,
+      "days_left_to_90": 53,
       "graduated": false
     },
     {
@@ -450,14 +450,6 @@
       "graduated": true
     },
     {
-      "name": "Jessica Bienvenue",
-      "email": "jbienvenue@baypath.edu",
-      "joined": "2026-08-24T21:48:50.146Z",
-      "days_in": 112,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
       "name": "Alexa Carreto",
       "email": "alexacarreto@gmail.com",
       "joined": "2026-08-23T16:40:40.128Z",
@@ -709,7 +701,7 @@
       "name": "Vivianna Villegas",
       "email": "villegasvivianna6@gmail.com",
       "joined": "2026-07-12T04:24:26.706Z",
-      "days_in": 155,
+      "days_in": 156,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-15T04:00:16.490147+00:00",
+    "generated_at": "2026-12-15T04:30:16.447574+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 287909.28,
     "gross_cad": 246421.09,
