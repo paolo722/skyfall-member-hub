@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:31:00.064456+00:00",
+  "generated_at": "2026-12-15T14:31:05.978799+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -197,8 +197,8 @@
       "name": "Casandra Taft",
       "email": "taftcasandra@gmail.com",
       "joined": "2026-11-06T14:11:29.669Z",
-      "days_in": 38,
-      "days_left_to_90": 52,
+      "days_in": 39,
+      "days_left_to_90": 51,
       "graduated": false
     },
     {
@@ -357,8 +357,8 @@
       "name": "CHRISTINA SANCHEZ",
       "email": "christinasellsny@gmail.com",
       "joined": "2026-09-28T14:04:24.667Z",
-      "days_in": 77,
-      "days_left_to_90": 13,
+      "days_in": 78,
+      "days_left_to_90": 12,
       "graduated": false
     },
     {
@@ -421,7 +421,7 @@
       "name": "Vanessa Nguyen",
       "email": "vanessanskyfallia@gmail.com",
       "joined": "2026-09-01T13:49:37.493Z",
-      "days_in": 104,
+      "days_in": 105,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -829,7 +829,7 @@
       "name": "Peyton Raper",
       "email": "peytonraper@gmail.com",
       "joined": "2026-06-26T13:41:33.300Z",
-      "days_in": 171,
+      "days_in": 172,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -901,7 +901,7 @@
       "name": "Massimo Alessio Nicolo",
       "email": "massimo.nicolo88@gmail.com",
       "joined": "2026-06-14T14:11:29.716Z",
-      "days_in": 183,
+      "days_in": 184,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-15T13:30:43.297167+00:00",
+    "generated_at": "2026-12-15T14:30:46.585381+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 287909.28,
     "gross_cad": 246421.09,
