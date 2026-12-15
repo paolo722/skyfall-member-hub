@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:01:03.844765+00:00",
+  "generated_at": "2026-12-15T23:31:03.025007+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -549,7 +549,7 @@
       "name": "Victoria Lapierre",
       "email": "vlapierre3940@gmail.com",
       "joined": "2026-08-08T23:12:09.712Z",
-      "days_in": 128,
+      "days_in": 129,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -885,7 +885,7 @@
       "name": "Lindsay To",
       "email": "lindsaytong4@gmail.com",
       "joined": "2026-06-17T23:07:17.461Z",
-      "days_in": 180,
+      "days_in": 181,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,15 +962,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-15T23:00:46.926806+00:00",
+    "generated_at": "2026-12-15T23:30:46.637099+00:00",
     "fx_cad_to_usd": 0.693,
-    "gross_usd": 287909.28,
+    "gross_usd": 288308.28,
     "gross_cad": 247946.59,
-    "fees_usd": 30326.96,
+    "fees_usd": 30352.0,
     "fees_cad": 9038.69,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
-    "net_usd": 256428.32,
+    "net_usd": 256802.28,
     "net_cad": 231594.61,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 209887.62,
@@ -982,9 +982,9 @@
       {
         "rail": "stripe_sop_program",
         "currency": "USD",
-        "gross": 103898.0,
-        "fees": 5343.199999999998,
-        "net": 98199.80000000002,
+        "gross": 104297.0,
+        "fees": 5368.239999999997,
+        "net": 98573.76000000002,
         "refunds": 355.0
       },
       {
