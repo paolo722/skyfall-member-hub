@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:31:02.197582+00:00",
+  "generated_at": "2026-12-15T20:01:02.092970+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -509,7 +509,7 @@
       "name": "Nora Leonard",
       "email": "noralskyfallia@gmail.com",
       "joined": "2026-08-14T19:51:39.859Z",
-      "days_in": 122,
+      "days_in": 123,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-15T19:30:46.722729+00:00",
+    "generated_at": "2026-12-15T20:00:46.784686+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 287909.28,
     "gross_cad": 247946.59,
