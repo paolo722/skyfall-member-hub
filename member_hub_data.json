@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:01:03.515462+00:00",
+  "generated_at": "2026-12-15T15:31:06.677028+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -389,7 +389,7 @@
       "name": "Antonia Cuevas",
       "email": "acuevas2021@gmail.com",
       "joined": "2026-09-09T15:30:37.365Z",
-      "days_in": 96,
+      "days_in": 97,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -445,7 +445,7 @@
       "name": "Kelsey Ntamark",
       "email": "kelseyntamark51@gmail.com",
       "joined": "2026-08-25T15:20:49.383Z",
-      "days_in": 111,
+      "days_in": 112,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -573,7 +573,7 @@
       "name": "Maryam Sajjad",
       "email": "maryamxwork2@gmail.com",
       "joined": "2026-08-06T15:30:00.010Z",
-      "days_in": 130,
+      "days_in": 131,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -669,7 +669,7 @@
       "name": "Daniela Torres",
       "email": "danidesert10@gmail.com",
       "joined": "2026-07-16T15:12:15.705Z",
-      "days_in": 151,
+      "days_in": 152,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -749,7 +749,7 @@
       "name": "Kay Thwe",
       "email": "kaythwe2302@gmail.com",
       "joined": "2026-07-07T15:30:29.434Z",
-      "days_in": 160,
+      "days_in": 161,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,20 +962,20 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-15T15:00:46.464314+00:00",
+    "generated_at": "2026-12-15T15:30:46.996680+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 287909.28,
-    "gross_cad": 246421.09,
+    "gross_cad": 247946.59,
     "fees_usd": 30326.96,
-    "fees_cad": 8994.15,
+    "fees_cad": 9038.69,
     "refunds_usd": 13500.74,
     "refunds_cad": 8712.29,
     "net_usd": 256428.32,
-    "net_cad": 230113.65,
+    "net_cad": 231594.61,
     "b2b_gross_usd": 27841.84,
-    "b2b_gross_cad": 208362.12,
+    "b2b_gross_cad": 209887.62,
     "b2b_net_usd": 25997.13,
-    "b2b_net_cad": 193641.1,
+    "b2b_net_cad": 195122.06,
     "b2b_note": "B2B division revenue (Stripe legacy account) \u2014 attributed to Gianpaolo + Yuchen combined, not individual rep commission.",
     "note": "Live pull direct from Stripe (SOP program account + B2B legacy account) and Whop, refreshed automatically every 6 hours. After processor fees and refunds, before operating costs (ad spend, payroll/commissions, rent, vendors). Shopify x3 and GoAffPro are not connected to this pull and are excluded.",
     "breakdown": [
@@ -998,9 +998,9 @@
       {
         "rail": "stripe_b2b_legacy",
         "currency": "CAD",
-        "gross": 208362.12000000066,
-        "fees": 7407.730000000028,
-        "net": 193641.10000000018,
+        "gross": 209887.62000000066,
+        "fees": 7452.270000000029,
+        "net": 195122.06000000014,
         "refunds": 7313.289999999999
       },
       {
