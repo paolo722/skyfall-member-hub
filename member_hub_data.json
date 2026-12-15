@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:31:04.522095+00:00",
+  "generated_at": "2026-12-15T17:01:04.798166+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -109,8 +109,8 @@
       "name": "Danielle Stainrod",
       "email": "danielle.stainrod@gmail.com",
       "joined": "2026-11-17T17:00:05.056Z",
-      "days_in": 27,
-      "days_left_to_90": 63,
+      "days_in": 28,
+      "days_left_to_90": 62,
       "graduated": false
     },
     {
@@ -453,7 +453,7 @@
       "name": "Alexa Carreto",
       "email": "alexacarreto@gmail.com",
       "joined": "2026-08-23T16:40:40.128Z",
-      "days_in": 113,
+      "days_in": 114,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -589,7 +589,7 @@
       "name": "Maddie Archbold",
       "email": "maddiewintersky@gmail.com",
       "joined": "2026-07-31T17:00:22.786Z",
-      "days_in": 136,
+      "days_in": 137,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-15T16:30:46.601793+00:00",
+    "generated_at": "2026-12-15T17:00:46.874479+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 287909.28,
     "gross_cad": 247946.59,
