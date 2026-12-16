@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:01:03.329949+00:00",
+  "generated_at": "2026-12-16T09:31:03.645316+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -29,8 +29,8 @@
       "name": "Malenzie-Carol Spiller",
       "email": "makenziesskyfallia@gmail.com",
       "joined": "2026-12-10T09:04:10.588Z",
-      "days_in": 5,
-      "days_left_to_90": 85,
+      "days_in": 6,
+      "days_left_to_90": 84,
       "graduated": false
     },
     {
@@ -277,8 +277,8 @@
       "name": "Samantha Chan",
       "email": "samanthacskyfallia@gmail.com",
       "joined": "2026-10-14T09:06:08.168Z",
-      "days_in": 62,
-      "days_left_to_90": 28,
+      "days_in": 63,
+      "days_left_to_90": 27,
       "graduated": false
     },
     {
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-16T09:00:46.998894+00:00",
+    "generated_at": "2026-12-16T09:30:48.002553+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 288308.28,
     "gross_cad": 247946.59,
