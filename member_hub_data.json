@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:31:03.368107+00:00",
+  "generated_at": "2026-12-16T13:01:03.257801+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -525,7 +525,7 @@
       "name": "Edwina Giadyu",
       "email": "edwinabestman1994@gmail.com",
       "joined": "2026-08-12T12:33:24.157Z",
-      "days_in": 125,
+      "days_in": 126,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-16T12:30:47.537659+00:00",
+    "generated_at": "2026-12-16T13:00:46.993120+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 288308.28,
     "gross_cad": 247946.59,
