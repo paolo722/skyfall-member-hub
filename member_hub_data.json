@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:01:00.394053+00:00",
+  "generated_at": "2026-12-16T14:31:03.056310+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -197,8 +197,8 @@
       "name": "Casandra Taft",
       "email": "taftcasandra@gmail.com",
       "joined": "2026-11-06T14:11:29.669Z",
-      "days_in": 39,
-      "days_left_to_90": 51,
+      "days_in": 40,
+      "days_left_to_90": 50,
       "graduated": false
     },
     {
@@ -357,8 +357,8 @@
       "name": "CHRISTINA SANCHEZ",
       "email": "christinasellsny@gmail.com",
       "joined": "2026-09-28T14:04:24.667Z",
-      "days_in": 78,
-      "days_left_to_90": 12,
+      "days_in": 79,
+      "days_left_to_90": 11,
       "graduated": false
     },
     {
@@ -901,7 +901,7 @@
       "name": "Massimo Alessio Nicolo",
       "email": "massimo.nicolo88@gmail.com",
       "joined": "2026-06-14T14:11:29.716Z",
-      "days_in": 184,
+      "days_in": 185,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-16T14:00:47.070472+00:00",
+    "generated_at": "2026-12-16T14:30:47.096040+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 288308.28,
     "gross_cad": 247946.59,
