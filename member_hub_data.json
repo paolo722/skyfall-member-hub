@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:31:05.752505+00:00",
+  "generated_at": "2026-12-16T18:01:04.775098+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -53,8 +53,8 @@
       "name": "Chelsea Stubbs",
       "email": "chelseaa405@gmail.com",
       "joined": "2026-12-05T17:58:00.111Z",
-      "days_in": 10,
-      "days_left_to_90": 80,
+      "days_in": 11,
+      "days_left_to_90": 79,
       "graduated": false
     },
     {
@@ -245,8 +245,8 @@
       "name": "Saryah Pittman",
       "email": "saryahpskyfallia@gmail.com",
       "joined": "2026-10-18T17:32:55.108Z",
-      "days_in": 58,
-      "days_left_to_90": 32,
+      "days_in": 59,
+      "days_left_to_90": 31,
       "graduated": false
     },
     {
@@ -469,7 +469,7 @@
       "name": "Makenzie Thompson",
       "email": "makenzietskyfallia@gmail.com",
       "joined": "2026-08-22T17:31:39.445Z",
-      "days_in": 115,
+      "days_in": 116,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -581,7 +581,7 @@
       "name": "Sophie Couture",
       "email": "couturesophie21@gmail.com",
       "joined": "2026-08-02T17:57:28.972Z",
-      "days_in": 135,
+      "days_in": 136,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -853,7 +853,7 @@
       "name": "Ella Smith",
       "email": "ellaanigh@gmail.com",
       "joined": "2026-06-20T17:43:33.386Z",
-      "days_in": 178,
+      "days_in": 179,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,15 +962,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-16T17:30:47.071973+00:00",
+    "generated_at": "2026-12-16T18:00:47.045692+00:00",
     "fx_cad_to_usd": 0.693,
-    "gross_usd": 288308.28,
+    "gross_usd": 289141.61,
     "gross_cad": 247946.59,
-    "fees_usd": 30352.0,
+    "fees_usd": 30374.87,
     "fees_cad": 9038.69,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
-    "net_usd": 256802.28,
+    "net_usd": 257612.74,
     "net_cad": 231594.61,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 209887.62,
@@ -1014,9 +1014,9 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 156169.43999999994,
-        "fees": 23938.050000000007,
-        "net": 132231.38999999996,
+        "gross": 157002.76999999996,
+        "fees": 23960.920000000002,
+        "net": 133041.84999999995,
         "refunds": 12346.74
       },
       {
