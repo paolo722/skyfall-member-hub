@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:01:03.261097+00:00",
+  "generated_at": "2026-12-16T10:31:03.420102+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-16T10:00:47.089134+00:00",
+    "generated_at": "2026-12-16T10:30:47.134019+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 288308.28,
     "gross_cad": 247946.59,
