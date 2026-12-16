@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:31:03.329191+00:00",
+  "generated_at": "2026-12-16T14:01:00.394053+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -421,7 +421,7 @@
       "name": "Vanessa Nguyen",
       "email": "vanessanskyfallia@gmail.com",
       "joined": "2026-09-01T13:49:37.493Z",
-      "days_in": 105,
+      "days_in": 106,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -829,7 +829,7 @@
       "name": "Peyton Raper",
       "email": "peytonraper@gmail.com",
       "joined": "2026-06-26T13:41:33.300Z",
-      "days_in": 172,
+      "days_in": 173,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-16T13:30:47.226210+00:00",
+    "generated_at": "2026-12-16T14:00:47.070472+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 288308.28,
     "gross_cad": 247946.59,
