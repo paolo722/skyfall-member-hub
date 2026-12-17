@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:31:03.625219+00:00",
+  "generated_at": "2026-12-17T10:01:07.104007+00:00",
   "members": [
     {
       "name": "Brooklyn Vann",
@@ -261,8 +261,8 @@
       "name": "Kate Bosco",
       "email": "katebskyfallia@gmail.com",
       "joined": "2026-10-18T09:59:24.841Z",
-      "days_in": 59,
-      "days_left_to_90": 31,
+      "days_in": 60,
+      "days_left_to_90": 30,
       "graduated": false
     },
     {
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T09:30:47.609511+00:00",
+    "generated_at": "2026-12-17T10:00:47.515374+00:00",
     "fx_cad_to_usd": 0.691,
     "gross_usd": 289141.61,
     "gross_cad": 247946.59,
