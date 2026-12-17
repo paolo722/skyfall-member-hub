@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:31:11.364254+00:00",
+  "generated_at": "2026-12-17T20:01:10.102772+00:00",
   "members": [
     {
       "name": "Brooklyn Vann",
@@ -517,7 +517,7 @@
       "name": "Nora Leonard",
       "email": "noralskyfallia@gmail.com",
       "joined": "2026-08-14T19:51:39.859Z",
-      "days_in": 124,
+      "days_in": 125,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,16 +970,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T19:30:54.265203+00:00",
+    "generated_at": "2026-12-17T20:00:54.198802+00:00",
     "fx_cad_to_usd": 0.691,
     "gross_usd": 293641.61,
-    "gross_cad": 248117.9,
+    "gross_cad": 248196.9,
     "fees_usd": 31289.94,
-    "fees_cad": 9043.96,
+    "fees_cad": 9046.99,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
     "net_usd": 261197.67,
-    "net_cad": 231760.65,
+    "net_cad": 231836.62,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1021,19 +1021,19 @@
       },
       {
         "rail": "whop",
+        "currency": "CAD",
+        "gross": 18386.0,
+        "fees": 607.4000000000003,
+        "net": 17778.60000000001,
+        "refunds": 1639.0
+      },
+      {
+        "rail": "whop",
         "currency": "USD",
         "gross": 161502.76999999996,
         "fees": 24875.990000000005,
         "net": 136626.77999999997,
         "refunds": 12346.74
-      },
-      {
-        "rail": "whop",
-        "currency": "CAD",
-        "gross": 18307.0,
-        "fees": 604.3700000000003,
-        "net": 17702.630000000005,
-        "refunds": 1639.0
       }
     ],
     "blocked": [
