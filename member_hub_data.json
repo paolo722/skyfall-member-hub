@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:31:04.728587+00:00",
+  "generated_at": "2026-12-17T01:01:02.748476+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -333,16 +333,16 @@
       "name": "Camila Rufino",
       "email": "rufinoscamila562@gmail.com",
       "joined": "2026-10-03T00:54:36.627Z",
-      "days_in": 74,
-      "days_left_to_90": 16,
+      "days_in": 75,
+      "days_left_to_90": 15,
       "graduated": false
     },
     {
       "name": "Juliette Lachance",
       "email": "juliettelachance24@gmail.com",
       "joined": "2026-10-02T00:57:35.391Z",
-      "days_in": 75,
-      "days_left_to_90": 15,
+      "days_in": 76,
+      "days_left_to_90": 14,
       "graduated": false
     },
     {
@@ -381,7 +381,7 @@
       "name": "Taylor Meredith",
       "email": "taylormskyfallia@gmail.com",
       "joined": "2026-09-10T00:57:45.460Z",
-      "days_in": 97,
+      "days_in": 98,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -557,7 +557,7 @@
       "name": "Margot Courtoglous",
       "email": "margotc26@icloud.com",
       "joined": "2026-08-08T00:33:37.638Z",
-      "days_in": 130,
+      "days_in": 131,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -709,7 +709,7 @@
       "name": "Yarely Mascareno",
       "email": "yarelyvegaamascareno@gmail.com",
       "joined": "2026-07-11T00:42:18.331Z",
-      "days_in": 158,
+      "days_in": 159,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -837,7 +837,7 @@
       "name": "Andrea Handy-Rubio",
       "email": "andreahandyrubio@gmail.com",
       "joined": "2026-06-25T00:35:28.055Z",
-      "days_in": 174,
+      "days_in": 175,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T00:30:47.381358+00:00",
+    "generated_at": "2026-12-17T01:00:47.210289+00:00",
     "fx_cad_to_usd": 0.691,
     "gross_usd": 289141.61,
     "gross_cad": 247946.59,
