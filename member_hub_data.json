@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:01:09.762847+00:00",
+  "generated_at": "2026-12-17T21:31:09.370325+00:00",
   "members": [
     {
       "name": "Brooklyn Vann",
@@ -101,8 +101,8 @@
       "name": "Amanda Krug",
       "email": "amandalynnkrug@icloud.com",
       "joined": "2026-11-18T21:30:43.544Z",
-      "days_in": 28,
-      "days_left_to_90": 62,
+      "days_in": 29,
+      "days_left_to_90": 61,
       "graduated": false
     },
     {
@@ -733,7 +733,7 @@
       "name": "Arianna Angel Gamboa",
       "email": "ariannaaaa4444@gmail.com",
       "joined": "2026-07-10T21:18:47.035Z",
-      "days_in": 159,
+      "days_in": 160,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -781,7 +781,7 @@
       "name": "Malayka Rouse",
       "email": "laykarouse@hotmail.com",
       "joined": "2026-07-03T21:01:29.485Z",
-      "days_in": 166,
+      "days_in": 167,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,16 +970,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T21:00:54.244017+00:00",
+    "generated_at": "2026-12-17T21:30:54.224379+00:00",
     "fx_cad_to_usd": 0.691,
     "gross_usd": 293641.61,
-    "gross_cad": 248196.9,
+    "gross_cad": 248434.9,
     "fees_usd": 31289.94,
-    "fees_cad": 9046.99,
+    "fees_cad": 9055.11,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
     "net_usd": 261197.67,
-    "net_cad": 231836.62,
+    "net_cad": 232066.5,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1022,9 +1022,9 @@
       {
         "rail": "whop",
         "currency": "CAD",
-        "gross": 18386.0,
-        "fees": 607.4000000000003,
-        "net": 17778.60000000001,
+        "gross": 18624.0,
+        "fees": 615.5200000000002,
+        "net": 18008.480000000007,
         "refunds": 1639.0
       },
       {
