@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:01:01.110147+00:00",
+  "generated_at": "2026-12-17T03:31:04.368607+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -821,7 +821,7 @@
       "name": "Gabriella Faulds",
       "email": "g.faulds@outlook.com",
       "joined": "2026-06-27T03:17:04.020Z",
-      "days_in": 172,
+      "days_in": 173,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T03:00:47.561588+00:00",
+    "generated_at": "2026-12-17T03:30:48.924767+00:00",
     "fx_cad_to_usd": 0.691,
     "gross_usd": 289141.61,
     "gross_cad": 247946.59,
