@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:31:11.748397+00:00",
+  "generated_at": "2026-12-17T23:01:13.330417+00:00",
   "members": [
     {
       "name": "Brooklyn Vann",
@@ -661,7 +661,7 @@
       "name": "Katy Salgado Ramirez",
       "email": "kramirezz1216@gmail.com",
       "joined": "2026-07-16T22:35:38.582Z",
-      "days_in": 153,
+      "days_in": 154,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -725,7 +725,7 @@
       "name": "Angeline Acevedo",
       "email": "angelineacevv@gmail.com",
       "joined": "2026-07-10T22:54:03.110Z",
-      "days_in": 159,
+      "days_in": 160,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,15 +970,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T22:30:54.526254+00:00",
+    "generated_at": "2026-12-17T23:00:55.646728+00:00",
     "fx_cad_to_usd": 0.691,
-    "gross_usd": 293641.61,
+    "gross_usd": 294040.61,
     "gross_cad": 248434.9,
-    "fees_usd": 31289.94,
+    "fees_usd": 31311.79,
     "fees_cad": 9055.11,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
-    "net_usd": 261197.67,
+    "net_usd": 261574.82,
     "net_cad": 232066.5,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -990,9 +990,9 @@
       {
         "rail": "stripe_sop_program",
         "currency": "USD",
-        "gross": 104297.0,
-        "fees": 5368.239999999997,
-        "net": 98573.76000000002,
+        "gross": 104696.0,
+        "fees": 5390.089999999997,
+        "net": 98950.91000000002,
         "refunds": 355.0
       },
       {
