@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:01:10.102772+00:00",
+  "generated_at": "2026-12-17T20:31:09.953923+00:00",
   "members": [
     {
       "name": "Brooklyn Vann",
@@ -13,8 +13,8 @@
       "name": "Samantha Stevens",
       "email": "samistevens2005@gmail.com",
       "joined": "2026-12-14T20:07:03.592Z",
-      "days_in": 2,
-      "days_left_to_90": 88,
+      "days_in": 3,
+      "days_left_to_90": 87,
       "graduated": false
     },
     {
@@ -85,8 +85,8 @@
       "name": "Jian Kim",
       "email": "jiankim779@gmail.com",
       "joined": "2026-11-25T20:10:33.600Z",
-      "days_in": 21,
-      "days_left_to_90": 69,
+      "days_in": 22,
+      "days_left_to_90": 68,
       "graduated": false
     },
     {
@@ -373,7 +373,7 @@
       "name": "Fabiana Castro",
       "email": "fabianacskyfallia@gmail.com",
       "joined": "2026-09-14T20:09:35.840Z",
-      "days_in": 93,
+      "days_in": 94,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -381,7 +381,7 @@
       "name": "Natasha Hopwood",
       "email": "hopwoodnatasha7@gmail.com",
       "joined": "2026-09-11T20:02:29.622Z",
-      "days_in": 96,
+      "days_in": 97,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T20:00:54.198802+00:00",
+    "generated_at": "2026-12-17T20:30:54.139579+00:00",
     "fx_cad_to_usd": 0.691,
     "gross_usd": 293641.61,
     "gross_cad": 248196.9,
