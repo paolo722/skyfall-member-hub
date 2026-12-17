@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:31:12.662777+00:00",
+  "generated_at": "2026-12-17T19:01:09.839491+00:00",
   "members": [
     {
       "name": "Brooklyn Vann",
@@ -141,8 +141,8 @@
       "name": "Aryanna Perez",
       "email": "aryannapskyfallia@gmail.com",
       "joined": "2026-11-13T18:59:11.098Z",
-      "days_in": 33,
-      "days_left_to_90": 57,
+      "days_in": 34,
+      "days_left_to_90": 56,
       "graduated": false
     },
     {
@@ -181,8 +181,8 @@
       "name": "Liz Leree",
       "email": "lizethlskyfallia@gmail.com",
       "joined": "2026-11-09T18:42:24.431Z",
-      "days_in": 37,
-      "days_left_to_90": 53,
+      "days_in": 38,
+      "days_left_to_90": 52,
       "graduated": false
     },
     {
@@ -197,8 +197,8 @@
       "name": "Isabella Buitrago",
       "email": "isabskyfallia@gmail.com",
       "joined": "2026-11-06T18:48:18.344Z",
-      "days_in": 40,
-      "days_left_to_90": 50,
+      "days_in": 41,
+      "days_left_to_90": 49,
       "graduated": false
     },
     {
@@ -789,7 +789,7 @@
       "name": "Maryem ALEGRE BARRY",
       "email": "maryem.alegre01@gmail.com",
       "joined": "2026-07-02T18:57:37.929Z",
-      "days_in": 167,
+      "days_in": 168,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T18:30:54.486933+00:00",
+    "generated_at": "2026-12-17T19:00:54.358555+00:00",
     "fx_cad_to_usd": 0.691,
     "gross_usd": 293641.61,
     "gross_cad": 248117.9,
