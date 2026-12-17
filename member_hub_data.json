@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:27:12.885174+00:00",
+  "generated_at": "2026-12-17T18:31:12.662777+00:00",
   "members": [
     {
       "name": "Brooklyn Vann",
@@ -69,8 +69,8 @@
       "name": "Zara Iqra",
       "email": "zaraiskyfallia@gmail.com",
       "joined": "2026-12-03T18:28:28.369Z",
-      "days_in": 13,
-      "days_left_to_90": 77,
+      "days_in": 14,
+      "days_left_to_90": 76,
       "graduated": false
     },
     {
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T18:26:54.639615+00:00",
+    "generated_at": "2026-12-17T18:30:54.486933+00:00",
     "fx_cad_to_usd": 0.691,
     "gross_usd": 293641.61,
     "gross_cad": 248117.9,
