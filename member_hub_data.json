@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:31:07.741338+00:00",
+  "generated_at": "2026-12-17T00:01:11.170054+00:00",
   "members": [
     {
       "name": "Samantha Stevens",
@@ -765,7 +765,7 @@
       "name": "Navalth Wollnik",
       "email": "ngw304@gmail.com",
       "joined": "2026-07-07T00:00:21.021Z",
-      "days_in": 162,
+      "days_in": 163,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -797,7 +797,7 @@
       "name": "Dena Hindi",
       "email": "dena.hindi@gmail.com",
       "joined": "2026-06-30T23:58:55.608Z",
-      "days_in": 168,
+      "days_in": 169,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -805,7 +805,7 @@
       "name": "Laci Dryden",
       "email": "lmdryden03@gmail.com",
       "joined": "2026-06-29T23:32:59.310Z",
-      "days_in": 169,
+      "days_in": 170,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-16T23:30:48.048215+00:00",
+    "generated_at": "2026-12-17T00:00:50.108021+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 289141.61,
     "gross_cad": 247946.59,
