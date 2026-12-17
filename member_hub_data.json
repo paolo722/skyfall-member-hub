@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:01:03.335327+00:00",
+  "generated_at": "2026-12-17T07:31:09.727144+00:00",
   "members": [
     {
       "name": "Brooklyn Vann",
@@ -53,8 +53,8 @@
       "name": "Naviah Morris",
       "email": "naviahmskyfallia@gmail.com",
       "joined": "2026-12-08T07:08:58.888Z",
-      "days_in": 8,
-      "days_left_to_90": 82,
+      "days_in": 9,
+      "days_left_to_90": 81,
       "graduated": false
     },
     {
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T07:00:47.555656+00:00",
+    "generated_at": "2026-12-17T07:30:47.454219+00:00",
     "fx_cad_to_usd": 0.691,
     "gross_usd": 289141.61,
     "gross_cad": 247946.59,
