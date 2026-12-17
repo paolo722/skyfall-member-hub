@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:31:03.378992+00:00",
+  "generated_at": "2026-12-17T09:01:03.561765+00:00",
   "members": [
     {
       "name": "Brooklyn Vann",
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-17T08:30:47.595245+00:00",
+    "generated_at": "2026-12-17T09:00:47.520461+00:00",
     "fx_cad_to_usd": 0.691,
     "gross_usd": 289141.61,
     "gross_cad": 247946.59,
