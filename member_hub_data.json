@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:30:36.253537+00:00",
+  "generated_at": "2026-12-18T19:23:30.160928+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -117,8 +117,8 @@
       "name": "Katherine W.",
       "email": "katwskyfallia@gmail.com",
       "joined": "2026-11-18T19:18:32.742Z",
-      "days_in": 29,
-      "days_left_to_90": 61,
+      "days_in": 30,
+      "days_left_to_90": 60,
       "graduated": false
     },
     {
@@ -149,8 +149,8 @@
       "name": "Aryanna Perez",
       "email": "aryannapskyfallia@gmail.com",
       "joined": "2026-11-13T18:59:11.098Z",
-      "days_in": 34,
-      "days_left_to_90": 56,
+      "days_in": 35,
+      "days_left_to_90": 55,
       "graduated": false
     },
     {
@@ -189,8 +189,8 @@
       "name": "Liz Leree",
       "email": "lizethlskyfallia@gmail.com",
       "joined": "2026-11-09T18:42:24.431Z",
-      "days_in": 38,
-      "days_left_to_90": 52,
+      "days_in": 39,
+      "days_left_to_90": 51,
       "graduated": false
     },
     {
@@ -205,8 +205,8 @@
       "name": "Isabella Buitrago",
       "email": "isabskyfallia@gmail.com",
       "joined": "2026-11-06T18:48:18.344Z",
-      "days_in": 41,
-      "days_left_to_90": 49,
+      "days_in": 42,
+      "days_left_to_90": 48,
       "graduated": false
     },
     {
@@ -221,8 +221,8 @@
       "name": "Duniya Banda",
       "email": "duniyabskyfallia@gmail.com",
       "joined": "2026-11-02T19:19:13.960Z",
-      "days_in": 45,
-      "days_left_to_90": 45,
+      "days_in": 46,
+      "days_left_to_90": 44,
       "graduated": false
     },
     {
@@ -237,8 +237,8 @@
       "name": "Yasmine Sayenko",
       "email": "yasminesayenko9@gmail.com",
       "joined": "2026-10-26T19:19:46.129Z",
-      "days_in": 52,
-      "days_left_to_90": 38,
+      "days_in": 53,
+      "days_left_to_90": 37,
       "graduated": false
     },
     {
@@ -701,7 +701,7 @@
       "name": "Mersida Vasija",
       "email": "mersi.vasija@icloud.com",
       "joined": "2026-07-14T19:07:12.722Z",
-      "days_in": 156,
+      "days_in": 157,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -797,7 +797,7 @@
       "name": "Maryem ALEGRE BARRY",
       "email": "maryem.alegre01@gmail.com",
       "joined": "2026-07-02T18:57:37.929Z",
-      "days_in": 168,
+      "days_in": 169,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -893,7 +893,7 @@
       "name": "Katerina Rovo",
       "email": "sofiarovo2@gmail.com",
       "joined": "2026-06-18T19:03:39.853Z",
-      "days_in": 182,
+      "days_in": 183,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -978,16 +978,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-18T18:30:19.810801+00:00",
+    "generated_at": "2026-12-18T19:23:14.572970+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 294507.01,
-    "gross_cad": 248434.9,
+    "gross_cad": 248584.9,
     "fees_usd": 31360.48,
-    "fees_cad": 9055.11,
+    "fees_cad": 9060.41,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
     "net_usd": 261992.53,
-    "net_cad": 232066.5,
+    "net_cad": 232211.2,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1029,19 +1029,19 @@
       },
       {
         "rail": "whop",
+        "currency": "CAD",
+        "gross": 18774.0,
+        "fees": 620.8200000000004,
+        "net": 18153.180000000008,
+        "refunds": 1639.0
+      },
+      {
+        "rail": "whop",
         "currency": "USD",
         "gross": 161969.16999999995,
         "fees": 24924.680000000004,
         "net": 137044.48999999996,
         "refunds": 12346.74
-      },
-      {
-        "rail": "whop",
-        "currency": "CAD",
-        "gross": 18624.0,
-        "fees": 615.5200000000002,
-        "net": 18008.480000000007,
-        "refunds": 1639.0
       }
     ],
     "blocked": [
