@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:30:34.255811+00:00",
+  "generated_at": "2026-12-19T08:00:41.212999+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -85,8 +85,8 @@
       "name": "Alejandra Alvarez Pagan",
       "email": "alejandraaskyfallia@gmail.com",
       "joined": "2026-12-01T07:41:05.675Z",
-      "days_in": 17,
-      "days_left_to_90": 73,
+      "days_in": 18,
+      "days_left_to_90": 72,
       "graduated": false
     },
     {
@@ -978,7 +978,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-19T07:30:18.974342+00:00",
+    "generated_at": "2026-12-19T08:00:18.596991+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 294966.04,
     "gross_cad": 248584.9,
