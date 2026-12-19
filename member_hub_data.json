@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:30:37.630326+00:00",
+  "generated_at": "2026-12-19T20:00:36.214935+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -525,7 +525,7 @@
       "name": "Nora Leonard",
       "email": "noralskyfallia@gmail.com",
       "joined": "2026-08-14T19:51:39.859Z",
-      "days_in": 126,
+      "days_in": 127,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -978,7 +978,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-19T19:30:19.689528+00:00",
+    "generated_at": "2026-12-19T20:00:19.942162+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 294966.04,
     "gross_cad": 248584.9,
