@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:30:33.991966+00:00",
+  "generated_at": "2026-12-19T10:00:33.729355+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -269,8 +269,8 @@
       "name": "Kate Bosco",
       "email": "katebskyfallia@gmail.com",
       "joined": "2026-10-18T09:59:24.841Z",
-      "days_in": 61,
-      "days_left_to_90": 29,
+      "days_in": 62,
+      "days_left_to_90": 28,
       "graduated": false
     },
     {
@@ -978,7 +978,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-19T09:30:19.519733+00:00",
+    "generated_at": "2026-12-19T10:00:18.608752+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 294966.04,
     "gross_cad": 248584.9,
