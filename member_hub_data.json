@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:30:33.709229+00:00",
+  "generated_at": "2026-12-19T13:00:34.067691+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -541,7 +541,7 @@
       "name": "Edwina Giadyu",
       "email": "edwinabestman1994@gmail.com",
       "joined": "2026-08-12T12:33:24.157Z",
-      "days_in": 128,
+      "days_in": 129,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -978,7 +978,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-19T12:30:18.652411+00:00",
+    "generated_at": "2026-12-19T13:00:18.931407+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 294966.04,
     "gross_cad": 248584.9,
