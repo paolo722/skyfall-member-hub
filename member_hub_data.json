@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:01:05.314071+00:00",
+  "generated_at": "2026-12-20T03:31:07.074633+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -837,7 +837,7 @@
       "name": "Gabriella Faulds",
       "email": "g.faulds@outlook.com",
       "joined": "2026-06-27T03:17:04.020Z",
-      "days_in": 175,
+      "days_in": 176,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -978,15 +978,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-20T03:00:52.539890+00:00",
+    "generated_at": "2026-12-20T03:30:52.380784+00:00",
     "fx_cad_to_usd": 0.693,
-    "gross_usd": 294966.04,
+    "gross_usd": 295295.04,
     "gross_cad": 248584.9,
-    "fees_usd": 31375.54,
+    "fees_usd": 31388.01,
     "fees_cad": 9060.41,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
-    "net_usd": 262436.5,
+    "net_usd": 262753.03,
     "net_cad": 232211.2,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -997,19 +997,19 @@
     "breakdown": [
       {
         "rail": "stripe_sop_program",
+        "currency": "USD",
+        "gross": 105025.0,
+        "fees": 5402.559999999998,
+        "net": 99267.44,
+        "refunds": 355.0
+      },
+      {
+        "rail": "stripe_sop_program",
         "currency": "CAD",
         "gross": 19751.97,
         "fees": 982.0500000000002,
         "net": 18769.919999999995,
         "refunds": 0
-      },
-      {
-        "rail": "stripe_sop_program",
-        "currency": "USD",
-        "gross": 104696.0,
-        "fees": 5390.089999999997,
-        "net": 98950.91000000002,
-        "refunds": 355.0
       },
       {
         "rail": "stripe_b2b_legacy",
