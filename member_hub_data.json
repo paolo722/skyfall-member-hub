@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:31:08.468728+00:00",
+  "generated_at": "2026-12-20T01:01:07.226162+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -349,16 +349,16 @@
       "name": "Camila Rufino",
       "email": "rufinoscamila562@gmail.com",
       "joined": "2026-10-03T00:54:36.627Z",
-      "days_in": 77,
-      "days_left_to_90": 13,
+      "days_in": 78,
+      "days_left_to_90": 12,
       "graduated": false
     },
     {
       "name": "Juliette Lachance",
       "email": "juliettelachance24@gmail.com",
       "joined": "2026-10-02T00:57:35.391Z",
-      "days_in": 78,
-      "days_left_to_90": 12,
+      "days_in": 79,
+      "days_left_to_90": 11,
       "graduated": false
     },
     {
@@ -397,7 +397,7 @@
       "name": "Taylor Meredith",
       "email": "taylormskyfallia@gmail.com",
       "joined": "2026-09-10T00:57:45.460Z",
-      "days_in": 100,
+      "days_in": 101,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -573,7 +573,7 @@
       "name": "Margot Courtoglous",
       "email": "margotc26@icloud.com",
       "joined": "2026-08-08T00:33:37.638Z",
-      "days_in": 133,
+      "days_in": 134,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -725,7 +725,7 @@
       "name": "Yarely Mascareno",
       "email": "yarelyvegaamascareno@gmail.com",
       "joined": "2026-07-11T00:42:18.331Z",
-      "days_in": 161,
+      "days_in": 162,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -853,7 +853,7 @@
       "name": "Andrea Handy-Rubio",
       "email": "andreahandyrubio@gmail.com",
       "joined": "2026-06-25T00:35:28.055Z",
-      "days_in": 177,
+      "days_in": 178,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -978,7 +978,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-20T00:30:52.596504+00:00",
+    "generated_at": "2026-12-20T01:00:52.515938+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 294966.04,
     "gross_cad": 248584.9,
