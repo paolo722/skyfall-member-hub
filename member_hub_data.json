@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:31:08.376609+00:00",
+  "generated_at": "2026-12-20T17:31:08.598358+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -125,8 +125,8 @@
       "name": "Danielle Stainrod",
       "email": "danielle.stainrod@gmail.com",
       "joined": "2026-11-17T17:00:05.056Z",
-      "days_in": 32,
-      "days_left_to_90": 58,
+      "days_in": 33,
+      "days_left_to_90": 57,
       "graduated": false
     },
     {
@@ -429,7 +429,7 @@
       "name": "Mackenzie Huebner",
       "email": "huebnermackenzie84@gmail.com",
       "joined": "2026-09-01T17:14:37.862Z",
-      "days_in": 109,
+      "days_in": 110,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -453,7 +453,7 @@
       "name": "Sandrine Wemeni",
       "email": "sandrinewskyfallia@gmail.com",
       "joined": "2026-08-25T17:14:15.259Z",
-      "days_in": 116,
+      "days_in": 117,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -469,7 +469,7 @@
       "name": "Alexa Carreto",
       "email": "alexacarreto@gmail.com",
       "joined": "2026-08-23T16:40:40.128Z",
-      "days_in": 118,
+      "days_in": 119,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -493,7 +493,7 @@
       "name": "Kiara Rivera",
       "email": "kiara.rivera913@yahoo.com",
       "joined": "2026-08-21T17:08:38.709Z",
-      "days_in": 120,
+      "days_in": 121,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -605,7 +605,7 @@
       "name": "Maddie Archbold",
       "email": "maddiewintersky@gmail.com",
       "joined": "2026-07-31T17:00:22.786Z",
-      "days_in": 141,
+      "days_in": 142,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -757,7 +757,7 @@
       "name": "Tereza Hrub\u00e1",
       "email": "hrubatereza77@gmail.com",
       "joined": "2026-07-07T17:18:46.945Z",
-      "days_in": 165,
+      "days_in": 166,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -877,7 +877,7 @@
       "name": "Marwah Ghulam",
       "email": "marwahghulam77@gmail.com",
       "joined": "2026-06-20T17:15:10.831Z",
-      "days_in": 182,
+      "days_in": 183,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -978,7 +978,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-20T16:30:52.765851+00:00",
+    "generated_at": "2026-12-20T17:30:37.271917+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 295295.04,
     "gross_cad": 248584.9,
