@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:06:16.083048+00:00",
+  "generated_at": "2026-12-20T21:30:46.163007+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -109,8 +109,8 @@
       "name": "Amanda Krug",
       "email": "amandalynnkrug@icloud.com",
       "joined": "2026-11-18T21:30:43.544Z",
-      "days_in": 31,
-      "days_left_to_90": 59,
+      "days_in": 32,
+      "days_left_to_90": 58,
       "graduated": false
     },
     {
@@ -741,7 +741,7 @@
       "name": "Arianna Angel Gamboa",
       "email": "ariannaaaa4444@gmail.com",
       "joined": "2026-07-10T21:18:47.035Z",
-      "days_in": 162,
+      "days_in": 163,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -978,7 +978,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-20T21:05:57.194948+00:00",
+    "generated_at": "2026-12-20T21:30:31.010993+00:00",
     "fx_cad_to_usd": 0.693,
     "gross_usd": 295295.04,
     "gross_cad": 248584.9,
