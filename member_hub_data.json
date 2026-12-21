@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:30:31.587184+00:00",
+  "generated_at": "2026-12-21T20:00:34.466400+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -517,7 +517,7 @@
       "name": "Nora Leonard",
       "email": "noralskyfallia@gmail.com",
       "joined": "2026-08-14T19:51:39.859Z",
-      "days_in": 128,
+      "days_in": 129,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,15 +954,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-21T19:30:15.965256+00:00",
+    "generated_at": "2026-12-21T20:00:15.877826+00:00",
     "fx_cad_to_usd": 0.694,
-    "gross_usd": 295295.04,
+    "gross_usd": 295729.55,
     "gross_cad": 248663.9,
-    "fees_usd": 31388.01,
+    "fees_usd": 31446.48,
     "fees_cad": 9063.44,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
-    "net_usd": 262753.03,
+    "net_usd": 263129.07,
     "net_cad": 232287.17,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -1005,19 +1005,19 @@
       },
       {
         "rail": "whop",
+        "currency": "USD",
+        "gross": 162862.70999999996,
+        "fees": 24998.210000000003,
+        "net": 137864.49999999997,
+        "refunds": 12346.74
+      },
+      {
+        "rail": "whop",
         "currency": "CAD",
         "gross": 18853.0,
         "fees": 623.8500000000004,
         "net": 18229.150000000005,
         "refunds": 1639.0
-      },
-      {
-        "rail": "whop",
-        "currency": "USD",
-        "gross": 162428.19999999995,
-        "fees": 24939.740000000005,
-        "net": 137488.45999999996,
-        "refunds": 12346.74
       }
     ],
     "blocked": [
