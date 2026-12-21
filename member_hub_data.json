@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:00:46.552645+00:00",
+  "generated_at": "2026-12-21T01:30:46.218421+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -157,8 +157,8 @@
       "name": "Autumn Robles",
       "email": "peakstride.perf@icloud.com",
       "joined": "2026-11-13T01:10:51.955Z",
-      "days_in": 37,
-      "days_left_to_90": 53,
+      "days_in": 38,
+      "days_left_to_90": 52,
       "graduated": false
     },
     {
@@ -533,7 +533,7 @@
       "name": "Katie Symonds",
       "email": "katiesskyfallia@gmail.com",
       "joined": "2026-08-13T01:13:25.347Z",
-      "days_in": 129,
+      "days_in": 130,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -637,7 +637,7 @@
       "name": "Illy-Anna Anderson",
       "email": "illyanna.anderson@icloud.com",
       "joined": "2026-07-23T01:06:03.837Z",
-      "days_in": 150,
+      "days_in": 151,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -978,7 +978,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-21T01:00:31.021052+00:00",
+    "generated_at": "2026-12-21T01:30:30.999875+00:00",
     "fx_cad_to_usd": 0.694,
     "gross_usd": 295295.04,
     "gross_cad": 248584.9,
