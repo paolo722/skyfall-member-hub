@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:00:37.484626+00:00",
+  "generated_at": "2026-12-21T16:30:32.025102+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -253,8 +253,8 @@
       "name": "Hannah Henderson",
       "email": "hannahhenderson711@gmail.com",
       "joined": "2026-10-20T16:01:23.299Z",
-      "days_in": 61,
-      "days_left_to_90": 29,
+      "days_in": 62,
+      "days_left_to_90": 28,
       "graduated": false
     },
     {
@@ -285,16 +285,8 @@
       "name": "Larissa Leach",
       "email": "leachlarissa1@gmail.com",
       "joined": "2026-10-15T16:21:02.157Z",
-      "days_in": 66,
-      "days_left_to_90": 24,
-      "graduated": false
-    },
-    {
-      "name": "Samantha Chan",
-      "email": "samanthacskyfallia@gmail.com",
-      "joined": "2026-10-14T09:06:08.168Z",
-      "days_in": 68,
-      "days_left_to_90": 22,
+      "days_in": 67,
+      "days_left_to_90": 23,
       "graduated": false
     },
     {
@@ -477,7 +469,7 @@
       "name": "Maria Alonso",
       "email": "malonsotoa17@gmail.com",
       "joined": "2026-08-23T16:10:33.935Z",
-      "days_in": 119,
+      "days_in": 120,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -709,7 +701,7 @@
       "name": "Viktoria Nagy",
       "email": "n_carola@yahoo.com",
       "joined": "2026-07-14T16:27:15.225Z",
-      "days_in": 159,
+      "days_in": 160,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -718,14 +710,6 @@
       "email": "villegasvivianna6@gmail.com",
       "joined": "2026-07-12T04:24:26.706Z",
       "days_in": 162,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Yarely Mascareno",
-      "email": "yarelyvegaamascareno@gmail.com",
-      "joined": "2026-07-11T00:42:18.331Z",
-      "days_in": 163,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -838,14 +822,6 @@
       "email": "g.faulds@outlook.com",
       "joined": "2026-06-27T03:17:04.020Z",
       "days_in": 177,
-      "days_left_to_90": 0,
-      "graduated": true
-    },
-    {
-      "name": "Peyton Raper",
-      "email": "peytonraper@gmail.com",
-      "joined": "2026-06-26T13:41:33.300Z",
-      "days_in": 178,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -978,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-21T16:00:15.901609+00:00",
+    "generated_at": "2026-12-21T16:30:16.059342+00:00",
     "fx_cad_to_usd": 0.694,
     "gross_usd": 295295.04,
     "gross_cad": 248584.9,
