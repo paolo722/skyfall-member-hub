@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:30:47.181486+00:00",
+  "generated_at": "2026-12-21T05:00:52.175819+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -978,7 +978,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-21T04:30:31.039132+00:00",
+    "generated_at": "2026-12-21T05:00:31.228307+00:00",
     "fx_cad_to_usd": 0.694,
     "gross_usd": 295295.04,
     "gross_cad": 248584.9,
