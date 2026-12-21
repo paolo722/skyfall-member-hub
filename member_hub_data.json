@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:30:32.558762+00:00",
+  "generated_at": "2026-12-21T15:00:42.709599+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -333,8 +333,8 @@
       "name": "Lola Patton",
       "email": "lolapatton007@gmail.com",
       "joined": "2026-10-07T14:31:34.046Z",
-      "days_in": 74,
-      "days_left_to_90": 16,
+      "days_in": 75,
+      "days_left_to_90": 15,
       "graduated": false
     },
     {
@@ -629,7 +629,7 @@
       "name": "Rochelle Hart",
       "email": "hrochelle839@gmail.com",
       "joined": "2026-07-27T14:37:33.888Z",
-      "days_in": 146,
+      "days_in": 147,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -653,7 +653,7 @@
       "name": "Larissa Leach",
       "email": "larissaleach03@gmail.com",
       "joined": "2026-07-21T14:34:02.238Z",
-      "days_in": 152,
+      "days_in": 153,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -978,7 +978,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-21T14:30:16.159854+00:00",
+    "generated_at": "2026-12-21T15:00:15.877683+00:00",
     "fx_cad_to_usd": 0.694,
     "gross_usd": 295295.04,
     "gross_cad": 248584.9,
