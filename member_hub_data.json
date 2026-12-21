@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:00:39.838460+00:00",
+  "generated_at": "2026-12-21T18:30:31.272919+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -77,8 +77,8 @@
       "name": "Zara Iqra",
       "email": "zaraiskyfallia@gmail.com",
       "joined": "2026-12-03T18:28:28.369Z",
-      "days_in": 17,
-      "days_left_to_90": 73,
+      "days_in": 18,
+      "days_left_to_90": 72,
       "graduated": false
     },
     {
@@ -509,7 +509,7 @@
       "name": "Mariama Jalloh",
       "email": "mari.jalloh237@gmail.com",
       "joined": "2026-08-15T18:18:39.188Z",
-      "days_in": 127,
+      "days_in": 128,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,16 +954,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-21T18:00:15.887218+00:00",
+    "generated_at": "2026-12-21T18:30:15.868679+00:00",
     "fx_cad_to_usd": 0.694,
     "gross_usd": 295295.04,
-    "gross_cad": 248584.9,
+    "gross_cad": 248663.9,
     "fees_usd": 31388.01,
-    "fees_cad": 9060.41,
+    "fees_cad": 9063.44,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
     "net_usd": 262753.03,
-    "net_cad": 232211.2,
+    "net_cad": 232287.17,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1005,19 +1005,19 @@
       },
       {
         "rail": "whop",
+        "currency": "CAD",
+        "gross": 18853.0,
+        "fees": 623.8500000000004,
+        "net": 18229.150000000005,
+        "refunds": 1639.0
+      },
+      {
+        "rail": "whop",
         "currency": "USD",
         "gross": 162428.19999999995,
         "fees": 24939.740000000005,
         "net": 137488.45999999996,
         "refunds": 12346.74
-      },
-      {
-        "rail": "whop",
-        "currency": "CAD",
-        "gross": 18774.0,
-        "fees": 620.8200000000004,
-        "net": 18153.180000000008,
-        "refunds": 1639.0
       }
     ],
     "blocked": [
