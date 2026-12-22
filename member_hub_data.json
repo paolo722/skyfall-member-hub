@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:30:33.748260+00:00",
+  "generated_at": "2026-12-22T01:00:34.135479+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -341,16 +341,16 @@
       "name": "Camila Rufino",
       "email": "rufinoscamila562@gmail.com",
       "joined": "2026-10-03T00:54:36.627Z",
-      "days_in": 79,
-      "days_left_to_90": 11,
+      "days_in": 80,
+      "days_left_to_90": 10,
       "graduated": false
     },
     {
       "name": "Juliette Lachance",
       "email": "juliettelachance24@gmail.com",
       "joined": "2026-10-02T00:57:35.391Z",
-      "days_in": 80,
-      "days_left_to_90": 10,
+      "days_in": 81,
+      "days_left_to_90": 9,
       "graduated": false
     },
     {
@@ -389,7 +389,7 @@
       "name": "Taylor Meredith",
       "email": "taylormskyfallia@gmail.com",
       "joined": "2026-09-10T00:57:45.460Z",
-      "days_in": 102,
+      "days_in": 103,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -565,7 +565,7 @@
       "name": "Margot Courtoglous",
       "email": "margotc26@icloud.com",
       "joined": "2026-08-08T00:33:37.638Z",
-      "days_in": 135,
+      "days_in": 136,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -829,7 +829,7 @@
       "name": "Andrea Handy-Rubio",
       "email": "andreahandyrubio@gmail.com",
       "joined": "2026-06-25T00:35:28.055Z",
-      "days_in": 179,
+      "days_in": 180,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-22T00:30:14.189155+00:00",
+    "generated_at": "2026-12-22T01:00:14.066523+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 295729.55,
     "gross_cad": 248663.9,
