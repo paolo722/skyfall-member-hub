@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:00:31.092167+00:00",
+  "generated_at": "2026-12-22T03:42:34.391475+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -821,7 +821,7 @@
       "name": "Gabriella Faulds",
       "email": "g.faulds@outlook.com",
       "joined": "2026-06-27T03:17:04.020Z",
-      "days_in": 177,
+      "days_in": 178,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,15 +954,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-22T03:00:14.016493+00:00",
+    "generated_at": "2026-12-22T03:42:15.734678+00:00",
     "fx_cad_to_usd": 0.695,
-    "gross_usd": 295729.55,
+    "gross_usd": 296424.55,
     "gross_cad": 248663.9,
-    "fees_usd": 31446.48,
+    "fees_usd": 31472.57,
     "fees_cad": 9063.44,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
-    "net_usd": 263129.07,
+    "net_usd": 263797.98,
     "net_cad": 232287.17,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -1006,9 +1006,9 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 162862.70999999996,
-        "fees": 24998.210000000003,
-        "net": 137864.49999999997,
+        "gross": 163557.70999999996,
+        "fees": 25024.300000000003,
+        "net": 138533.40999999997,
         "refunds": 12346.74
       },
       {
