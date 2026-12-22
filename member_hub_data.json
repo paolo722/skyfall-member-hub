@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:15:34.553329+00:00",
+  "generated_at": "2026-12-22T00:30:33.748260+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -437,7 +437,7 @@
       "name": "Alexandra Davis",
       "email": "davisalexandra27@gmail.com",
       "joined": "2026-08-26T00:26:42.661Z",
-      "days_in": 117,
+      "days_in": 118,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -733,7 +733,7 @@
       "name": "Kathryn Brees",
       "email": "kathryn.c.brees@gmail.com",
       "joined": "2026-07-10T00:29:31.533Z",
-      "days_in": 164,
+      "days_in": 165,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-22T00:15:15.319891+00:00",
+    "generated_at": "2026-12-22T00:30:14.189155+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 295729.55,
     "gross_cad": 248663.9,
