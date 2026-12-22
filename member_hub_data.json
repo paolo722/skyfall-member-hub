@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:30:30.734855+00:00",
+  "generated_at": "2026-12-22T16:00:35.407840+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -29,8 +29,8 @@
       "name": "Micaela Minaya",
       "email": "micaelamskyfallia@gmail.com",
       "joined": "2026-12-12T15:35:48.020Z",
-      "days_in": 9,
-      "days_left_to_90": 81,
+      "days_in": 10,
+      "days_left_to_90": 80,
       "graduated": false
     },
     {
@@ -293,8 +293,8 @@
       "name": "Solana Jaramillo",
       "email": "solanajskyfallia@gmail.com",
       "joined": "2026-10-13T15:47:48.594Z",
-      "days_in": 69,
-      "days_left_to_90": 21,
+      "days_in": 70,
+      "days_left_to_90": 20,
       "graduated": false
     },
     {
@@ -333,8 +333,8 @@
       "name": "Alondra Roblero-Hernandez",
       "email": "alondrarhskyfallia@gmail.com",
       "joined": "2026-10-03T15:37:19.409Z",
-      "days_in": 79,
-      "days_left_to_90": 11,
+      "days_in": 80,
+      "days_left_to_90": 10,
       "graduated": false
     },
     {
@@ -397,7 +397,7 @@
       "name": "Antonia Cuevas",
       "email": "acuevas2021@gmail.com",
       "joined": "2026-09-09T15:30:37.365Z",
-      "days_in": 103,
+      "days_in": 104,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -573,7 +573,7 @@
       "name": "Mollie Cates",
       "email": "mollieadalynn.08@gmail.com",
       "joined": "2026-08-07T15:48:05.412Z",
-      "days_in": 136,
+      "days_in": 137,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -637,7 +637,7 @@
       "name": "Hannah Cancino",
       "email": "hannahcskyfallia@gmail.com",
       "joined": "2026-07-22T15:39:05.432Z",
-      "days_in": 152,
+      "days_in": 153,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -789,7 +789,7 @@
       "name": "Sara Bibaut",
       "email": "sarabibaut@gmail.com",
       "joined": "2026-07-02T15:54:58.594Z",
-      "days_in": 172,
+      "days_in": 173,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -837,7 +837,7 @@
       "name": "Selena Barajas",
       "email": "stbarajas19@gmail.com",
       "joined": "2026-06-22T15:55:39.858Z",
-      "days_in": 182,
+      "days_in": 183,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-22T15:30:12.659568+00:00",
+    "generated_at": "2026-12-22T16:00:12.161862+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 296424.55,
     "gross_cad": 248663.9,
