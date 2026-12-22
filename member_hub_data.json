@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:01:03.311835+00:00",
+  "generated_at": "2026-12-22T05:31:02.041324+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -13,8 +13,8 @@
       "name": "Brooklyn Vann",
       "email": "bnvann06@gmail.com",
       "joined": "2026-12-17T05:11:01.799Z",
-      "days_in": 4,
-      "days_left_to_90": 86,
+      "days_in": 5,
+      "days_left_to_90": 85,
       "graduated": false
     },
     {
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-22T05:00:46.668618+00:00",
+    "generated_at": "2026-12-22T05:30:46.722023+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 296424.55,
     "gross_cad": 248663.9,
