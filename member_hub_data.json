@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:19:19.657981+00:00",
+  "generated_at": "2026-12-23T03:20:15.006652+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -165,16 +165,16 @@
       "name": "Crystal Corkish",
       "email": "crystalcskyfallia@gmail.com",
       "joined": "2026-11-11T02:58:21.862Z",
-      "days_in": 41,
-      "days_left_to_90": 49,
+      "days_in": 42,
+      "days_left_to_90": 48,
       "graduated": false
     },
     {
       "name": "Angelina Feliz",
       "email": "angelina.arlette@hotmail.com",
       "joined": "2026-11-11T02:53:38.290Z",
-      "days_in": 41,
-      "days_left_to_90": 49,
+      "days_in": 42,
+      "days_left_to_90": 48,
       "graduated": false
     },
     {
@@ -405,7 +405,7 @@
       "name": "Ava Rains",
       "email": "avarskyfallia@gmail.com",
       "joined": "2026-09-09T02:29:57.130Z",
-      "days_in": 104,
+      "days_in": 105,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -493,7 +493,7 @@
       "name": "Alejandra Villegas-Tshuma",
       "email": "alejandravtskyfallia@gmail.com",
       "joined": "2026-08-17T02:51:04.978Z",
-      "days_in": 127,
+      "days_in": 128,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -653,7 +653,7 @@
       "name": "Shreya Sharma",
       "email": "shreyasskyfallia@gmail.com",
       "joined": "2026-07-19T02:31:59.243Z",
-      "days_in": 156,
+      "days_in": 157,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -685,7 +685,7 @@
       "name": "Neetika Thapa",
       "email": "neetika.thapa2@gmail.com",
       "joined": "2026-07-16T02:29:06.728Z",
-      "days_in": 159,
+      "days_in": 160,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -821,7 +821,7 @@
       "name": "Gabriella Faulds",
       "email": "g.faulds@outlook.com",
       "joined": "2026-06-27T03:17:04.020Z",
-      "days_in": 178,
+      "days_in": 179,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -861,7 +861,7 @@
       "name": "Alexandra Sherman",
       "email": "alexandra.sherman20@gmail.com",
       "joined": "2026-06-20T02:33:48.164Z",
-      "days_in": 185,
+      "days_in": 186,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,20 +954,20 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-23T02:19:02.961380+00:00",
+    "generated_at": "2026-12-23T03:08:52.124204+00:00",
     "fx_cad_to_usd": 0.697,
-    "gross_usd": 296424.55,
-    "gross_cad": 248663.9,
-    "fees_usd": 31472.57,
-    "fees_cad": 9063.44,
-    "refunds_usd": 13500.74,
-    "refunds_cad": 8952.29,
-    "net_usd": 263797.98,
-    "net_cad": 232287.17,
-    "b2b_gross_usd": 27841.84,
-    "b2b_gross_cad": 210058.93,
-    "b2b_net_usd": 25997.13,
-    "b2b_net_cad": 195288.1,
+    "gross_usd": 268582.71,
+    "gross_cad": 38604.97,
+    "fees_usd": 30426.86,
+    "fees_cad": 1605.9,
+    "refunds_usd": 12701.74,
+    "refunds_cad": 1639.0,
+    "net_usd": 237800.85,
+    "net_cad": 36999.07,
+    "b2b_gross_usd": 0,
+    "b2b_gross_cad": 0,
+    "b2b_net_usd": 0,
+    "b2b_net_cad": 0,
     "b2b_note": "B2B division revenue (Stripe legacy account) \u2014 attributed to Gianpaolo + Yuchen combined, not individual rep commission.",
     "note": "Live pull direct from Stripe (SOP program account + B2B legacy account) and Whop, refreshed automatically every 6 hours. After processor fees and refunds, before operating costs (ad spend, payroll/commissions, rent, vendors). Shopify x3 and GoAffPro are not connected to this pull and are excluded.",
     "breakdown": [
@@ -986,22 +986,6 @@
         "fees": 982.0500000000002,
         "net": 18769.919999999995,
         "refunds": 0
-      },
-      {
-        "rail": "stripe_b2b_legacy",
-        "currency": "CAD",
-        "gross": 210058.93000000066,
-        "fees": 7457.540000000028,
-        "net": 195288.10000000015,
-        "refunds": 7313.289999999999
-      },
-      {
-        "rail": "stripe_b2b_legacy",
-        "currency": "USD",
-        "gross": 27841.840000000004,
-        "fees": 1045.7099999999998,
-        "net": 25997.129999999994,
-        "refunds": 799.0
       },
       {
         "rail": "whop",
