@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:00:21.829664+00:00",
+  "generated_at": "2026-12-23T01:05:32.618410+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -341,16 +341,16 @@
       "name": "Camila Rufino",
       "email": "rufinoscamila562@gmail.com",
       "joined": "2026-10-03T00:54:36.627Z",
-      "days_in": 80,
-      "days_left_to_90": 10,
+      "days_in": 81,
+      "days_left_to_90": 9,
       "graduated": false
     },
     {
       "name": "Juliette Lachance",
       "email": "juliettelachance24@gmail.com",
       "joined": "2026-10-02T00:57:35.391Z",
-      "days_in": 81,
-      "days_left_to_90": 9,
+      "days_in": 82,
+      "days_left_to_90": 8,
       "graduated": false
     },
     {
@@ -389,7 +389,7 @@
       "name": "Taylor Meredith",
       "email": "taylormskyfallia@gmail.com",
       "joined": "2026-09-10T00:57:45.460Z",
-      "days_in": 103,
+      "days_in": 104,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -437,7 +437,7 @@
       "name": "Alexandra Davis",
       "email": "davisalexandra27@gmail.com",
       "joined": "2026-08-26T00:26:42.661Z",
-      "days_in": 118,
+      "days_in": 119,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -565,7 +565,7 @@
       "name": "Margot Courtoglous",
       "email": "margotc26@icloud.com",
       "joined": "2026-08-08T00:33:37.638Z",
-      "days_in": 136,
+      "days_in": 137,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -733,7 +733,7 @@
       "name": "Kathryn Brees",
       "email": "kathryn.c.brees@gmail.com",
       "joined": "2026-07-10T00:29:31.533Z",
-      "days_in": 165,
+      "days_in": 166,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -829,7 +829,7 @@
       "name": "Andrea Handy-Rubio",
       "email": "andreahandyrubio@gmail.com",
       "joined": "2026-06-25T00:35:28.055Z",
-      "days_in": 180,
+      "days_in": 181,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,8 +954,8 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-23T00:00:02.213622+00:00",
-    "fx_cad_to_usd": 0.695,
+    "generated_at": "2026-12-23T01:05:13.519755+00:00",
+    "fx_cad_to_usd": 0.697,
     "gross_usd": 296424.55,
     "gross_cad": 248663.9,
     "fees_usd": 31472.57,
