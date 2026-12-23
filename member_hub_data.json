@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:58:49.366308+00:00",
+  "generated_at": "2026-12-23T02:19:19.657981+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -541,7 +541,7 @@
       "name": "Lina Map",
       "email": "linamap25@gmail.com",
       "joined": "2026-08-12T02:18:22.486Z",
-      "days_in": 132,
+      "days_in": 133,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-23T01:58:30.989308+00:00",
+    "generated_at": "2026-12-23T02:19:02.961380+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 296424.55,
     "gross_cad": 248663.9,
