@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:05:32.618410+00:00",
+  "generated_at": "2026-12-23T01:58:49.366308+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -157,8 +157,8 @@
       "name": "Autumn Robles",
       "email": "peakstride.perf@icloud.com",
       "joined": "2026-11-13T01:10:51.955Z",
-      "days_in": 39,
-      "days_left_to_90": 51,
+      "days_in": 40,
+      "days_left_to_90": 50,
       "graduated": false
     },
     {
@@ -301,8 +301,8 @@
       "name": "Samantha Chan",
       "email": "sam98kei@gmail.com",
       "joined": "2026-10-13T01:32:13.477Z",
-      "days_in": 70,
-      "days_left_to_90": 20,
+      "days_in": 71,
+      "days_left_to_90": 19,
       "graduated": false
     },
     {
@@ -413,7 +413,7 @@
       "name": "Lara Wood",
       "email": "laraw01@hotmail.com",
       "joined": "2026-09-03T01:55:14.727Z",
-      "days_in": 110,
+      "days_in": 111,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -525,7 +525,7 @@
       "name": "Katie Symonds",
       "email": "katiesskyfallia@gmail.com",
       "joined": "2026-08-13T01:13:25.347Z",
-      "days_in": 131,
+      "days_in": 132,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -629,7 +629,7 @@
       "name": "Illy-Anna Anderson",
       "email": "illyanna.anderson@icloud.com",
       "joined": "2026-07-23T01:06:03.837Z",
-      "days_in": 152,
+      "days_in": 153,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -757,7 +757,7 @@
       "name": "Jazmin Sandoval",
       "email": "jazminsol94@gmail.com",
       "joined": "2026-07-07T01:58:07.434Z",
-      "days_in": 168,
+      "days_in": 169,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-23T01:05:13.519755+00:00",
+    "generated_at": "2026-12-23T01:58:30.989308+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 296424.55,
     "gross_cad": 248663.9,
