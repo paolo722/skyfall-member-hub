@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T03:51:51.616273+00:00",
+  "generated_at": "2026-12-23T05:22:09.347462+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
       "email": "maura.c0linn@gmail.com",
       "joined": "2026-12-18T03:53:46.555Z",
-      "days_in": 4,
-      "days_left_to_90": 86,
+      "days_in": 5,
+      "days_left_to_90": 85,
       "graduated": false
     },
     {
       "name": "Brooklyn Vann",
       "email": "bnvann06@gmail.com",
       "joined": "2026-12-17T05:11:01.799Z",
-      "days_in": 5,
-      "days_left_to_90": 85,
+      "days_in": 6,
+      "days_left_to_90": 84,
       "graduated": false
     },
     {
@@ -197,8 +197,8 @@
       "name": "Eylen Acosta",
       "email": "eylenaskyfallia@gmail.com",
       "joined": "2026-11-08T04:30:11.200Z",
-      "days_in": 44,
-      "days_left_to_90": 46,
+      "days_in": 45,
+      "days_left_to_90": 45,
       "graduated": false
     },
     {
@@ -229,8 +229,8 @@
       "name": "MaKayla McKerchar",
       "email": "makaylamckerchar@hotmail.com",
       "joined": "2026-10-29T03:53:54.406Z",
-      "days_in": 54,
-      "days_left_to_90": 36,
+      "days_in": 55,
+      "days_left_to_90": 35,
       "graduated": false
     },
     {
@@ -709,7 +709,7 @@
       "name": "Vivianna Villegas",
       "email": "villegasvivianna6@gmail.com",
       "joined": "2026-07-12T04:24:26.706Z",
-      "days_in": 163,
+      "days_in": 164,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-23T03:51:38.850905+00:00",
+    "generated_at": "2026-12-23T05:21:51.988312+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 296424.55,
     "gross_cad": 248663.9,
