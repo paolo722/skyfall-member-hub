@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:00:37.570762+00:00",
+  "generated_at": "2026-12-24T03:30:46.456442+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -821,7 +821,7 @@
       "name": "Gabriella Faulds",
       "email": "g.faulds@outlook.com",
       "joined": "2026-06-27T03:17:04.020Z",
-      "days_in": 179,
+      "days_in": 180,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-24T03:00:24.669631+00:00",
+    "generated_at": "2026-12-24T03:30:24.682250+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 296624.55,
     "gross_cad": 248663.9,
