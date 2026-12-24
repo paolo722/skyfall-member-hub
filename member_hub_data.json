@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:00:39.835213+00:00",
+  "generated_at": "2026-12-24T12:30:40.031214+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -909,7 +909,7 @@
       "name": "Amika Judnarain",
       "email": "amikajudnarain57@gmail.com",
       "joined": "2026-06-10T12:23:54.048Z",
-      "days_in": 196,
+      "days_in": 197,
       "days_left_to_90": 0,
       "graduated": true
     }
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-24T12:00:24.868420+00:00",
+    "generated_at": "2026-12-24T12:30:24.825229+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 296960.55,
     "gross_cad": 248663.9,
