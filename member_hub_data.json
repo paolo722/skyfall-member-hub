@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:30:40.254535+00:00",
+  "generated_at": "2026-12-24T01:00:40.739293+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -341,16 +341,16 @@
       "name": "Camila Rufino",
       "email": "rufinoscamila562@gmail.com",
       "joined": "2026-10-03T00:54:36.627Z",
-      "days_in": 81,
-      "days_left_to_90": 9,
+      "days_in": 82,
+      "days_left_to_90": 8,
       "graduated": false
     },
     {
       "name": "Juliette Lachance",
       "email": "juliettelachance24@gmail.com",
       "joined": "2026-10-02T00:57:35.391Z",
-      "days_in": 82,
-      "days_left_to_90": 8,
+      "days_in": 83,
+      "days_left_to_90": 7,
       "graduated": false
     },
     {
@@ -389,7 +389,7 @@
       "name": "Taylor Meredith",
       "email": "taylormskyfallia@gmail.com",
       "joined": "2026-09-10T00:57:45.460Z",
-      "days_in": 104,
+      "days_in": 105,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -565,7 +565,7 @@
       "name": "Margot Courtoglous",
       "email": "margotc26@icloud.com",
       "joined": "2026-08-08T00:33:37.638Z",
-      "days_in": 137,
+      "days_in": 138,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -829,7 +829,7 @@
       "name": "Andrea Handy-Rubio",
       "email": "andreahandyrubio@gmail.com",
       "joined": "2026-06-25T00:35:28.055Z",
-      "days_in": 181,
+      "days_in": 182,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,15 +954,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-24T00:30:24.699635+00:00",
+    "generated_at": "2026-12-24T01:00:24.670848+00:00",
     "fx_cad_to_usd": 0.696,
-    "gross_usd": 296424.55,
+    "gross_usd": 296624.55,
     "gross_cad": 248663.9,
-    "fees_usd": 31472.57,
+    "fees_usd": 31479.34,
     "fees_cad": 9063.44,
     "refunds_usd": 13500.74,
     "refunds_cad": 8952.29,
-    "net_usd": 263797.98,
+    "net_usd": 263991.21,
     "net_cad": 232287.17,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -1006,9 +1006,9 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 163557.70999999996,
-        "fees": 25024.300000000003,
-        "net": 138533.40999999997,
+        "gross": 163757.70999999996,
+        "fees": 25031.070000000003,
+        "net": 138726.63999999998,
         "refunds": 12346.74
       },
       {
