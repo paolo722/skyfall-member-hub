@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:00:40.615249+00:00",
+  "generated_at": "2026-12-24T07:30:41.057961+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -61,8 +61,8 @@
       "name": "Naviah Morris",
       "email": "naviahmskyfallia@gmail.com",
       "joined": "2026-12-08T07:08:58.888Z",
-      "days_in": 15,
-      "days_left_to_90": 75,
+      "days_in": 16,
+      "days_left_to_90": 74,
       "graduated": false
     },
     {
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-24T07:00:24.864027+00:00",
+    "generated_at": "2026-12-24T07:30:24.729457+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 296960.55,
     "gross_cad": 248663.9,
