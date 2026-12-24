@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:16:26.902930+00:00",
+  "generated_at": "2026-12-24T23:17:27.414686+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -181,8 +181,8 @@
       "name": "Dela Deba",
       "email": "deladskyfallia@gmail.com",
       "joined": "2026-11-10T22:21:58.867Z",
-      "days_in": 43,
-      "days_left_to_90": 47,
+      "days_in": 44,
+      "days_left_to_90": 46,
       "graduated": false
     },
     {
@@ -245,8 +245,8 @@
       "name": "Katherine Mercedes",
       "email": "katherinemercedes5@gmail.com",
       "joined": "2026-10-21T22:29:04.737Z",
-      "days_in": 63,
-      "days_left_to_90": 27,
+      "days_in": 64,
+      "days_left_to_90": 26,
       "graduated": false
     },
     {
@@ -277,8 +277,8 @@
       "name": "Elsie Maina",
       "email": "elsie.maina19@gmail.com",
       "joined": "2026-10-16T22:17:04.841Z",
-      "days_in": 68,
-      "days_left_to_90": 22,
+      "days_in": 69,
+      "days_left_to_90": 21,
       "graduated": false
     },
     {
@@ -557,7 +557,7 @@
       "name": "Victoria Lapierre",
       "email": "vlapierre3940@gmail.com",
       "joined": "2026-08-08T23:12:09.712Z",
-      "days_in": 137,
+      "days_in": 138,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -661,7 +661,7 @@
       "name": "Katy Salgado Ramirez",
       "email": "kramirezz1216@gmail.com",
       "joined": "2026-07-16T22:35:38.582Z",
-      "days_in": 160,
+      "days_in": 161,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -717,7 +717,7 @@
       "name": "Angeline Acevedo",
       "email": "angelineacevv@gmail.com",
       "joined": "2026-07-10T22:54:03.110Z",
-      "days_in": 166,
+      "days_in": 167,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -877,7 +877,7 @@
       "name": "Lindsay To",
       "email": "lindsaytong4@gmail.com",
       "joined": "2026-06-17T23:07:17.461Z",
-      "days_in": 189,
+      "days_in": 190,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -885,7 +885,7 @@
       "name": "Catalina Villalba-Gallego",
       "email": "catalinagallego6800@gmail.com",
       "joined": "2026-06-16T22:24:52.627Z",
-      "days_in": 190,
+      "days_in": 191,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-24T22:16:08.944254+00:00",
+    "generated_at": "2026-12-24T23:17:09.441099+00:00",
     "fx_cad_to_usd": 0.696,
     "gross_usd": 296960.55,
     "gross_cad": 248742.9,
