@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:11:45.455954+00:00",
+  "generated_at": "2026-12-25T14:24:46.218186+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -213,8 +213,8 @@
       "name": "Casandra Taft",
       "email": "taftcasandra@gmail.com",
       "joined": "2026-11-06T14:11:29.669Z",
-      "days_in": 48,
-      "days_left_to_90": 42,
+      "days_in": 49,
+      "days_left_to_90": 41,
       "graduated": false
     },
     {
@@ -365,8 +365,8 @@
       "name": "CHRISTINA SANCHEZ",
       "email": "christinasellsny@gmail.com",
       "joined": "2026-09-28T14:04:24.667Z",
-      "days_in": 87,
-      "days_left_to_90": 3,
+      "days_in": 88,
+      "days_left_to_90": 2,
       "graduated": false
     },
     {
@@ -429,7 +429,7 @@
       "name": "Vanessa Nguyen",
       "email": "vanessanskyfallia@gmail.com",
       "joined": "2026-09-01T13:49:37.493Z",
-      "days_in": 114,
+      "days_in": 115,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -893,7 +893,7 @@
       "name": "Massimo Alessio Nicolo",
       "email": "massimo.nicolo88@gmail.com",
       "joined": "2026-06-14T14:11:29.716Z",
-      "days_in": 193,
+      "days_in": 194,
       "days_left_to_90": 0,
       "graduated": true
     },
