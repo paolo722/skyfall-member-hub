@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:22:24.677213+00:00",
+  "generated_at": "2026-12-25T05:23:24.864328+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -13,8 +13,8 @@
       "name": "Brooklyn Vann",
       "email": "bnvann06@gmail.com",
       "joined": "2026-12-17T05:11:01.799Z",
-      "days_in": 7,
-      "days_left_to_90": 83,
+      "days_in": 8,
+      "days_left_to_90": 82,
       "graduated": false
     },
     {
@@ -197,8 +197,8 @@
       "name": "Eylen Acosta",
       "email": "eylenaskyfallia@gmail.com",
       "joined": "2026-11-08T04:30:11.200Z",
-      "days_in": 46,
-      "days_left_to_90": 44,
+      "days_in": 47,
+      "days_left_to_90": 43,
       "graduated": false
     },
     {
@@ -709,7 +709,7 @@
       "name": "Vivianna Villegas",
       "email": "villegasvivianna6@gmail.com",
       "joined": "2026-07-12T04:24:26.706Z",
-      "days_in": 165,
+      "days_in": 166,
       "days_left_to_90": 0,
       "graduated": true
     },
