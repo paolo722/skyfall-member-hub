@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:25:54.282659+00:00",
+  "generated_at": "2026-12-25T16:26:51.709673+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -29,8 +29,8 @@
       "name": "Micaela Minaya",
       "email": "micaelamskyfallia@gmail.com",
       "joined": "2026-12-12T15:35:48.020Z",
-      "days_in": 12,
-      "days_left_to_90": 78,
+      "days_in": 13,
+      "days_left_to_90": 77,
       "graduated": false
     },
     {
@@ -253,8 +253,8 @@
       "name": "Hannah Henderson",
       "email": "hannahhenderson711@gmail.com",
       "joined": "2026-10-20T16:01:23.299Z",
-      "days_in": 65,
-      "days_left_to_90": 25,
+      "days_in": 66,
+      "days_left_to_90": 24,
       "graduated": false
     },
     {
@@ -285,16 +285,16 @@
       "name": "Larissa Leach",
       "email": "leachlarissa1@gmail.com",
       "joined": "2026-10-15T16:21:02.157Z",
-      "days_in": 70,
-      "days_left_to_90": 20,
+      "days_in": 71,
+      "days_left_to_90": 19,
       "graduated": false
     },
     {
       "name": "Solana Jaramillo",
       "email": "solanajskyfallia@gmail.com",
       "joined": "2026-10-13T15:47:48.594Z",
-      "days_in": 72,
-      "days_left_to_90": 18,
+      "days_in": 73,
+      "days_left_to_90": 17,
       "graduated": false
     },
     {
@@ -333,8 +333,8 @@
       "name": "Alondra Roblero-Hernandez",
       "email": "alondrarhskyfallia@gmail.com",
       "joined": "2026-10-03T15:37:19.409Z",
-      "days_in": 82,
-      "days_left_to_90": 8,
+      "days_in": 83,
+      "days_left_to_90": 7,
       "graduated": false
     },
     {
@@ -397,7 +397,7 @@
       "name": "Antonia Cuevas",
       "email": "acuevas2021@gmail.com",
       "joined": "2026-09-09T15:30:37.365Z",
-      "days_in": 106,
+      "days_in": 107,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -469,7 +469,7 @@
       "name": "Maria Alonso",
       "email": "malonsotoa17@gmail.com",
       "joined": "2026-08-23T16:10:33.935Z",
-      "days_in": 123,
+      "days_in": 124,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -573,7 +573,7 @@
       "name": "Mollie Cates",
       "email": "mollieadalynn.08@gmail.com",
       "joined": "2026-08-07T15:48:05.412Z",
-      "days_in": 139,
+      "days_in": 140,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -581,7 +581,7 @@
       "name": "Maryam Sajjad",
       "email": "maryamxwork2@gmail.com",
       "joined": "2026-08-06T15:30:00.010Z",
-      "days_in": 140,
+      "days_in": 141,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -637,7 +637,7 @@
       "name": "Hannah Cancino",
       "email": "hannahcskyfallia@gmail.com",
       "joined": "2026-07-22T15:39:05.432Z",
-      "days_in": 155,
+      "days_in": 156,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -749,7 +749,7 @@
       "name": "Kay Thwe",
       "email": "kaythwe2302@gmail.com",
       "joined": "2026-07-07T15:30:29.434Z",
-      "days_in": 170,
+      "days_in": 171,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -789,7 +789,7 @@
       "name": "Sara Bibaut",
       "email": "sarabibaut@gmail.com",
       "joined": "2026-07-02T15:54:58.594Z",
-      "days_in": 175,
+      "days_in": 176,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -837,7 +837,7 @@
       "name": "Selena Barajas",
       "email": "stbarajas19@gmail.com",
       "joined": "2026-06-22T15:55:39.858Z",
-      "days_in": 185,
+      "days_in": 186,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,16 +954,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-25T15:25:35.601249+00:00",
+    "generated_at": "2026-12-25T16:26:33.553666+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297490.2,
-    "gross_cad": 248742.9,
+    "gross_cad": 248881.9,
     "fees_usd": 31511.14,
-    "fees_cad": 9066.47,
+    "fees_cad": 9071.42,
     "refunds_usd": 13825.74,
     "refunds_cad": 8952.29,
     "net_usd": 264825.06,
-    "net_cad": 232363.14,
+    "net_cad": 232497.19,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1005,19 +1005,19 @@
       },
       {
         "rail": "whop",
+        "currency": "CAD",
+        "gross": 19071.0,
+        "fees": 631.8300000000004,
+        "net": 18439.17000000001,
+        "refunds": 1639.0
+      },
+      {
+        "rail": "whop",
         "currency": "USD",
         "gross": 164623.35999999996,
         "fees": 25062.870000000006,
         "net": 139560.49,
         "refunds": 12671.74
-      },
-      {
-        "rail": "whop",
-        "currency": "CAD",
-        "gross": 18932.0,
-        "fees": 626.8800000000003,
-        "net": 18305.120000000006,
-        "refunds": 1639.0
       }
     ],
     "blocked": [
