@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:09:41.981448+00:00",
+  "generated_at": "2026-12-25T02:20:31.923699+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -157,8 +157,8 @@
       "name": "Autumn Robles",
       "email": "peakstride.perf@icloud.com",
       "joined": "2026-11-13T01:10:51.955Z",
-      "days_in": 41,
-      "days_left_to_90": 49,
+      "days_in": 42,
+      "days_left_to_90": 48,
       "graduated": false
     },
     {
@@ -301,8 +301,8 @@
       "name": "Samantha Chan",
       "email": "sam98kei@gmail.com",
       "joined": "2026-10-13T01:32:13.477Z",
-      "days_in": 72,
-      "days_left_to_90": 18,
+      "days_in": 73,
+      "days_left_to_90": 17,
       "graduated": false
     },
     {
@@ -413,7 +413,7 @@
       "name": "Lara Wood",
       "email": "laraw01@hotmail.com",
       "joined": "2026-09-03T01:55:14.727Z",
-      "days_in": 112,
+      "days_in": 113,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -525,7 +525,7 @@
       "name": "Katie Symonds",
       "email": "katiesskyfallia@gmail.com",
       "joined": "2026-08-13T01:13:25.347Z",
-      "days_in": 133,
+      "days_in": 134,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -541,7 +541,7 @@
       "name": "Lina Map",
       "email": "linamap25@gmail.com",
       "joined": "2026-08-12T02:18:22.486Z",
-      "days_in": 134,
+      "days_in": 135,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -757,7 +757,7 @@
       "name": "Jazmin Sandoval",
       "email": "jazminsol94@gmail.com",
       "joined": "2026-07-07T01:58:07.434Z",
-      "days_in": 170,
+      "days_in": 171,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-25T01:09:23.505560+00:00",
+    "generated_at": "2026-12-25T02:20:14.439914+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297490.2,
     "gross_cad": 248742.9,
