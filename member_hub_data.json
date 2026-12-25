@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T02:53:14.198192+00:00",
+  "generated_at": "2026-12-25T04:22:24.677213+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
       "email": "maura.c0linn@gmail.com",
       "joined": "2026-12-18T03:53:46.555Z",
-      "days_in": 6,
-      "days_left_to_90": 84,
+      "days_in": 7,
+      "days_left_to_90": 83,
       "graduated": false
     },
     {
@@ -165,16 +165,16 @@
       "name": "Crystal Corkish",
       "email": "crystalcskyfallia@gmail.com",
       "joined": "2026-11-11T02:58:21.862Z",
-      "days_in": 43,
-      "days_left_to_90": 47,
+      "days_in": 44,
+      "days_left_to_90": 46,
       "graduated": false
     },
     {
       "name": "Angelina Feliz",
       "email": "angelina.arlette@hotmail.com",
       "joined": "2026-11-11T02:53:38.290Z",
-      "days_in": 43,
-      "days_left_to_90": 47,
+      "days_in": 44,
+      "days_left_to_90": 46,
       "graduated": false
     },
     {
@@ -229,8 +229,8 @@
       "name": "MaKayla McKerchar",
       "email": "makaylamckerchar@hotmail.com",
       "joined": "2026-10-29T03:53:54.406Z",
-      "days_in": 56,
-      "days_left_to_90": 34,
+      "days_in": 57,
+      "days_left_to_90": 33,
       "graduated": false
     },
     {
@@ -821,7 +821,7 @@
       "name": "Gabriella Faulds",
       "email": "g.faulds@outlook.com",
       "joined": "2026-06-27T03:17:04.020Z",
-      "days_in": 180,
+      "days_in": 181,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,16 +954,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-25T02:37:10.568323+00:00",
+    "generated_at": "2026-12-25T04:08:07.042736+00:00",
     "fx_cad_to_usd": 0.697,
-    "gross_usd": 297490.2,
-    "gross_cad": 248742.9,
-    "fees_usd": 31511.14,
-    "fees_cad": 9066.47,
-    "refunds_usd": 13825.74,
-    "refunds_cad": 8952.29,
-    "net_usd": 264825.06,
-    "net_cad": 232363.14,
+    "gross_usd": 132866.84,
+    "gross_cad": 229810.9,
+    "fees_usd": 6448.27,
+    "fees_cad": 8439.59,
+    "refunds_usd": 1154.0,
+    "refunds_cad": 7313.29,
+    "net_usd": 125264.57,
+    "net_cad": 214058.02,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1002,22 +1002,6 @@
         "fees": 1045.7099999999998,
         "net": 25997.129999999994,
         "refunds": 799.0
-      },
-      {
-        "rail": "whop",
-        "currency": "USD",
-        "gross": 164623.35999999996,
-        "fees": 25062.870000000006,
-        "net": 139560.49,
-        "refunds": 12671.74
-      },
-      {
-        "rail": "whop",
-        "currency": "CAD",
-        "gross": 18932.0,
-        "fees": 626.8800000000003,
-        "net": 18305.120000000006,
-        "refunds": 1639.0
       }
     ],
     "blocked": [
