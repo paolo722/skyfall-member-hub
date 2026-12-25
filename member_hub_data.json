@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:20:31.923699+00:00",
+  "generated_at": "2026-12-25T02:53:14.198192+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -405,7 +405,7 @@
       "name": "Ava Rains",
       "email": "avarskyfallia@gmail.com",
       "joined": "2026-09-09T02:29:57.130Z",
-      "days_in": 106,
+      "days_in": 107,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -493,7 +493,7 @@
       "name": "Alejandra Villegas-Tshuma",
       "email": "alejandravtskyfallia@gmail.com",
       "joined": "2026-08-17T02:51:04.978Z",
-      "days_in": 129,
+      "days_in": 130,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -653,7 +653,7 @@
       "name": "Shreya Sharma",
       "email": "shreyasskyfallia@gmail.com",
       "joined": "2026-07-19T02:31:59.243Z",
-      "days_in": 158,
+      "days_in": 159,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -685,7 +685,7 @@
       "name": "Neetika Thapa",
       "email": "neetika.thapa2@gmail.com",
       "joined": "2026-07-16T02:29:06.728Z",
-      "days_in": 161,
+      "days_in": 162,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -861,7 +861,7 @@
       "name": "Alexandra Sherman",
       "email": "alexandra.sherman20@gmail.com",
       "joined": "2026-06-20T02:33:48.164Z",
-      "days_in": 187,
+      "days_in": 188,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-25T02:20:14.439914+00:00",
+    "generated_at": "2026-12-25T02:37:10.568323+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297490.2,
     "gross_cad": 248742.9,
