@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:24:46.218186+00:00",
+  "generated_at": "2026-12-25T15:25:54.282659+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -325,8 +325,8 @@
       "name": "Lola Patton",
       "email": "lolapatton007@gmail.com",
       "joined": "2026-10-07T14:31:34.046Z",
-      "days_in": 78,
-      "days_left_to_90": 12,
+      "days_in": 79,
+      "days_left_to_90": 11,
       "graduated": false
     },
     {
@@ -453,7 +453,7 @@
       "name": "Kelsey Ntamark",
       "email": "kelseyntamark51@gmail.com",
       "joined": "2026-08-25T15:20:49.383Z",
-      "days_in": 121,
+      "days_in": 122,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -621,7 +621,7 @@
       "name": "Rochelle Hart",
       "email": "hrochelle839@gmail.com",
       "joined": "2026-07-27T14:37:33.888Z",
-      "days_in": 150,
+      "days_in": 151,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -645,7 +645,7 @@
       "name": "Larissa Leach",
       "email": "larissaleach03@gmail.com",
       "joined": "2026-07-21T14:34:02.238Z",
-      "days_in": 156,
+      "days_in": 157,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -677,7 +677,7 @@
       "name": "Daniela Torres",
       "email": "danidesert10@gmail.com",
       "joined": "2026-07-16T15:12:15.705Z",
-      "days_in": 161,
+      "days_in": 162,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-25T13:11:28.936307+00:00",
+    "generated_at": "2026-12-25T15:25:35.601249+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297490.2,
     "gross_cad": 248742.9,
