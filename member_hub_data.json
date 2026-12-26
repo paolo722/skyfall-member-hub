@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:38:03.304512+00:00",
+  "generated_at": "2026-12-26T05:39:01.705523+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -13,8 +13,8 @@
       "name": "Brooklyn Vann",
       "email": "bnvann06@gmail.com",
       "joined": "2026-12-17T05:11:01.799Z",
-      "days_in": 8,
-      "days_left_to_90": 82,
+      "days_in": 9,
+      "days_left_to_90": 81,
       "graduated": false
     },
     {
@@ -549,7 +549,7 @@
       "name": "Betelihem Asres",
       "email": "betelihemaskyfallai@gmail.com",
       "joined": "2026-08-11T05:34:49.725Z",
-      "days_in": 136,
+      "days_in": 137,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-26T04:37:48.978440+00:00",
+    "generated_at": "2026-12-26T05:38:46.044817+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297490.2,
     "gross_cad": 248881.9,
