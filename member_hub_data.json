@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:47:52.741275+00:00",
+  "generated_at": "2026-12-26T22:00:38.783863+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -101,8 +101,8 @@
       "name": "Lauren Watson",
       "email": "18laurenwatson@gmail.com",
       "joined": "2026-11-23T21:57:11.900Z",
-      "days_in": 32,
-      "days_left_to_90": 58,
+      "days_in": 33,
+      "days_left_to_90": 57,
       "graduated": false
     },
     {
@@ -317,8 +317,8 @@
       "name": "Annie Allen",
       "email": "anniekay911@gmail.com",
       "joined": "2026-10-08T21:56:25.309Z",
-      "days_in": 78,
-      "days_left_to_90": 12,
+      "days_in": 79,
+      "days_left_to_90": 11,
       "graduated": false
     },
     {
@@ -501,7 +501,7 @@
       "name": "Nana Ibrahim",
       "email": "nanaiskyfallia@gmail.com",
       "joined": "2026-08-16T21:59:56.463Z",
-      "days_in": 131,
+      "days_in": 132,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -901,7 +901,7 @@
       "name": "Mia Rose",
       "email": "halo143101@gmail.com",
       "joined": "2026-06-10T21:52:33.746Z",
-      "days_in": 198,
+      "days_in": 199,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-26T20:46:35.862898+00:00",
+    "generated_at": "2026-12-26T22:00:23.900639+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297925.11,
     "gross_cad": 249020.9,
