@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T03:33:43.700545+00:00",
+  "generated_at": "2026-12-26T04:38:03.304512+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
       "email": "maura.c0linn@gmail.com",
       "joined": "2026-12-18T03:53:46.555Z",
-      "days_in": 7,
-      "days_left_to_90": 83,
+      "days_in": 8,
+      "days_left_to_90": 82,
       "graduated": false
     },
     {
@@ -197,8 +197,8 @@
       "name": "Eylen Acosta",
       "email": "eylenaskyfallia@gmail.com",
       "joined": "2026-11-08T04:30:11.200Z",
-      "days_in": 47,
-      "days_left_to_90": 43,
+      "days_in": 48,
+      "days_left_to_90": 42,
       "graduated": false
     },
     {
@@ -229,8 +229,8 @@
       "name": "MaKayla McKerchar",
       "email": "makaylamckerchar@hotmail.com",
       "joined": "2026-10-29T03:53:54.406Z",
-      "days_in": 57,
-      "days_left_to_90": 33,
+      "days_in": 58,
+      "days_left_to_90": 32,
       "graduated": false
     },
     {
@@ -709,7 +709,7 @@
       "name": "Vivianna Villegas",
       "email": "villegasvivianna6@gmail.com",
       "joined": "2026-07-12T04:24:26.706Z",
-      "days_in": 166,
+      "days_in": 167,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-26T03:33:30.462529+00:00",
+    "generated_at": "2026-12-26T04:37:48.978440+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297490.2,
     "gross_cad": 248881.9,
