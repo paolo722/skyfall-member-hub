@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:28:19.322125+00:00",
+  "generated_at": "2026-12-26T13:39:38.797955+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -533,7 +533,7 @@
       "name": "Edwina Giadyu",
       "email": "edwinabestman1994@gmail.com",
       "joined": "2026-08-12T12:33:24.157Z",
-      "days_in": 135,
+      "days_in": 136,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,16 +954,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-26T12:28:03.409815+00:00",
+    "generated_at": "2026-12-26T12:38:59.611698+00:00",
     "fx_cad_to_usd": 0.697,
-    "gross_usd": 297925.11,
-    "gross_cad": 248881.9,
-    "fees_usd": 31570.03,
-    "fees_cad": 9071.42,
-    "refunds_usd": 13825.74,
-    "refunds_cad": 8952.29,
-    "net_usd": 265201.08,
-    "net_cad": 232497.19,
+    "gross_usd": 132866.84,
+    "gross_cad": 229810.9,
+    "fees_usd": 6448.27,
+    "fees_cad": 8439.59,
+    "refunds_usd": 1154.0,
+    "refunds_cad": 7313.29,
+    "net_usd": 125264.57,
+    "net_cad": 214058.02,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1002,22 +1002,6 @@
         "fees": 1045.7099999999998,
         "net": 25997.129999999994,
         "refunds": 799.0
-      },
-      {
-        "rail": "whop",
-        "currency": "CAD",
-        "gross": 19071.0,
-        "fees": 631.8300000000004,
-        "net": 18439.17000000001,
-        "refunds": 1639.0
-      },
-      {
-        "rail": "whop",
-        "currency": "USD",
-        "gross": 165058.26999999996,
-        "fees": 25121.760000000006,
-        "net": 139936.50999999998,
-        "refunds": 12671.74
       }
     ],
     "blocked": [
