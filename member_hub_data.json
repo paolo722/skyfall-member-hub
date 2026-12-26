@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:18:28.212163+00:00",
+  "generated_at": "2026-12-26T11:37:50.570116+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -954,15 +954,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-26T10:12:28.626660+00:00",
+    "generated_at": "2026-12-26T11:37:28.799420+00:00",
     "fx_cad_to_usd": 0.697,
-    "gross_usd": 297490.2,
+    "gross_usd": 297925.11,
     "gross_cad": 248881.9,
-    "fees_usd": 31511.14,
+    "fees_usd": 31570.03,
     "fees_cad": 9071.42,
     "refunds_usd": 13825.74,
     "refunds_cad": 8952.29,
-    "net_usd": 264825.06,
+    "net_usd": 265201.08,
     "net_cad": 232497.19,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -1014,9 +1014,9 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 164623.35999999996,
-        "fees": 25062.870000000006,
-        "net": 139560.49,
+        "gross": 165058.26999999996,
+        "fees": 25121.760000000006,
+        "net": 139936.50999999998,
         "refunds": 12671.74
       }
     ],
