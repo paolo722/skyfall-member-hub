@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:33:52.467773+00:00",
+  "generated_at": "2026-12-26T01:34:57.999515+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -157,8 +157,8 @@
       "name": "Autumn Robles",
       "email": "peakstride.perf@icloud.com",
       "joined": "2026-11-13T01:10:51.955Z",
-      "days_in": 42,
-      "days_left_to_90": 48,
+      "days_in": 43,
+      "days_left_to_90": 47,
       "graduated": false
     },
     {
@@ -301,8 +301,8 @@
       "name": "Samantha Chan",
       "email": "sam98kei@gmail.com",
       "joined": "2026-10-13T01:32:13.477Z",
-      "days_in": 73,
-      "days_left_to_90": 17,
+      "days_in": 74,
+      "days_left_to_90": 16,
       "graduated": false
     },
     {
@@ -341,16 +341,16 @@
       "name": "Camila Rufino",
       "email": "rufinoscamila562@gmail.com",
       "joined": "2026-10-03T00:54:36.627Z",
-      "days_in": 83,
-      "days_left_to_90": 7,
+      "days_in": 84,
+      "days_left_to_90": 6,
       "graduated": false
     },
     {
       "name": "Juliette Lachance",
       "email": "juliettelachance24@gmail.com",
       "joined": "2026-10-02T00:57:35.391Z",
-      "days_in": 84,
-      "days_left_to_90": 6,
+      "days_in": 85,
+      "days_left_to_90": 5,
       "graduated": false
     },
     {
@@ -389,7 +389,7 @@
       "name": "Taylor Meredith",
       "email": "taylormskyfallia@gmail.com",
       "joined": "2026-09-10T00:57:45.460Z",
-      "days_in": 106,
+      "days_in": 107,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -525,7 +525,7 @@
       "name": "Katie Symonds",
       "email": "katiesskyfallia@gmail.com",
       "joined": "2026-08-13T01:13:25.347Z",
-      "days_in": 134,
+      "days_in": 135,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -629,7 +629,7 @@
       "name": "Illy-Anna Anderson",
       "email": "illyanna.anderson@icloud.com",
       "joined": "2026-07-23T01:06:03.837Z",
-      "days_in": 155,
+      "days_in": 156,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -829,7 +829,7 @@
       "name": "Andrea Handy-Rubio",
       "email": "andreahandyrubio@gmail.com",
       "joined": "2026-06-25T00:35:28.055Z",
-      "days_in": 183,
+      "days_in": 184,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-25T22:05:03.872843+00:00",
+    "generated_at": "2026-12-26T01:34:40.189440+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297490.2,
     "gross_cad": 248881.9,
