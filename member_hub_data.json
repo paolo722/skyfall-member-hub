@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:30:39.400391+00:00",
+  "generated_at": "2026-12-27T06:00:39.482347+00:00",
   "members": [
     {
       "name": "Maura Germ\u00e1n Colin",
@@ -549,7 +549,7 @@
       "name": "Betelihem Asres",
       "email": "betelihemaskyfallai@gmail.com",
       "joined": "2026-08-11T05:34:49.725Z",
-      "days_in": 137,
+      "days_in": 138,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-27T05:30:24.201349+00:00",
+    "generated_at": "2026-12-27T06:00:23.971902+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297925.11,
     "gross_cad": 249020.9,
