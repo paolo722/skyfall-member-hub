@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-27T17:31:12.694637+00:00",
+  "generated_at": "2026-12-27T18:00:40.637806+00:00",
   "members": [
+    {
+      "name": "Madi Monty",
+      "email": "maddie.monty22@gmail.com",
+      "joined": "2026-12-27T17:52:38.003Z",
+      "days_in": 0,
+      "days_left_to_90": 90,
+      "graduated": false
+    },
     {
       "name": "Maura Germ\u00e1n Colin",
       "email": "maura.c0linn@gmail.com",
@@ -69,8 +77,8 @@
       "name": "Chelsea Stubbs",
       "email": "chelseaa405@gmail.com",
       "joined": "2026-12-05T17:58:00.111Z",
-      "days_in": 21,
-      "days_left_to_90": 69,
+      "days_in": 22,
+      "days_left_to_90": 68,
       "graduated": false
     },
     {
@@ -261,8 +269,8 @@
       "name": "Saryah Pittman",
       "email": "saryahpskyfallia@gmail.com",
       "joined": "2026-10-18T17:32:55.108Z",
-      "days_in": 69,
-      "days_left_to_90": 21,
+      "days_in": 70,
+      "days_left_to_90": 20,
       "graduated": false
     },
     {
@@ -477,7 +485,7 @@
       "name": "Makenzie Thompson",
       "email": "makenzietskyfallia@gmail.com",
       "joined": "2026-08-22T17:31:39.445Z",
-      "days_in": 126,
+      "days_in": 127,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -589,7 +597,7 @@
       "name": "Sophie Couture",
       "email": "couturesophie21@gmail.com",
       "joined": "2026-08-02T17:57:28.972Z",
-      "days_in": 146,
+      "days_in": 147,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -845,7 +853,7 @@
       "name": "Ella Smith",
       "email": "ellaanigh@gmail.com",
       "joined": "2026-06-20T17:43:33.386Z",
-      "days_in": 189,
+      "days_in": 190,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-27T17:30:56.542598+00:00",
+    "generated_at": "2026-12-27T18:00:24.499940+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297925.11,
     "gross_cad": 249020.9,
