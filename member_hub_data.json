@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:00:39.367372+00:00",
+  "generated_at": "2026-12-27T21:30:40.392936+00:00",
   "members": [
     {
       "name": "Madi Monty",
@@ -733,7 +733,7 @@
       "name": "Arianna Angel Gamboa",
       "email": "ariannaaaa4444@gmail.com",
       "joined": "2026-07-10T21:18:47.035Z",
-      "days_in": 169,
+      "days_in": 170,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -781,7 +781,7 @@
       "name": "Malayka Rouse",
       "email": "laykarouse@hotmail.com",
       "joined": "2026-07-03T21:01:29.485Z",
-      "days_in": 176,
+      "days_in": 177,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-27T21:00:24.435798+00:00",
+    "generated_at": "2026-12-27T21:30:24.655488+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 297925.11,
     "gross_cad": 249020.9,
