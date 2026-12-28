@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:30:49.738364+00:00",
+  "generated_at": "2026-12-28T23:00:37.568735+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -677,7 +677,7 @@
       "name": "Katy Salgado Ramirez",
       "email": "kramirezz1216@gmail.com",
       "joined": "2026-07-16T22:35:38.582Z",
-      "days_in": 164,
+      "days_in": 165,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -733,7 +733,7 @@
       "name": "Angeline Acevedo",
       "email": "angelineacevv@gmail.com",
       "joined": "2026-07-10T22:54:03.110Z",
-      "days_in": 170,
+      "days_in": 171,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-28T22:30:29.836914+00:00",
+    "generated_at": "2026-12-28T23:00:21.216250+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 298535.11,
     "gross_cad": 249020.9,
