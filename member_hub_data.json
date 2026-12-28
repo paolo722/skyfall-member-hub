@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-27T23:30:39.735936+00:00",
+  "generated_at": "2026-12-28T00:00:39.873965+00:00",
   "members": [
+    {
+      "name": "Brianna Hopkins",
+      "email": "jbmatthews1109@gmail.com",
+      "joined": "2026-12-27T23:48:33.696Z",
+      "days_in": 0,
+      "days_left_to_90": 90,
+      "graduated": false
+    },
     {
       "name": "Madi Monty",
       "email": "maddie.monty22@gmail.com",
@@ -773,7 +781,7 @@
       "name": "Navalth Wollnik",
       "email": "ngw304@gmail.com",
       "joined": "2026-07-07T00:00:21.021Z",
-      "days_in": 173,
+      "days_in": 174,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -805,7 +813,7 @@
       "name": "Dena Hindi",
       "email": "dena.hindi@gmail.com",
       "joined": "2026-06-30T23:58:55.608Z",
-      "days_in": 179,
+      "days_in": 180,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -813,7 +821,7 @@
       "name": "Laci Dryden",
       "email": "lmdryden03@gmail.com",
       "joined": "2026-06-29T23:32:59.310Z",
-      "days_in": 180,
+      "days_in": 181,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,15 +970,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-27T23:30:24.527766+00:00",
+    "generated_at": "2026-12-28T00:00:24.582858+00:00",
     "fx_cad_to_usd": 0.697,
-    "gross_usd": 297925.11,
+    "gross_usd": 298175.11,
     "gross_cad": 249020.9,
-    "fees_usd": 31570.03,
+    "fees_usd": 31578.4,
     "fees_cad": 9076.37,
     "refunds_usd": 13825.74,
     "refunds_cad": 8952.29,
-    "net_usd": 265201.08,
+    "net_usd": 265442.71,
     "net_cad": 232631.24,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -1013,19 +1021,19 @@
       },
       {
         "rail": "whop",
+        "currency": "USD",
+        "gross": 165308.26999999996,
+        "fees": 25130.130000000005,
+        "net": 140178.13999999998,
+        "refunds": 12671.74
+      },
+      {
+        "rail": "whop",
         "currency": "CAD",
         "gross": 19210.0,
         "fees": 636.7800000000002,
         "net": 18573.22000000001,
         "refunds": 1639.0
-      },
-      {
-        "rail": "whop",
-        "currency": "USD",
-        "gross": 165058.26999999996,
-        "fees": 25121.760000000006,
-        "net": 139936.50999999998,
-        "refunds": 12671.74
       }
     ],
     "blocked": [
