@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:28:09.720998+00:00",
+  "generated_at": "2026-12-28T09:22:43.750494+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -61,8 +61,8 @@
       "name": "Malenzie-Carol Spiller",
       "email": "makenziesskyfallia@gmail.com",
       "joined": "2026-12-10T09:04:10.588Z",
-      "days_in": 17,
-      "days_left_to_90": 73,
+      "days_in": 18,
+      "days_left_to_90": 72,
       "graduated": false
     },
     {
@@ -970,16 +970,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-28T05:24:37.121645+00:00",
+    "generated_at": "2026-12-28T08:45:02.494883+00:00",
     "fx_cad_to_usd": 0.697,
-    "gross_usd": 298175.11,
-    "gross_cad": 249020.9,
-    "fees_usd": 31578.4,
-    "fees_cad": 9076.37,
-    "refunds_usd": 13825.74,
+    "gross_usd": 213778.57,
+    "gross_cad": 248083.9,
+    "fees_usd": 14847.11,
+    "fees_cad": 9045.32,
+    "refunds_usd": 5165.74,
     "refunds_cad": 8952.29,
-    "net_usd": 265442.71,
-    "net_cad": 232631.24,
+    "net_usd": 197777.46,
+    "net_cad": 231725.29,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1022,17 +1022,17 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 165308.26999999996,
-        "fees": 25130.130000000005,
-        "net": 140178.13999999998,
-        "refunds": 12671.74
+        "gross": 80911.73,
+        "fees": 8398.839999999998,
+        "net": 72512.89,
+        "refunds": 4011.74
       },
       {
         "rail": "whop",
         "currency": "CAD",
-        "gross": 19210.0,
-        "fees": 636.7800000000002,
-        "net": 18573.22000000001,
+        "gross": 18273.0,
+        "fees": 605.7300000000001,
+        "net": 17667.270000000008,
         "refunds": 1639.0
       }
     ],
