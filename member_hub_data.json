@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:25:12.078135+00:00",
+  "generated_at": "2026-12-28T04:34:06.358223+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -213,8 +213,8 @@
       "name": "Eylen Acosta",
       "email": "eylenaskyfallia@gmail.com",
       "joined": "2026-11-08T04:30:11.200Z",
-      "days_in": 49,
-      "days_left_to_90": 41,
+      "days_in": 50,
+      "days_left_to_90": 40,
       "graduated": false
     },
     {
@@ -970,16 +970,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-28T04:14:34.047297+00:00",
+    "generated_at": "2026-12-28T04:33:51.691997+00:00",
     "fx_cad_to_usd": 0.697,
-    "gross_usd": 193150.11,
-    "gross_cad": 229268.93,
-    "fees_usd": 26175.84,
-    "fees_cad": 8094.32,
-    "refunds_usd": 13470.74,
+    "gross_usd": 298175.11,
+    "gross_cad": 249020.9,
+    "fees_usd": 31578.4,
+    "fees_cad": 9076.37,
+    "refunds_usd": 13825.74,
     "refunds_cad": 8952.29,
-    "net_usd": 166175.27,
-    "net_cad": 213861.32,
+    "net_usd": 265442.71,
+    "net_cad": 232631.24,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -987,6 +987,22 @@
     "b2b_note": "B2B division revenue (Stripe legacy account) \u2014 attributed to Gianpaolo + Yuchen combined, not individual rep commission.",
     "note": "Live pull direct from Stripe (SOP program account + B2B legacy account) and Whop, refreshed automatically every 6 hours. After processor fees and refunds, before operating costs (ad spend, payroll/commissions, rent, vendors). Shopify x3 and GoAffPro are not connected to this pull and are excluded.",
     "breakdown": [
+      {
+        "rail": "stripe_sop_program",
+        "currency": "USD",
+        "gross": 105025.0,
+        "fees": 5402.559999999998,
+        "net": 99267.44,
+        "refunds": 355.0
+      },
+      {
+        "rail": "stripe_sop_program",
+        "currency": "CAD",
+        "gross": 19751.97,
+        "fees": 982.0500000000002,
+        "net": 18769.919999999995,
+        "refunds": 0
+      },
       {
         "rail": "stripe_b2b_legacy",
         "currency": "CAD",
