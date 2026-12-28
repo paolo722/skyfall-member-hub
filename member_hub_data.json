@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:00:27.736196+00:00",
+  "generated_at": "2026-12-28T16:30:45.402865+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -269,8 +269,8 @@
       "name": "Hannah Henderson",
       "email": "hannahhenderson711@gmail.com",
       "joined": "2026-10-20T16:01:23.299Z",
-      "days_in": 68,
-      "days_left_to_90": 22,
+      "days_in": 69,
+      "days_left_to_90": 21,
       "graduated": false
     },
     {
@@ -301,8 +301,8 @@
       "name": "Larissa Leach",
       "email": "leachlarissa1@gmail.com",
       "joined": "2026-10-15T16:21:02.157Z",
-      "days_in": 73,
-      "days_left_to_90": 17,
+      "days_in": 74,
+      "days_left_to_90": 16,
       "graduated": false
     },
     {
@@ -485,7 +485,7 @@
       "name": "Maria Alonso",
       "email": "malonsotoa17@gmail.com",
       "joined": "2026-08-23T16:10:33.935Z",
-      "days_in": 126,
+      "days_in": 127,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -717,7 +717,7 @@
       "name": "Viktoria Nagy",
       "email": "n_carola@yahoo.com",
       "joined": "2026-07-14T16:27:15.225Z",
-      "days_in": 166,
+      "days_in": 167,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,15 +970,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-28T16:00:12.043019+00:00",
+    "generated_at": "2026-12-28T16:30:29.724733+00:00",
     "fx_cad_to_usd": 0.697,
-    "gross_usd": 298175.11,
+    "gross_usd": 298535.11,
     "gross_cad": 249020.9,
-    "fees_usd": 31578.4,
+    "fees_usd": 31589.14,
     "fees_cad": 9076.37,
     "refunds_usd": 13825.74,
     "refunds_cad": 8952.29,
-    "net_usd": 265442.71,
+    "net_usd": 265791.97,
     "net_cad": 232631.24,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -990,9 +990,9 @@
       {
         "rail": "stripe_sop_program",
         "currency": "USD",
-        "gross": 105025.0,
-        "fees": 5402.559999999998,
-        "net": 99267.44,
+        "gross": 105385.0,
+        "fees": 5413.299999999998,
+        "net": 99616.70000000001,
         "refunds": 355.0
       },
       {
