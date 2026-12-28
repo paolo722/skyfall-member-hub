@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:24:52.326514+00:00",
+  "generated_at": "2026-12-28T08:28:09.720998+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -77,8 +77,8 @@
       "name": "Naviah Morris",
       "email": "naviahmskyfallia@gmail.com",
       "joined": "2026-12-08T07:08:58.888Z",
-      "days_in": 19,
-      "days_left_to_90": 71,
+      "days_in": 20,
+      "days_left_to_90": 70,
       "graduated": false
     },
     {
@@ -101,8 +101,8 @@
       "name": "Alejandra Alvarez Pagan",
       "email": "alejandraaskyfallia@gmail.com",
       "joined": "2026-12-01T07:41:05.675Z",
-      "days_in": 26,
-      "days_left_to_90": 64,
+      "days_in": 27,
+      "days_left_to_90": 63,
       "graduated": false
     },
     {
@@ -565,7 +565,7 @@
       "name": "Betelihem Asres",
       "email": "betelihemaskyfallai@gmail.com",
       "joined": "2026-08-11T05:34:49.725Z",
-      "days_in": 138,
+      "days_in": 139,
       "days_left_to_90": 0,
       "graduated": true
     },
