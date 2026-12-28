@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:00:39.873965+00:00",
+  "generated_at": "2026-12-28T00:31:53.205897+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -453,7 +453,7 @@
       "name": "Alexandra Davis",
       "email": "davisalexandra27@gmail.com",
       "joined": "2026-08-26T00:26:42.661Z",
-      "days_in": 123,
+      "days_in": 124,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -749,7 +749,7 @@
       "name": "Kathryn Brees",
       "email": "kathryn.c.brees@gmail.com",
       "joined": "2026-07-10T00:29:31.533Z",
-      "days_in": 170,
+      "days_in": 171,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,16 +970,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-28T00:00:24.582858+00:00",
+    "generated_at": "2026-12-28T00:30:01.906314+00:00",
     "fx_cad_to_usd": 0.697,
-    "gross_usd": 298175.11,
-    "gross_cad": 249020.9,
-    "fees_usd": 31578.4,
-    "fees_cad": 9076.37,
-    "refunds_usd": 13825.74,
+    "gross_usd": 201696.81,
+    "gross_cad": 245879.9,
+    "fees_usd": 12798.71,
+    "fees_cad": 8970.46,
+    "refunds_usd": 3165.74,
     "refunds_cad": 8952.29,
-    "net_usd": 265442.71,
-    "net_cad": 232631.24,
+    "net_usd": 187744.1,
+    "net_cad": 229596.15,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1022,17 +1022,17 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 165308.26999999996,
-        "fees": 25130.130000000005,
-        "net": 140178.13999999998,
-        "refunds": 12671.74
+        "gross": 68829.97,
+        "fees": 6350.439999999999,
+        "net": 62479.52999999999,
+        "refunds": 2011.74
       },
       {
         "rail": "whop",
         "currency": "CAD",
-        "gross": 19210.0,
-        "fees": 636.7800000000002,
-        "net": 18573.22000000001,
+        "gross": 16069.0,
+        "fees": 530.8700000000002,
+        "net": 15538.130000000003,
         "refunds": 1639.0
       }
     ],
