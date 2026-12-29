@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:16:24.659623+00:00",
+  "generated_at": "2026-12-29T05:13:24.722255+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -29,8 +29,8 @@
       "name": "Brooklyn Vann",
       "email": "bnvann06@gmail.com",
       "joined": "2026-12-17T05:11:01.799Z",
-      "days_in": 11,
-      "days_left_to_90": 79,
+      "days_in": 12,
+      "days_left_to_90": 78,
       "graduated": false
     },
     {
@@ -213,8 +213,8 @@
       "name": "Eylen Acosta",
       "email": "eylenaskyfallia@gmail.com",
       "joined": "2026-11-08T04:30:11.200Z",
-      "days_in": 50,
-      "days_left_to_90": 40,
+      "days_in": 51,
+      "days_left_to_90": 39,
       "graduated": false
     },
     {
@@ -725,7 +725,7 @@
       "name": "Vivianna Villegas",
       "email": "villegasvivianna6@gmail.com",
       "joined": "2026-07-12T04:24:26.706Z",
-      "days_in": 169,
+      "days_in": 170,
       "days_left_to_90": 0,
       "graduated": true
     },
