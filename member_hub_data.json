@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:00:36.672415+00:00",
+  "generated_at": "2026-12-29T02:30:37.554057+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -421,7 +421,7 @@
       "name": "Ava Rains",
       "email": "avarskyfallia@gmail.com",
       "joined": "2026-09-09T02:29:57.130Z",
-      "days_in": 110,
+      "days_in": 111,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -557,7 +557,7 @@
       "name": "Lina Map",
       "email": "linamap25@gmail.com",
       "joined": "2026-08-12T02:18:22.486Z",
-      "days_in": 138,
+      "days_in": 139,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -701,7 +701,7 @@
       "name": "Neetika Thapa",
       "email": "neetika.thapa2@gmail.com",
       "joined": "2026-07-16T02:29:06.728Z",
-      "days_in": 165,
+      "days_in": 166,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-29T02:00:21.199160+00:00",
+    "generated_at": "2026-12-29T02:30:21.343523+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 298535.11,
     "gross_cad": 249020.9,
