@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:31:13.528838+00:00",
+  "generated_at": "2026-12-29T22:01:14.076297+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -117,8 +117,8 @@
       "name": "Lauren Watson",
       "email": "18laurenwatson@gmail.com",
       "joined": "2026-11-23T21:57:11.900Z",
-      "days_in": 35,
-      "days_left_to_90": 55,
+      "days_in": 36,
+      "days_left_to_90": 54,
       "graduated": false
     },
     {
@@ -325,16 +325,16 @@
       "name": "Thalia Aguayo",
       "email": "thaliaaguayo956@gmail.com",
       "joined": "2026-10-10T21:37:00.430Z",
-      "days_in": 79,
-      "days_left_to_90": 11,
+      "days_in": 80,
+      "days_left_to_90": 10,
       "graduated": false
     },
     {
       "name": "Annie Allen",
       "email": "anniekay911@gmail.com",
       "joined": "2026-10-08T21:56:25.309Z",
-      "days_in": 81,
-      "days_left_to_90": 9,
+      "days_in": 82,
+      "days_left_to_90": 8,
       "graduated": false
     },
     {
@@ -517,7 +517,7 @@
       "name": "Nana Ibrahim",
       "email": "nanaiskyfallia@gmail.com",
       "joined": "2026-08-16T21:59:56.463Z",
-      "days_in": 134,
+      "days_in": 135,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -621,7 +621,7 @@
       "name": "Jazlynn Bulock",
       "email": "jazlynn.emani@icloud.com",
       "joined": "2026-07-30T21:42:20.564Z",
-      "days_in": 151,
+      "days_in": 152,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -829,7 +829,7 @@
       "name": "Vanessa Nguyen",
       "email": "vanessa.nguyyen@gmail.com",
       "joined": "2026-06-29T21:40:59.514Z",
-      "days_in": 182,
+      "days_in": 183,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -917,7 +917,7 @@
       "name": "Mia Rose",
       "email": "halo143101@gmail.com",
       "joined": "2026-06-10T21:52:33.746Z",
-      "days_in": 201,
+      "days_in": 202,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,16 +970,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-29T21:30:58.004732+00:00",
+    "generated_at": "2026-12-29T22:00:58.725063+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 298668.11,
-    "gross_cad": 249149.9,
+    "gross_cad": 252149.9,
     "fees_usd": 31593.77,
-    "fees_cad": 9081.0,
+    "fees_cad": 9162.5,
     "refunds_usd": 13825.74,
     "refunds_cad": 8952.29,
     "net_usd": 265920.34,
-    "net_cad": 232755.61,
+    "net_cad": 235674.11,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1022,9 +1022,9 @@
       {
         "rail": "whop",
         "currency": "CAD",
-        "gross": 19339.0,
-        "fees": 641.4100000000003,
-        "net": 18697.590000000007,
+        "gross": 22339.0,
+        "fees": 722.9100000000003,
+        "net": 21616.090000000007,
         "refunds": 1639.0
       },
       {
