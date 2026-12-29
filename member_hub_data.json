@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:01:25.870510+00:00",
+  "generated_at": "2026-12-29T23:31:18.125627+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -573,7 +573,7 @@
       "name": "Victoria Lapierre",
       "email": "vlapierre3940@gmail.com",
       "joined": "2026-08-08T23:12:09.712Z",
-      "days_in": 142,
+      "days_in": 143,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -893,7 +893,7 @@
       "name": "Lindsay To",
       "email": "lindsaytong4@gmail.com",
       "joined": "2026-06-17T23:07:17.461Z",
-      "days_in": 194,
+      "days_in": 195,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-29T23:01:09.186140+00:00",
+    "generated_at": "2026-12-29T23:31:01.210351+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 298668.11,
     "gross_cad": 252149.9,
