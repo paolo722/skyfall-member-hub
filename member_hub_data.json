@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T23:30:36.296821+00:00",
+  "generated_at": "2026-12-29T00:00:38.099537+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
       "email": "jbmatthews1109@gmail.com",
       "joined": "2026-12-27T23:48:33.696Z",
-      "days_in": 0,
-      "days_left_to_90": 90,
+      "days_in": 1,
+      "days_left_to_90": 89,
       "graduated": false
     },
     {
@@ -781,7 +781,7 @@
       "name": "Navalth Wollnik",
       "email": "ngw304@gmail.com",
       "joined": "2026-07-07T00:00:21.021Z",
-      "days_in": 174,
+      "days_in": 175,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -813,7 +813,7 @@
       "name": "Dena Hindi",
       "email": "dena.hindi@gmail.com",
       "joined": "2026-06-30T23:58:55.608Z",
-      "days_in": 180,
+      "days_in": 181,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -821,7 +821,7 @@
       "name": "Laci Dryden",
       "email": "lmdryden03@gmail.com",
       "joined": "2026-06-29T23:32:59.310Z",
-      "days_in": 181,
+      "days_in": 182,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-28T23:30:21.339268+00:00",
+    "generated_at": "2026-12-29T00:00:21.250741+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 298535.11,
     "gross_cad": 249020.9,
