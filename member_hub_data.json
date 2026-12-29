@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:13:24.722255+00:00",
+  "generated_at": "2026-12-29T05:52:01.602518+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -565,7 +565,7 @@
       "name": "Betelihem Asres",
       "email": "betelihemaskyfallai@gmail.com",
       "joined": "2026-08-11T05:34:49.725Z",
-      "days_in": 139,
+      "days_in": 140,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-29T04:16:06.264075+00:00",
+    "generated_at": "2026-12-29T05:51:44.567618+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 298535.11,
     "gross_cad": 249020.9,
