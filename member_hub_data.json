@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:42:42.772412+00:00",
+  "generated_at": "2026-12-29T18:01:14.424950+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -13,8 +13,8 @@
       "name": "Madi Monty",
       "email": "maddie.monty22@gmail.com",
       "joined": "2026-12-27T17:52:38.003Z",
-      "days_in": 1,
-      "days_left_to_90": 89,
+      "days_in": 2,
+      "days_left_to_90": 88,
       "graduated": false
     },
     {
@@ -85,8 +85,8 @@
       "name": "Chelsea Stubbs",
       "email": "chelseaa405@gmail.com",
       "joined": "2026-12-05T17:58:00.111Z",
-      "days_in": 23,
-      "days_left_to_90": 67,
+      "days_in": 24,
+      "days_left_to_90": 66,
       "graduated": false
     },
     {
@@ -605,7 +605,7 @@
       "name": "Sophie Couture",
       "email": "couturesophie21@gmail.com",
       "joined": "2026-08-02T17:57:28.972Z",
-      "days_in": 148,
+      "days_in": 149,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -861,7 +861,7 @@
       "name": "Ella Smith",
       "email": "ellaanigh@gmail.com",
       "joined": "2026-06-20T17:43:33.386Z",
-      "days_in": 191,
+      "days_in": 192,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-29T17:42:21.785875+00:00",
+    "generated_at": "2026-12-29T18:00:58.038236+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 298668.11,
     "gross_cad": 249020.9,
