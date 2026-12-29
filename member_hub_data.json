@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:04:32.318274+00:00",
+  "generated_at": "2026-12-29T09:14:08.174580+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -61,8 +61,8 @@
       "name": "Malenzie-Carol Spiller",
       "email": "makenziesskyfallia@gmail.com",
       "joined": "2026-12-10T09:04:10.588Z",
-      "days_in": 18,
-      "days_left_to_90": 72,
+      "days_in": 19,
+      "days_left_to_90": 71,
       "graduated": false
     },
     {
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-29T05:51:44.567618+00:00",
+    "generated_at": "2026-12-29T09:13:52.617868+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 298535.11,
     "gross_cad": 249020.9,
