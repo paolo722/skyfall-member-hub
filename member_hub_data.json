@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:31:13.646182+00:00",
+  "generated_at": "2026-12-29T21:01:14.703947+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -53,8 +53,8 @@
       "name": "Gordana Davcheva",
       "email": "gdavcheva5@gmail.com",
       "joined": "2026-12-10T20:45:10.514Z",
-      "days_in": 18,
-      "days_left_to_90": 72,
+      "days_in": 19,
+      "days_left_to_90": 71,
       "graduated": false
     },
     {
@@ -69,8 +69,8 @@
       "name": "Trinitee Roberson",
       "email": "triniteerskyfallia@gmail.com",
       "joined": "2026-12-09T20:53:05.139Z",
-      "days_in": 19,
-      "days_left_to_90": 71,
+      "days_in": 20,
+      "days_left_to_90": 70,
       "graduated": false
     },
     {
@@ -157,8 +157,8 @@
       "name": "Dayanna Martinez",
       "email": "dayannamartinez0406@gmail.com",
       "joined": "2026-11-14T20:41:33.732Z",
-      "days_in": 44,
-      "days_left_to_90": 46,
+      "days_in": 45,
+      "days_left_to_90": 45,
       "graduated": false
     },
     {
@@ -629,7 +629,7 @@
       "name": "Janine Ordaz",
       "email": "jkordazskyfallia@gmail.com",
       "joined": "2026-07-30T20:44:06.681Z",
-      "days_in": 151,
+      "days_in": 152,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -685,7 +685,7 @@
       "name": "Jocelyn Bernal",
       "email": "jbernalll@yahoo.com",
       "joined": "2026-07-16T20:35:19.989Z",
-      "days_in": 165,
+      "days_in": 166,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-29T20:30:58.189254+00:00",
+    "generated_at": "2026-12-29T21:00:58.308455+00:00",
     "fx_cad_to_usd": 0.697,
     "gross_usd": 298668.11,
     "gross_cad": 249149.9,
