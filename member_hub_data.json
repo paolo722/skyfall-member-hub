@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:30:28.341606+00:00",
+  "generated_at": "2026-12-30T04:00:33.674162+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -21,8 +21,8 @@
       "name": "Maura Germ\u00e1n Colin",
       "email": "maura.c0linn@gmail.com",
       "joined": "2026-12-18T03:53:46.555Z",
-      "days_in": 11,
-      "days_left_to_90": 79,
+      "days_in": 12,
+      "days_left_to_90": 78,
       "graduated": false
     },
     {
@@ -245,8 +245,8 @@
       "name": "MaKayla McKerchar",
       "email": "makaylamckerchar@hotmail.com",
       "joined": "2026-10-29T03:53:54.406Z",
-      "days_in": 61,
-      "days_left_to_90": 29,
+      "days_in": 62,
+      "days_left_to_90": 28,
       "graduated": false
     },
     {
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-30T03:30:13.373736+00:00",
+    "generated_at": "2026-12-30T04:00:13.213247+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 298668.11,
     "gross_cad": 252149.9,
