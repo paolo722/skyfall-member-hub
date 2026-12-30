@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:00:36.178744+00:00",
+  "generated_at": "2026-12-30T14:36:32.509654+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -15,14 +15,6 @@
       "joined": "2026-12-27T17:52:38.003Z",
       "days_in": 2,
       "days_left_to_90": 88,
-      "graduated": false
-    },
-    {
-      "name": "Maura Germ\u00e1n Colin",
-      "email": "maura.c0linn@gmail.com",
-      "joined": "2026-12-18T03:53:46.555Z",
-      "days_in": 12,
-      "days_left_to_90": 78,
       "graduated": false
     },
     {
@@ -229,8 +221,8 @@
       "name": "Casandra Taft",
       "email": "taftcasandra@gmail.com",
       "joined": "2026-11-06T14:11:29.669Z",
-      "days_in": 53,
-      "days_left_to_90": 37,
+      "days_in": 54,
+      "days_left_to_90": 36,
       "graduated": false
     },
     {
@@ -341,8 +333,8 @@
       "name": "Lola Patton",
       "email": "lolapatton007@gmail.com",
       "joined": "2026-10-07T14:31:34.046Z",
-      "days_in": 83,
-      "days_left_to_90": 7,
+      "days_in": 84,
+      "days_left_to_90": 6,
       "graduated": false
     },
     {
@@ -381,7 +373,7 @@
       "name": "CHRISTINA SANCHEZ",
       "email": "christinasellsny@gmail.com",
       "joined": "2026-09-28T14:04:24.667Z",
-      "days_in": 92,
+      "days_in": 93,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -445,7 +437,7 @@
       "name": "Vanessa Nguyen",
       "email": "vanessanskyfallia@gmail.com",
       "joined": "2026-09-01T13:49:37.493Z",
-      "days_in": 119,
+      "days_in": 120,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -661,7 +653,7 @@
       "name": "Larissa Leach",
       "email": "larissaleach03@gmail.com",
       "joined": "2026-07-21T14:34:02.238Z",
-      "days_in": 161,
+      "days_in": 162,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -909,7 +901,7 @@
       "name": "Massimo Alessio Nicolo",
       "email": "massimo.nicolo88@gmail.com",
       "joined": "2026-06-14T14:11:29.716Z",
-      "days_in": 198,
+      "days_in": 199,
       "days_left_to_90": 0,
       "graduated": true
     },
