@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:00:35.505511+00:00",
+  "generated_at": "2026-12-30T11:30:28.333211+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-30T11:00:14.599944+00:00",
+    "generated_at": "2026-12-30T11:30:13.293298+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 298668.11,
     "gross_cad": 252599.9,
