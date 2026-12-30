@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:00:34.898694+00:00",
+  "generated_at": "2026-12-30T07:30:28.859649+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -77,8 +77,8 @@
       "name": "Naviah Morris",
       "email": "naviahmskyfallia@gmail.com",
       "joined": "2026-12-08T07:08:58.888Z",
-      "days_in": 21,
-      "days_left_to_90": 69,
+      "days_in": 22,
+      "days_left_to_90": 68,
       "graduated": false
     },
     {
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-30T07:00:13.323742+00:00",
+    "generated_at": "2026-12-30T07:30:13.095248+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 298668.11,
     "gross_cad": 252599.9,
