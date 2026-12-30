@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:00:34.360986+00:00",
+  "generated_at": "2026-12-30T12:30:29.665564+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -925,7 +925,7 @@
       "name": "Amika Judnarain",
       "email": "amikajudnarain57@gmail.com",
       "joined": "2026-06-10T12:23:54.048Z",
-      "days_in": 202,
+      "days_in": 203,
       "days_left_to_90": 0,
       "graduated": true
     }
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-30T12:00:13.421532+00:00",
+    "generated_at": "2026-12-30T12:30:13.708730+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 298668.11,
     "gross_cad": 252599.9,
