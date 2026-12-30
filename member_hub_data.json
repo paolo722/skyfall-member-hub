@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:36:32.509654+00:00",
+  "generated_at": "2026-12-30T15:00:21.512841+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -629,7 +629,7 @@
       "name": "Rochelle Hart",
       "email": "hrochelle839@gmail.com",
       "joined": "2026-07-27T14:37:33.888Z",
-      "days_in": 155,
+      "days_in": 156,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,15 +962,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-30T13:00:13.674269+00:00",
+    "generated_at": "2026-12-30T15:00:06.209719+00:00",
     "fx_cad_to_usd": 0.695,
-    "gross_usd": 298668.11,
+    "gross_usd": 301568.11,
     "gross_cad": 252599.9,
-    "fees_usd": 31593.77,
+    "fees_usd": 31672.44,
     "fees_cad": 9177.4,
     "refunds_usd": 13825.74,
     "refunds_cad": 8952.29,
-    "net_usd": 265920.34,
+    "net_usd": 268741.67,
     "net_cad": 236109.21,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -1013,19 +1013,19 @@
       },
       {
         "rail": "whop",
+        "currency": "USD",
+        "gross": 168341.26999999996,
+        "fees": 25213.430000000004,
+        "net": 143127.84,
+        "refunds": 12671.74
+      },
+      {
+        "rail": "whop",
         "currency": "CAD",
         "gross": 22789.0,
         "fees": 737.8100000000004,
         "net": 22051.19000000001,
         "refunds": 1639.0
-      },
-      {
-        "rail": "whop",
-        "currency": "USD",
-        "gross": 165441.26999999996,
-        "fees": 25134.760000000006,
-        "net": 140306.50999999998,
-        "refunds": 12671.74
       }
     ],
     "blocked": [
