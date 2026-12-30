@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:00:33.574973+00:00",
+  "generated_at": "2026-12-30T05:30:28.848666+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -29,8 +29,8 @@
       "name": "Brooklyn Vann",
       "email": "bnvann06@gmail.com",
       "joined": "2026-12-17T05:11:01.799Z",
-      "days_in": 12,
-      "days_left_to_90": 78,
+      "days_in": 13,
+      "days_left_to_90": 77,
       "graduated": false
     },
     {
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-30T05:00:13.344863+00:00",
+    "generated_at": "2026-12-30T05:30:13.234356+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 298668.11,
     "gross_cad": 252149.9,
