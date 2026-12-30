@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:30:29.105546+00:00",
+  "generated_at": "2026-12-30T10:00:33.760926+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -285,8 +285,8 @@
       "name": "Kate Bosco",
       "email": "katebskyfallia@gmail.com",
       "joined": "2026-10-18T09:59:24.841Z",
-      "days_in": 72,
-      "days_left_to_90": 18,
+      "days_in": 73,
+      "days_left_to_90": 17,
       "graduated": false
     },
     {
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-30T09:30:13.455312+00:00",
+    "generated_at": "2026-12-30T10:00:13.387293+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 298668.11,
     "gross_cad": 252599.9,
