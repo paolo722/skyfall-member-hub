@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:00:52.892043+00:00",
+  "generated_at": "2026-12-30T22:30:53.506959+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -141,8 +141,8 @@
       "name": "Anna Bevza",
       "email": "annab070707@gmail.com",
       "joined": "2026-11-16T22:07:48.625Z",
-      "days_in": 43,
-      "days_left_to_90": 47,
+      "days_in": 44,
+      "days_left_to_90": 46,
       "graduated": false
     },
     {
@@ -189,8 +189,8 @@
       "name": "Dela Deba",
       "email": "deladskyfallia@gmail.com",
       "joined": "2026-11-10T22:21:58.867Z",
-      "days_in": 49,
-      "days_left_to_90": 41,
+      "days_in": 50,
+      "days_left_to_90": 40,
       "graduated": false
     },
     {
@@ -253,8 +253,8 @@
       "name": "Katherine Mercedes",
       "email": "katherinemercedes5@gmail.com",
       "joined": "2026-10-21T22:29:04.737Z",
-      "days_in": 69,
-      "days_left_to_90": 21,
+      "days_in": 70,
+      "days_left_to_90": 20,
       "graduated": false
     },
     {
@@ -285,8 +285,8 @@
       "name": "Elsie Maina",
       "email": "elsie.maina19@gmail.com",
       "joined": "2026-10-16T22:17:04.841Z",
-      "days_in": 74,
-      "days_left_to_90": 16,
+      "days_in": 75,
+      "days_left_to_90": 15,
       "graduated": false
     },
     {
@@ -885,7 +885,7 @@
       "name": "Catalina Villalba-Gallego",
       "email": "catalinagallego6800@gmail.com",
       "joined": "2026-06-16T22:24:52.627Z",
-      "days_in": 196,
+      "days_in": 197,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-30T22:00:36.472935+00:00",
+    "generated_at": "2026-12-30T22:30:36.684897+00:00",
     "fx_cad_to_usd": 0.695,
     "gross_usd": 301568.11,
     "gross_cad": 252599.9,
