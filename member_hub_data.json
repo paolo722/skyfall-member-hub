@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:00:58.479563+00:00",
+  "generated_at": "2026-12-31T00:30:58.922379+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -733,7 +733,7 @@
       "name": "Kathryn Brees",
       "email": "kathryn.c.brees@gmail.com",
       "joined": "2026-07-10T00:29:31.533Z",
-      "days_in": 173,
+      "days_in": 174,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,8 +954,8 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-31T00:00:42.649773+00:00",
-    "fx_cad_to_usd": 0.695,
+    "generated_at": "2026-12-31T00:30:42.865187+00:00",
+    "fx_cad_to_usd": 0.694,
     "gross_usd": 301568.11,
     "gross_cad": 252599.9,
     "fees_usd": 31672.44,
