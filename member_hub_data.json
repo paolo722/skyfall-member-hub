@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:17:52.393780+00:00",
+  "generated_at": "2026-12-31T06:31:38.722568+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -21,8 +21,8 @@
       "name": "Brooklyn Vann",
       "email": "bnvann06@gmail.com",
       "joined": "2026-12-17T05:11:01.799Z",
-      "days_in": 13,
-      "days_left_to_90": 77,
+      "days_in": 14,
+      "days_left_to_90": 76,
       "graduated": false
     },
     {
@@ -205,8 +205,8 @@
       "name": "Eylen Acosta",
       "email": "eylenaskyfallia@gmail.com",
       "joined": "2026-11-08T04:30:11.200Z",
-      "days_in": 52,
-      "days_left_to_90": 38,
+      "days_in": 53,
+      "days_left_to_90": 37,
       "graduated": false
     },
     {
@@ -549,7 +549,7 @@
       "name": "Betelihem Asres",
       "email": "betelihemaskyfallai@gmail.com",
       "joined": "2026-08-11T05:34:49.725Z",
-      "days_in": 141,
+      "days_in": 142,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -709,7 +709,7 @@
       "name": "Vivianna Villegas",
       "email": "villegasvivianna6@gmail.com",
       "joined": "2026-07-12T04:24:26.706Z",
-      "days_in": 171,
+      "days_in": 172,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-31T04:17:33.420047+00:00",
+    "generated_at": "2026-12-31T06:31:19.884118+00:00",
     "fx_cad_to_usd": 0.694,
     "gross_usd": 301568.11,
     "gross_cad": 252599.9,
