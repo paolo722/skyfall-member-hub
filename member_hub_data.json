@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:42:34.824551+00:00",
+  "generated_at": "2026-12-31T23:02:45.254874+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
@@ -725,7 +725,7 @@
       "name": "Angeline Acevedo",
       "email": "angelineacevv@gmail.com",
       "joined": "2026-07-10T22:54:03.110Z",
-      "days_in": 173,
+      "days_in": 174,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-31T22:42:13.774305+00:00",
+    "generated_at": "2026-12-31T23:02:27.009755+00:00",
     "fx_cad_to_usd": 0.694,
     "gross_usd": 302926.11,
     "gross_cad": 252599.9,
