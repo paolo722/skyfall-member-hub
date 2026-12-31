@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:33:26.772571+00:00",
+  "generated_at": "2026-12-31T12:43:03.346864+00:00",
   "members": [
     {
       "name": "Brianna Hopkins",
@@ -533,7 +533,7 @@
       "name": "Edwina Giadyu",
       "email": "edwinabestman1994@gmail.com",
       "joined": "2026-08-12T12:33:24.157Z",
-      "days_in": 140,
+      "days_in": 141,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -909,7 +909,7 @@
       "name": "Amika Judnarain",
       "email": "amikajudnarain57@gmail.com",
       "joined": "2026-06-10T12:23:54.048Z",
-      "days_in": 203,
+      "days_in": 204,
       "days_left_to_90": 0,
       "graduated": true
     }
@@ -954,7 +954,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2026-12-31T09:09:39.909896+00:00",
+    "generated_at": "2026-12-31T12:42:45.074109+00:00",
     "fx_cad_to_usd": 0.694,
     "gross_usd": 301568.11,
     "gross_cad": 252599.9,
