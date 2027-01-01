@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:07:21.762178+00:00",
+  "generated_at": "2027-01-01T05:08:50.434648+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
@@ -213,8 +213,8 @@
       "name": "Eylen Acosta",
       "email": "eylenaskyfallia@gmail.com",
       "joined": "2026-11-08T04:30:11.200Z",
-      "days_in": 53,
-      "days_left_to_90": 37,
+      "days_in": 54,
+      "days_left_to_90": 36,
       "graduated": false
     },
     {
@@ -717,7 +717,7 @@
       "name": "Vivianna Villegas",
       "email": "villegasvivianna6@gmail.com",
       "joined": "2026-07-12T04:24:26.706Z",
-      "days_in": 172,
+      "days_in": 173,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,16 +962,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-01T03:06:41.542188+00:00",
-    "fx_cad_to_usd": 0.692,
-    "gross_usd": 182070.95,
-    "gross_cad": 243358.9,
-    "fees_usd": 11598.59,
-    "fees_cad": 8868.13,
-    "refunds_usd": 1479.0,
+    "generated_at": "2027-01-01T05:08:35.814916+00:00",
+    "fx_cad_to_usd": 0.7,
+    "gross_usd": 302926.11,
+    "gross_cad": 252599.9,
+    "fees_usd": 31723.43,
+    "fees_cad": 9177.4,
+    "refunds_usd": 13825.74,
     "refunds_cad": 8952.29,
-    "net_usd": 169318.36,
-    "net_cad": 227177.48,
+    "net_usd": 270048.68,
+    "net_cad": 236109.21,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1014,17 +1014,17 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 48844.11,
-        "fees": 5139.580000000002,
-        "net": 43704.530000000006,
-        "refunds": 325.0
+        "gross": 169699.26999999996,
+        "fees": 25264.420000000006,
+        "net": 144434.84999999998,
+        "refunds": 12671.74
       },
       {
         "rail": "whop",
         "currency": "CAD",
-        "gross": 13548.0,
-        "fees": 428.54000000000013,
-        "net": 13119.460000000001,
+        "gross": 22789.0,
+        "fees": 737.8100000000004,
+        "net": 22051.19000000001,
         "refunds": 1639.0
       }
     ],
