@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:04:01.729732+00:00",
+  "generated_at": "2027-01-01T11:35:30.331308+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-01T11:03:45.631480+00:00",
+    "generated_at": "2027-01-01T11:35:14.957807+00:00",
     "fx_cad_to_usd": 0.692,
     "gross_usd": 302926.11,
     "gross_cad": 252599.9,
