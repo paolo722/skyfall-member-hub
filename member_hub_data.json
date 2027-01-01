@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T17:33:00.988277+00:00",
+  "generated_at": "2027-01-01T18:11:30.004033+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
       "email": "alessiaverrelli00@gmail.com",
       "joined": "2026-12-31T18:11:05.825Z",
-      "days_in": 0,
-      "days_left_to_90": 90,
+      "days_in": 1,
+      "days_left_to_90": 89,
       "graduated": false
     },
     {
@@ -21,8 +21,8 @@
       "name": "Madi Monty",
       "email": "maddie.monty22@gmail.com",
       "joined": "2026-12-27T17:52:38.003Z",
-      "days_in": 4,
-      "days_left_to_90": 86,
+      "days_in": 5,
+      "days_left_to_90": 85,
       "graduated": false
     },
     {
@@ -85,8 +85,8 @@
       "name": "Chelsea Stubbs",
       "email": "chelseaa405@gmail.com",
       "joined": "2026-12-05T17:58:00.111Z",
-      "days_in": 26,
-      "days_left_to_90": 64,
+      "days_in": 27,
+      "days_left_to_90": 63,
       "graduated": false
     },
     {
@@ -597,7 +597,7 @@
       "name": "Sophie Couture",
       "email": "couturesophie21@gmail.com",
       "joined": "2026-08-02T17:57:28.972Z",
-      "days_in": 151,
+      "days_in": 152,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -853,7 +853,7 @@
       "name": "Ella Smith",
       "email": "ellaanigh@gmail.com",
       "joined": "2026-06-20T17:43:33.386Z",
-      "days_in": 194,
+      "days_in": 195,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-01T17:30:16.549580+00:00",
+    "generated_at": "2027-01-01T18:08:52.049247+00:00",
     "fx_cad_to_usd": 0.692,
     "gross_usd": 302926.11,
     "gross_cad": 252599.9,
