@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:03:42.948803+00:00",
+  "generated_at": "2027-01-01T01:04:39.413143+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
@@ -357,15 +357,15 @@
       "name": "Camila Rufino",
       "email": "rufinoscamila562@gmail.com",
       "joined": "2026-10-03T00:54:36.627Z",
-      "days_in": 89,
-      "days_left_to_90": 1,
-      "graduated": false
+      "days_in": 90,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
       "name": "Juliette Lachance",
       "email": "juliettelachance24@gmail.com",
       "joined": "2026-10-02T00:57:35.391Z",
-      "days_in": 90,
+      "days_in": 91,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -405,7 +405,7 @@
       "name": "Taylor Meredith",
       "email": "taylormskyfallia@gmail.com",
       "joined": "2026-09-10T00:57:45.460Z",
-      "days_in": 112,
+      "days_in": 113,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -573,7 +573,7 @@
       "name": "Margot Courtoglous",
       "email": "margotc26@icloud.com",
       "joined": "2026-08-08T00:33:37.638Z",
-      "days_in": 145,
+      "days_in": 146,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -741,7 +741,7 @@
       "name": "Kathryn Brees",
       "email": "kathryn.c.brees@gmail.com",
       "joined": "2026-07-10T00:29:31.533Z",
-      "days_in": 174,
+      "days_in": 175,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -837,7 +837,7 @@
       "name": "Andrea Handy-Rubio",
       "email": "andreahandyrubio@gmail.com",
       "joined": "2026-06-25T00:35:28.055Z",
-      "days_in": 189,
+      "days_in": 190,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-01T00:03:24.098746+00:00",
+    "generated_at": "2027-01-01T01:04:21.284413+00:00",
     "fx_cad_to_usd": 0.692,
     "gross_usd": 302926.11,
     "gross_cad": 252599.9,
