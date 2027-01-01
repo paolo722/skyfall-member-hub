@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:35:30.331308+00:00",
+  "generated_at": "2027-01-01T12:22:00.620138+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
@@ -962,16 +962,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-01T11:35:14.957807+00:00",
+    "generated_at": "2027-01-01T12:05:38.958149+00:00",
     "fx_cad_to_usd": 0.692,
-    "gross_usd": 302926.11,
-    "gross_cad": 252599.9,
-    "fees_usd": 31723.43,
-    "fees_cad": 9177.4,
-    "refunds_usd": 13825.74,
-    "refunds_cad": 8952.29,
-    "net_usd": 270048.68,
-    "net_cad": 236109.21,
+    "gross_usd": 161217.22,
+    "gross_cad": 240876.9,
+    "fees_usd": 9535.26,
+    "fees_cad": 8783.39,
+    "refunds_usd": 1479.0,
+    "refunds_cad": 7553.29,
+    "net_usd": 150527.96,
+    "net_cad": 224780.22,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1014,18 +1014,18 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 169699.26999999996,
-        "fees": 25264.420000000006,
-        "net": 144434.84999999998,
-        "refunds": 12671.74
+        "gross": 27990.380000000005,
+        "fees": 3076.2500000000005,
+        "net": 24914.129999999997,
+        "refunds": 325.0
       },
       {
         "rail": "whop",
         "currency": "CAD",
-        "gross": 22789.0,
-        "fees": 737.8100000000004,
-        "net": 22051.19000000001,
-        "refunds": 1639.0
+        "gross": 11066.0,
+        "fees": 343.8000000000001,
+        "net": 10722.199999999999,
+        "refunds": 240.0
       }
     ],
     "blocked": [
