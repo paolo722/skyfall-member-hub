@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:23:25.173683+00:00",
+  "generated_at": "2027-01-01T16:09:43.205153+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
@@ -45,8 +45,8 @@
       "name": "Micaela Minaya",
       "email": "micaelamskyfallia@gmail.com",
       "joined": "2026-12-12T15:35:48.020Z",
-      "days_in": 19,
-      "days_left_to_90": 71,
+      "days_in": 20,
+      "days_left_to_90": 70,
       "graduated": false
     },
     {
@@ -269,8 +269,8 @@
       "name": "Hannah Henderson",
       "email": "hannahhenderson711@gmail.com",
       "joined": "2026-10-20T16:01:23.299Z",
-      "days_in": 72,
-      "days_left_to_90": 18,
+      "days_in": 73,
+      "days_left_to_90": 17,
       "graduated": false
     },
     {
@@ -309,8 +309,8 @@
       "name": "Solana Jaramillo",
       "email": "solanajskyfallia@gmail.com",
       "joined": "2026-10-13T15:47:48.594Z",
-      "days_in": 79,
-      "days_left_to_90": 11,
+      "days_in": 80,
+      "days_left_to_90": 10,
       "graduated": false
     },
     {
@@ -349,9 +349,9 @@
       "name": "Alondra Roblero-Hernandez",
       "email": "alondrarhskyfallia@gmail.com",
       "joined": "2026-10-03T15:37:19.409Z",
-      "days_in": 89,
-      "days_left_to_90": 1,
-      "graduated": false
+      "days_in": 90,
+      "days_left_to_90": 0,
+      "graduated": true
     },
     {
       "name": "Camila Rufino",
@@ -413,7 +413,7 @@
       "name": "Antonia Cuevas",
       "email": "acuevas2021@gmail.com",
       "joined": "2026-09-09T15:30:37.365Z",
-      "days_in": 113,
+      "days_in": 114,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -581,7 +581,7 @@
       "name": "Mollie Cates",
       "email": "mollieadalynn.08@gmail.com",
       "joined": "2026-08-07T15:48:05.412Z",
-      "days_in": 146,
+      "days_in": 147,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -589,7 +589,7 @@
       "name": "Maryam Sajjad",
       "email": "maryamxwork2@gmail.com",
       "joined": "2026-08-06T15:30:00.010Z",
-      "days_in": 147,
+      "days_in": 148,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -645,7 +645,7 @@
       "name": "Hannah Cancino",
       "email": "hannahcskyfallia@gmail.com",
       "joined": "2026-07-22T15:39:05.432Z",
-      "days_in": 162,
+      "days_in": 163,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -757,7 +757,7 @@
       "name": "Kay Thwe",
       "email": "kaythwe2302@gmail.com",
       "joined": "2026-07-07T15:30:29.434Z",
-      "days_in": 177,
+      "days_in": 178,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -797,7 +797,7 @@
       "name": "Sara Bibaut",
       "email": "sarabibaut@gmail.com",
       "joined": "2026-07-02T15:54:58.594Z",
-      "days_in": 182,
+      "days_in": 183,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -845,7 +845,7 @@
       "name": "Selena Barajas",
       "email": "stbarajas19@gmail.com",
       "joined": "2026-06-22T15:55:39.858Z",
-      "days_in": 192,
+      "days_in": 193,
       "days_left_to_90": 0,
       "graduated": true
     },
