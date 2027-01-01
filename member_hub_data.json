@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:36:04.931792+00:00",
+  "generated_at": "2027-01-01T09:04:29.937434+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
@@ -61,8 +61,8 @@
       "name": "Malenzie-Carol Spiller",
       "email": "makenziesskyfallia@gmail.com",
       "joined": "2026-12-10T09:04:10.588Z",
-      "days_in": 21,
-      "days_left_to_90": 69,
+      "days_in": 22,
+      "days_left_to_90": 68,
       "graduated": false
     },
     {
@@ -101,8 +101,8 @@
       "name": "Alejandra Alvarez Pagan",
       "email": "alejandraaskyfallia@gmail.com",
       "joined": "2026-12-01T07:41:05.675Z",
-      "days_in": 30,
-      "days_left_to_90": 60,
+      "days_in": 31,
+      "days_left_to_90": 59,
       "graduated": false
     },
     {
@@ -962,15 +962,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-01T07:35:46.426185+00:00",
+    "generated_at": "2027-01-01T08:43:30.449267+00:00",
     "fx_cad_to_usd": 0.692,
-    "gross_usd": 302926.11,
+    "gross_usd": 252381.27,
     "gross_cad": 252599.9,
-    "fees_usd": 31723.43,
+    "fees_usd": 20966.47,
     "fees_cad": 9177.4,
-    "refunds_usd": 13825.74,
+    "refunds_usd": 5165.74,
     "refunds_cad": 8952.29,
-    "net_usd": 270048.68,
+    "net_usd": 230260.8,
     "net_cad": 236109.21,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -1014,10 +1014,10 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 169699.26999999996,
-        "fees": 25264.420000000006,
-        "net": 144434.84999999998,
-        "refunds": 12671.74
+        "gross": 119154.43,
+        "fees": 14507.46,
+        "net": 104646.96999999999,
+        "refunds": 4011.74
       },
       {
         "rail": "whop",
