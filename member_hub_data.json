@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:08:50.434648+00:00",
+  "generated_at": "2027-01-01T07:10:24.762337+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
@@ -29,8 +29,8 @@
       "name": "Brooklyn Vann",
       "email": "bnvann06@gmail.com",
       "joined": "2026-12-17T05:11:01.799Z",
-      "days_in": 14,
-      "days_left_to_90": 76,
+      "days_in": 15,
+      "days_left_to_90": 75,
       "graduated": false
     },
     {
@@ -77,8 +77,8 @@
       "name": "Naviah Morris",
       "email": "naviahmskyfallia@gmail.com",
       "joined": "2026-12-08T07:08:58.888Z",
-      "days_in": 23,
-      "days_left_to_90": 67,
+      "days_in": 24,
+      "days_left_to_90": 66,
       "graduated": false
     },
     {
@@ -557,7 +557,7 @@
       "name": "Betelihem Asres",
       "email": "betelihemaskyfallai@gmail.com",
       "joined": "2026-08-11T05:34:49.725Z",
-      "days_in": 142,
+      "days_in": 143,
       "days_left_to_90": 0,
       "graduated": true
     },
