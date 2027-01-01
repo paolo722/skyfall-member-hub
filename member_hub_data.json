@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:09:43.205153+00:00",
+  "generated_at": "2027-01-01T16:35:07.596333+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
@@ -301,8 +301,8 @@
       "name": "Larissa Leach",
       "email": "leachlarissa1@gmail.com",
       "joined": "2026-10-15T16:21:02.157Z",
-      "days_in": 77,
-      "days_left_to_90": 13,
+      "days_in": 78,
+      "days_left_to_90": 12,
       "graduated": false
     },
     {
@@ -477,7 +477,7 @@
       "name": "Maria Alonso",
       "email": "malonsotoa17@gmail.com",
       "joined": "2026-08-23T16:10:33.935Z",
-      "days_in": 130,
+      "days_in": 131,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -709,7 +709,7 @@
       "name": "Viktoria Nagy",
       "email": "n_carola@yahoo.com",
       "joined": "2026-07-14T16:27:15.225Z",
-      "days_in": 170,
+      "days_in": 171,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-01T15:08:30.514373+00:00",
+    "generated_at": "2027-01-01T16:34:53.045536+00:00",
     "fx_cad_to_usd": 0.692,
     "gross_usd": 302926.11,
     "gross_cad": 252599.9,
