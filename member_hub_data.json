@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:07:14.994360+00:00",
+  "generated_at": "2027-01-01T15:23:25.173683+00:00",
   "members": [
     {
       "name": "Alessia Verrelli",
@@ -229,8 +229,8 @@
       "name": "Casandra Taft",
       "email": "taftcasandra@gmail.com",
       "joined": "2026-11-06T14:11:29.669Z",
-      "days_in": 55,
-      "days_left_to_90": 35,
+      "days_in": 56,
+      "days_left_to_90": 34,
       "graduated": false
     },
     {
@@ -341,8 +341,8 @@
       "name": "Lola Patton",
       "email": "lolapatton007@gmail.com",
       "joined": "2026-10-07T14:31:34.046Z",
-      "days_in": 85,
-      "days_left_to_90": 5,
+      "days_in": 86,
+      "days_left_to_90": 4,
       "graduated": false
     },
     {
@@ -461,7 +461,7 @@
       "name": "Kelsey Ntamark",
       "email": "kelseyntamark51@gmail.com",
       "joined": "2026-08-25T15:20:49.383Z",
-      "days_in": 128,
+      "days_in": 129,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -629,7 +629,7 @@
       "name": "Rochelle Hart",
       "email": "hrochelle839@gmail.com",
       "joined": "2026-07-27T14:37:33.888Z",
-      "days_in": 157,
+      "days_in": 158,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -653,7 +653,7 @@
       "name": "Larissa Leach",
       "email": "larissaleach03@gmail.com",
       "joined": "2026-07-21T14:34:02.238Z",
-      "days_in": 163,
+      "days_in": 164,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -685,7 +685,7 @@
       "name": "Daniela Torres",
       "email": "danidesert10@gmail.com",
       "joined": "2026-07-16T15:12:15.705Z",
-      "days_in": 168,
+      "days_in": 169,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -901,7 +901,7 @@
       "name": "Massimo Alessio Nicolo",
       "email": "massimo.nicolo88@gmail.com",
       "joined": "2026-06-14T14:11:29.716Z",
-      "days_in": 200,
+      "days_in": 201,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -962,7 +962,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-01T13:06:36.531601+00:00",
+    "generated_at": "2027-01-01T15:08:30.514373+00:00",
     "fx_cad_to_usd": 0.692,
     "gross_usd": 302926.11,
     "gross_cad": 252599.9,
