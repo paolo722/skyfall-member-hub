@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:49:36.230353+00:00",
+  "generated_at": "2027-01-02T18:54:57.486149+00:00",
   "members": [
     {
       "name": "Kennedy Clemons",
@@ -13,8 +13,8 @@
       "name": "Alessia Verrelli",
       "email": "alessiaverrelli00@gmail.com",
       "joined": "2026-12-31T18:11:05.825Z",
-      "days_in": 1,
-      "days_left_to_90": 89,
+      "days_in": 2,
+      "days_left_to_90": 88,
       "graduated": false
     },
     {
@@ -29,8 +29,8 @@
       "name": "Madi Monty",
       "email": "maddie.monty22@gmail.com",
       "joined": "2026-12-27T17:52:38.003Z",
-      "days_in": 5,
-      "days_left_to_90": 85,
+      "days_in": 6,
+      "days_left_to_90": 84,
       "graduated": false
     },
     {
@@ -93,16 +93,16 @@
       "name": "Chelsea Stubbs",
       "email": "chelseaa405@gmail.com",
       "joined": "2026-12-05T17:58:00.111Z",
-      "days_in": 27,
-      "days_left_to_90": 63,
+      "days_in": 28,
+      "days_left_to_90": 62,
       "graduated": false
     },
     {
       "name": "Zara Iqra",
       "email": "zaraiskyfallia@gmail.com",
       "joined": "2026-12-03T18:28:28.369Z",
-      "days_in": 29,
-      "days_left_to_90": 61,
+      "days_in": 30,
+      "days_left_to_90": 60,
       "graduated": false
     },
     {
@@ -213,8 +213,8 @@
       "name": "Liz Leree",
       "email": "lizethlskyfallia@gmail.com",
       "joined": "2026-11-09T18:42:24.431Z",
-      "days_in": 53,
-      "days_left_to_90": 37,
+      "days_in": 54,
+      "days_left_to_90": 36,
       "graduated": false
     },
     {
@@ -229,8 +229,8 @@
       "name": "Isabella Buitrago",
       "email": "isabskyfallia@gmail.com",
       "joined": "2026-11-06T18:48:18.344Z",
-      "days_in": 56,
-      "days_left_to_90": 34,
+      "days_in": 57,
+      "days_left_to_90": 33,
       "graduated": false
     },
     {
@@ -525,7 +525,7 @@
       "name": "Mariama Jalloh",
       "email": "mari.jalloh237@gmail.com",
       "joined": "2026-08-15T18:18:39.188Z",
-      "days_in": 139,
+      "days_in": 140,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -605,7 +605,7 @@
       "name": "Sophie Couture",
       "email": "couturesophie21@gmail.com",
       "joined": "2026-08-02T17:57:28.972Z",
-      "days_in": 152,
+      "days_in": 153,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,15 +970,15 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-02T17:49:19.810534+00:00",
+    "generated_at": "2027-01-02T18:54:42.539930+00:00",
     "fx_cad_to_usd": 0.692,
-    "gross_usd": 302926.11,
+    "gross_usd": 303325.11,
     "gross_cad": 252724.9,
-    "fees_usd": 31723.43,
+    "fees_usd": 31745.28,
     "fees_cad": 9181.91,
     "refunds_usd": 13825.74,
     "refunds_cad": 8952.29,
-    "net_usd": 270048.68,
+    "net_usd": 270425.83,
     "net_cad": 236229.7,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
@@ -990,9 +990,9 @@
       {
         "rail": "stripe_sop_program",
         "currency": "USD",
-        "gross": 105385.0,
-        "fees": 5413.299999999998,
-        "net": 99616.70000000001,
+        "gross": 105784.0,
+        "fees": 5435.149999999999,
+        "net": 99993.85,
         "refunds": 355.0
       },
       {
