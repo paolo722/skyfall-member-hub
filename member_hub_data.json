@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:00:34.749825+00:00",
+  "generated_at": "2027-01-02T05:30:33.967296+00:00",
   "members": [
     {
       "name": "Kennedy Clemons",
@@ -37,8 +37,8 @@
       "name": "Brooklyn Vann",
       "email": "bnvann06@gmail.com",
       "joined": "2026-12-17T05:11:01.799Z",
-      "days_in": 15,
-      "days_left_to_90": 75,
+      "days_in": 16,
+      "days_left_to_90": 74,
       "graduated": false
     },
     {
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-02T05:00:17.940960+00:00",
+    "generated_at": "2027-01-02T05:30:18.034354+00:00",
     "fx_cad_to_usd": 0.692,
     "gross_usd": 302926.11,
     "gross_cad": 252599.9,
