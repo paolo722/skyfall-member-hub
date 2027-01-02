@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:36:06.934488+00:00",
+  "generated_at": "2027-01-02T13:00:40.240665+00:00",
   "members": [
     {
       "name": "Kennedy Clemons",
@@ -970,16 +970,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-02T12:30:28.938976+00:00",
+    "generated_at": "2027-01-02T13:00:23.532520+00:00",
     "fx_cad_to_usd": 0.692,
-    "gross_usd": 150716.22,
-    "gross_cad": 236371.9,
-    "fees_usd": 7991.0,
-    "fees_cad": 8641.56,
-    "refunds_usd": 1479.0,
-    "refunds_cad": 7553.29,
-    "net_usd": 141571.22,
-    "net_cad": 220417.05,
+    "gross_usd": 302926.11,
+    "gross_cad": 252599.9,
+    "fees_usd": 31723.43,
+    "fees_cad": 9177.4,
+    "refunds_usd": 13825.74,
+    "refunds_cad": 8952.29,
+    "net_usd": 270048.68,
+    "net_cad": 236109.21,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1022,18 +1022,18 @@
       {
         "rail": "whop",
         "currency": "USD",
-        "gross": 17489.380000000005,
-        "fees": 1531.99,
-        "net": 15957.39,
-        "refunds": 325.0
+        "gross": 169699.26999999996,
+        "fees": 25264.420000000006,
+        "net": 144434.84999999998,
+        "refunds": 12671.74
       },
       {
         "rail": "whop",
         "currency": "CAD",
-        "gross": 6561.0,
-        "fees": 201.97000000000006,
-        "net": 6359.03,
-        "refunds": 240.0
+        "gross": 22789.0,
+        "fees": 737.8100000000004,
+        "net": 22051.19000000001,
+        "refunds": 1639.0
       }
     ],
     "blocked": [
