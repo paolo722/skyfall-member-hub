@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:30:35.049479+00:00",
+  "generated_at": "2027-01-02T05:00:34.749825+00:00",
   "members": [
     {
       "name": "Kennedy Clemons",
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-02T04:30:18.053051+00:00",
+    "generated_at": "2027-01-02T05:00:17.940960+00:00",
     "fx_cad_to_usd": 0.692,
     "gross_usd": 302926.11,
     "gross_cad": 252599.9,
