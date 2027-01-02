@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:30:33.967296+00:00",
+  "generated_at": "2027-01-02T07:26:50.730699+00:00",
   "members": [
     {
       "name": "Kennedy Clemons",
@@ -85,8 +85,8 @@
       "name": "Naviah Morris",
       "email": "naviahmskyfallia@gmail.com",
       "joined": "2026-12-08T07:08:58.888Z",
-      "days_in": 24,
-      "days_left_to_90": 66,
+      "days_in": 25,
+      "days_left_to_90": 65,
       "graduated": false
     },
     {
@@ -565,7 +565,7 @@
       "name": "Betelihem Asres",
       "email": "betelihemaskyfallai@gmail.com",
       "joined": "2026-08-11T05:34:49.725Z",
-      "days_in": 143,
+      "days_in": 144,
       "days_left_to_90": 0,
       "graduated": true
     },
