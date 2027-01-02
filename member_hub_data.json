@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:30:46.793895+00:00",
+  "generated_at": "2027-01-02T16:00:40.627917+00:00",
   "members": [
     {
       "name": "Kennedy Clemons",
@@ -53,8 +53,8 @@
       "name": "Micaela Minaya",
       "email": "micaelamskyfallia@gmail.com",
       "joined": "2026-12-12T15:35:48.020Z",
-      "days_in": 20,
-      "days_left_to_90": 70,
+      "days_in": 21,
+      "days_left_to_90": 69,
       "graduated": false
     },
     {
@@ -317,8 +317,8 @@
       "name": "Solana Jaramillo",
       "email": "solanajskyfallia@gmail.com",
       "joined": "2026-10-13T15:47:48.594Z",
-      "days_in": 80,
-      "days_left_to_90": 10,
+      "days_in": 81,
+      "days_left_to_90": 9,
       "graduated": false
     },
     {
@@ -357,7 +357,7 @@
       "name": "Alondra Roblero-Hernandez",
       "email": "alondrarhskyfallia@gmail.com",
       "joined": "2026-10-03T15:37:19.409Z",
-      "days_in": 90,
+      "days_in": 91,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -589,7 +589,7 @@
       "name": "Mollie Cates",
       "email": "mollieadalynn.08@gmail.com",
       "joined": "2026-08-07T15:48:05.412Z",
-      "days_in": 147,
+      "days_in": 148,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -653,7 +653,7 @@
       "name": "Hannah Cancino",
       "email": "hannahcskyfallia@gmail.com",
       "joined": "2026-07-22T15:39:05.432Z",
-      "days_in": 163,
+      "days_in": 164,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -805,7 +805,7 @@
       "name": "Sara Bibaut",
       "email": "sarabibaut@gmail.com",
       "joined": "2026-07-02T15:54:58.594Z",
-      "days_in": 183,
+      "days_in": 184,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -853,7 +853,7 @@
       "name": "Selena Barajas",
       "email": "stbarajas19@gmail.com",
       "joined": "2026-06-22T15:55:39.858Z",
-      "days_in": 193,
+      "days_in": 194,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,16 +970,16 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-02T15:30:23.508205+00:00",
+    "generated_at": "2027-01-02T16:00:23.501614+00:00",
     "fx_cad_to_usd": 0.692,
     "gross_usd": 302926.11,
-    "gross_cad": 252599.9,
+    "gross_cad": 252724.9,
     "fees_usd": 31723.43,
-    "fees_cad": 9177.4,
+    "fees_cad": 9181.91,
     "refunds_usd": 13825.74,
     "refunds_cad": 8952.29,
     "net_usd": 270048.68,
-    "net_cad": 236109.21,
+    "net_cad": 236229.7,
     "b2b_gross_usd": 27841.84,
     "b2b_gross_cad": 210058.93,
     "b2b_net_usd": 25997.13,
@@ -1021,19 +1021,19 @@
       },
       {
         "rail": "whop",
+        "currency": "CAD",
+        "gross": 22914.0,
+        "fees": 742.3200000000004,
+        "net": 22171.680000000008,
+        "refunds": 1639.0
+      },
+      {
+        "rail": "whop",
         "currency": "USD",
         "gross": 169699.26999999996,
         "fees": 25264.420000000006,
         "net": 144434.84999999998,
         "refunds": 12671.74
-      },
-      {
-        "rail": "whop",
-        "currency": "CAD",
-        "gross": 22789.0,
-        "fees": 737.8100000000004,
-        "net": 22051.19000000001,
-        "refunds": 1639.0
       }
     ],
     "blocked": [
