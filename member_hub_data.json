@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:00:35.434086+00:00",
+  "generated_at": "2027-01-02T00:30:34.657656+00:00",
   "members": [
     {
       "name": "Kennedy Clemons",
@@ -749,7 +749,7 @@
       "name": "Kathryn Brees",
       "email": "kathryn.c.brees@gmail.com",
       "joined": "2026-07-10T00:29:31.533Z",
-      "days_in": 175,
+      "days_in": 176,
       "days_left_to_90": 0,
       "graduated": true
     },
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-02T00:00:17.724941+00:00",
+    "generated_at": "2027-01-02T00:30:17.777538+00:00",
     "fx_cad_to_usd": 0.692,
     "gross_usd": 302926.11,
     "gross_cad": 252599.9,
