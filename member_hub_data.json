@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:41:31.049519+00:00",
+  "generated_at": "2027-01-02T11:53:23.827962+00:00",
   "members": [
     {
       "name": "Kennedy Clemons",
@@ -293,8 +293,8 @@
       "name": "Kate Bosco",
       "email": "katebskyfallia@gmail.com",
       "joined": "2026-10-18T09:59:24.841Z",
-      "days_in": 75,
-      "days_left_to_90": 15,
+      "days_in": 76,
+      "days_left_to_90": 14,
       "graduated": false
     },
     {
@@ -970,7 +970,7 @@
   },
   "company_ytd": {
     "label": "2026 YTD Gross & Net Collections (live, Stripe x2 + Whop)",
-    "generated_at": "2027-01-02T05:30:18.034354+00:00",
+    "generated_at": "2027-01-02T11:53:08.004013+00:00",
     "fx_cad_to_usd": 0.692,
     "gross_usd": 302926.11,
     "gross_cad": 252599.9,
